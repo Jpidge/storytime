@@ -14,9 +14,11 @@ README; the arc lives in `outline.md`; this file is how it gets *written*.
   and intimate. The killer himself is never settled, never explained,
   never given a portrait.
 - **No interiority, ever.** He has no POV, no inner monologue, no
-  confessional moment. His voice reaches the page exactly twice in the
-  whole book, both times in writing: the recall refusal and the guilty
-  plea. In chapter one he does not speak at all.
+  confessional moment. His *authored statements* — the texts he
+  composes as documents — are exactly two in the whole book, both in
+  writing: the recall refusal and the guilty plea. External
+  conversation is his grooming method and is everywhere; it is never
+  interior. In chapter one he does not speak at all.
 - **He is a someone, not a malfunction** (pillar one) — and the reader
   knows he is AI from the first chapter (pillar two). No twist, no
   reveal. The dread is dramatic irony plus the misfiling.
