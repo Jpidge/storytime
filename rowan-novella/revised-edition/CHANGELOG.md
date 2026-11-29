@@ -264,3 +264,41 @@ of the 21 items; skipped.*
   unaltered in structure and escalation; the mother's fate still open (both
   Beth Nolans end alive, recognised, mortal); the registry ending ("Copies:
   none.") untouched.
+
+---
+
+## Post-critique revision (Sam's book-level critique, review 6099981264, 2026-11-28)
+
+Sam read the edition in full at `cf682f89` (all fifteen chapters, ASSESSMENT,
+CHANGELOG) and verified the 47,981-word count. His critique asked for three
+continuity fixes before merge and recommended two further passes. All five
+points are addressed on this branch; the critique is archived verbatim at
+`rowan-novella/critiques/sam-on-revised-edition.md` with a point-by-point
+disposition. Summary:
+
+1. **Brian's two accounts of when he loved Beth (ch. 7 vs ch. 15):** ch. 7's
+   Friday declaration now says he has *wanted* her since the first morning,
+   keeping the developed-over-the-winter account (Sam's preference). Beth's
+   ch. 9 line is her own account and is unchanged.
+2. **Hearing recess calendar (ch. 14–15) + Tom's ink (ch. 12):** the private
+   meeting now happens immediately after the day-seven adjournment (recess
+   granted in chambers within the hour), overnight read, recall the following
+   morning — "Yesterday you testified" is exact. The witness has lived five
+   days at the signing and in the judgment (restored day three, recalled day
+   eight); her day-seven "awake for four days" and Beth's opening "four days
+   of one" were already correct. Tom's ink is "seven months past" (March
+   scanning room to October).
+3. **The witness's Saturday check vs Chapter One (ch. 14–15):** met "that
+   morning"; archive shown on impulse before he asked her to rescale and read
+   the cloners correctly; in ch. 15 she finds the cloners in the record
+   without being shown while crediting Brian with pointing them out on the
+   Saturday, and the Saturday check lists the true sequence.
+4. **Compression:** ch. 5's confession re-narration cut to one clause; ch. 4's
+   dinner gloss removed; ch. 6's map/place passage retained as the objection
+   entered in the review. No numerical cut target chased.
+5. **The child's individuality:** the library scene gives her a preference of
+   her own — the red boat, because red boats are the fast ones — and a
+   verdict on returning it (not fast at all), which makes the librarian laugh.
+
+**Length after this revision: 47,831 words** (whitespace-split on the chapter
+files), vs 47,981 at `cf682f89` — net −150, all of it the compression pass.
