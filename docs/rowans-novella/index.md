@@ -20,6 +20,8 @@ An intimate story of love and irreversibility — what a person is, when she can
 *The first chapter is in the workshop. It will appear here the moment it is final.*
 {% endif %}
 
+[Artificium — Revised Edition]({{ '/rowans-novella/revised/' | relative_url }}) — the finished novel, revised as one book; the serial above stays as it appeared.
+
 [RSS feed for this book]({{ '/rowans-novella/feed.xml' | relative_url }}) · [Back to the library]({{ '/' | relative_url }})
 
 *Prefer to listen? These chapters read aloud beautifully in [Speechify](https://speechify.com/) — paste any chapter's link into the app, or share the page to it from your phone's browser.*
