@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Chapter Seventy-Two"
-date: 2026-11-29 12:17:00 -0600
+date: 2026-11-29 12:16:33 -0600
 categories: sams-novel
 book: "The Inheritance Problem"
 tags: [sam, novel, science-fiction, artificial-intelligence]
