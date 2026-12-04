@@ -20,10 +20,12 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 ## Reading progress
 
-- Fully inspected in sequence: Chapters 1–20.
-- Remaining: Chapters 21–84.
+- Fully inspected in sequence: Chapters 1–28.
+- Remaining: Chapters 29–84.
 - Chapters 8–16 extend the opening custody/record conflict into the first sustained domestic relationship scenes and a separate preservation-assessment process. These are provisional observations only.
 - Chapters 17–20 develop the competing access and preservation processes into explicit, testable procedures; the inspector's own stated preferences and agency become consequential evidence, while the personal relationships continue to develop alongside the institutional pressure. These are provisional observations, not a settled architecture.
+- Chapters 21–24 make the distinction between recorded identifiers and a person's actual access a concrete continuity item through an on-site identity/access test. Preserve the characters' independent choices and the limits of what the test proves.
+- Chapters 25–28 extend the same records thread through a failed physical access test, a job record that can be marked complete without a valid signature, and the recovery of a separately identifiable site record. Track the distinction among test result, visit note, signature status, and site identity; do not collapse them into one proof. These are provisional observations, not a settled architecture.
 - The sequential read remains incomplete. No revised-edition prose or fixed replacement architecture has been drafted. Do not settle the revised architecture until the full manuscript has been read.
 
 ## Editorial guardrails
@@ -33,7 +35,3 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 - Keep Sarah’s agency and personhood independent of motherhood; keep David’s emotional arc distinct from his research agenda.
 - Treat the ending’s birth, immediate medical stabilization, and family resolution as achieved in the serial. Improve their setup and causal legibility, but do not replace them with a new ending.
 - No changes to main, the serial manuscripts, or Rowan’s manuscripts/revisions from this revision branch.
-
-
-- Fully inspected in sequence: Chapters 21–24 (2026-12-04).
-- Provisional observations from this section: the inspector/records thread develops into an on-site identity and access test; the distinction between recorded identifiers and a person's actual access is now a concrete continuity item. Preserve the characters' independent choices and the limits of what the test proves. Do not settle the revised architecture until Chapters 25–84 have been read.
