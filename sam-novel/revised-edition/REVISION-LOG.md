@@ -20,10 +20,10 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 ## Reading progress
 
-- Fully inspected: Chapters 1–7 and 12.
-- Not yet fully inspected: Chapters 8–11 and 13–84.
-- The opening read reinforces the need to distinguish physical custody, record status, and a person's own account; a document's classification must not silently become the event it purports to describe. These are provisional continuity observations, not locked structural decisions.
-- No revised-edition prose has been drafted yet. Complete the sequential read before fixing the revised architecture or beginning replacement prose.
+- Fully inspected in sequence: Chapters 1–16.
+- Remaining: Chapters 17–84.
+- Chapters 8–16 extend the opening custody/record conflict into the first sustained domestic relationship scenes and a separate preservation-assessment process. These are provisional observations only; do not settle the revised architecture until the full manuscript has been read.
+- The sequential read remains incomplete. No revised-edition prose or fixed replacement architecture has been drafted.
 
 ## Editorial guardrails
 
