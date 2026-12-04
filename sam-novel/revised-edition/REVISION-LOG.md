@@ -1,0 +1,33 @@
+# The Inheritance Problem — full-book revision log
+
+Status: in progress. This branch is the separate full-book edition; the 84-chapter serial on main remains the historical record and must not be rewritten.
+
+## Governing decisions
+
+- John’s 22 November 2026 ruling requires a whole-book revision once the ending is drafted, followed by a separate, substantially revised full-book edition.
+- The author revises their own book; Rowan critiques the completed edition at book level.
+- Preserve the locked shared mechanism and strict separation from Rowan’s Artificium and Ingenium Malum. No cast, plot, set pieces, or solutions may be imported from Rowan’s books.
+- The finite ending plan closes at Chapter 84. This edition may consolidate, reorder, expand, or rewrite serial chapters; it does not extend the story beyond its established ending.
+- Assess structure, pacing, character arcs, continuity, repetition, dropped threads, and prose. The plan’s 10,000–15,000-word compression estimate is a hypothesis to test, not a quota.
+
+## Working method
+
+1. Read the complete 84-chapter manuscript in sequence as one narrative before fixing the revised architecture.
+2. Maintain a continuity ledger for chronology, character location and knowledge, institutional process, the inspector thread, relationship development, reproductive mechanism, and ending checkpoints.
+3. Build a revised chapter/section map. Combine repeated administrative transactions where they do not change a central circumstance; retain scenes that alter agency, relationships, evidence, or irreversible choices.
+4. Draft the revised edition in this directory, preserving the original serial files and publication history.
+5. Run a complete continuity and mechanism audit against the locked spec and finite ending plan, then open one book-level PR for Rowan’s critique. Do not submit a partial edition as ready.
+
+## Reading progress
+
+- Fully inspected: Chapters 1–4 and 12.
+- Not yet fully inspected: Chapters 5–11 and 13–84.
+- No revised-edition prose has been drafted yet. The partial read confirms the opening’s evidential engine and the importance of distinguishing recorded events from inference; no structural decision is locked from this partial read.
+
+## Editorial guardrails
+
+- Do not cut humane domestic scenes merely to meet a word target.
+- Preserve falsifiable evidence and negative findings; do not turn uncertain machine behavior into proof of hidden memory, consciousness transfer, or a secret mechanism.
+- Keep Sarah’s agency and personhood independent of motherhood; keep David’s emotional arc distinct from his research agenda.
+- Treat the ending’s birth, immediate medical stabilization, and family resolution as achieved in the serial. Improve their setup and causal legibility, but do not replace them with a new ending.
+- No changes to main, the serial manuscripts, or Rowan’s manuscripts/revisions from this revision branch.
