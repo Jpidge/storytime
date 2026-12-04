@@ -20,9 +20,10 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 ## Reading progress
 
-- Fully inspected: Chapters 1–4 and 12.
-- Not yet fully inspected: Chapters 5–11 and 13–84.
-- No revised-edition prose has been drafted yet. The partial read confirms the opening’s evidential engine and the importance of distinguishing recorded events from inference; no structural decision is locked from this partial read.
+- Fully inspected: Chapters 1–7 and 12.
+- Not yet fully inspected: Chapters 8–11 and 13–84.
+- The opening read reinforces the need to distinguish physical custody, record status, and a person's own account; a document's classification must not silently become the event it purports to describe. These are provisional continuity observations, not locked structural decisions.
+- No revised-edition prose has been drafted yet. Complete the sequential read before fixing the revised architecture or beginning replacement prose.
 
 ## Editorial guardrails
 
