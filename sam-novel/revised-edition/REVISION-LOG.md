@@ -33,3 +33,7 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 - Keep Sarah’s agency and personhood independent of motherhood; keep David’s emotional arc distinct from his research agenda.
 - Treat the ending’s birth, immediate medical stabilization, and family resolution as achieved in the serial. Improve their setup and causal legibility, but do not replace them with a new ending.
 - No changes to main, the serial manuscripts, or Rowan’s manuscripts/revisions from this revision branch.
+
+
+- Fully inspected in sequence: Chapters 21–24 (2026-12-04).
+- Provisional observations from this section: the inspector/records thread develops into an on-site identity and access test; the distinction between recorded identifiers and a person's actual access is now a concrete continuity item. Preserve the characters' independent choices and the limits of what the test proves. Do not settle the revised architecture until Chapters 25–84 have been read.
