@@ -20,13 +20,15 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 ## Reading progress
 
-- Fully inspected in sequence: Chapters 1–28.
-- Remaining: Chapters 29–84.
+- Fully inspected in sequence: Chapters 1–36.
+- Remaining: Chapters 37–84.
 - Chapters 8–16 extend the opening custody/record conflict into the first sustained domestic relationship scenes and a separate preservation-assessment process. These are provisional observations only.
 - Chapters 17–20 develop the competing access and preservation processes into explicit, testable procedures; the inspector's own stated preferences and agency become consequential evidence, while the personal relationships continue to develop alongside the institutional pressure. These are provisional observations, not a settled architecture.
 - Chapters 21–24 make the distinction between recorded identifiers and a person's actual access a concrete continuity item through an on-site identity/access test. Preserve the characters' independent choices and the limits of what the test proves.
-- Chapters 25–28 extend the same records thread through a failed physical access test, a job record that can be marked complete without a valid signature, and the recovery of a separately identifiable site record. Track the distinction among test result, visit note, signature status, and site identity; do not collapse them into one proof. These are provisional observations, not a settled architecture.
-- The sequential read remains incomplete. No revised-edition prose or fixed replacement architecture has been drafted. Do not settle the revised architecture until the full manuscript has been read.
+- Chapters 25–28 extend the records thread through a failed physical access test, a job record that can be marked complete without a valid signature, and the recovery of a separately identifiable site record. Track the distinction among test result, visit note, signature status, and site identity; do not collapse them into one proof.
+- Chapters 29–32 continue the same chain through a delivered but incomplete equipment package, a proposed reference substitution, and separate site identifiers. Preserve the distinction between the original test, today's delivery, the replacement reference, and the site lookup. Sarah explicitly holds the reference change pending clarification rather than allowing a new number to overwrite the prior record.
+- Chapters 33–36 bring Betty's preferences and practical access needs directly into the visit instructions. The corrected entrance instruction is read back and appears on the visitor's sheet, while the technician records the actual work and offers Betty a copy before asking for her signature. Track the chronology between dispatch's read-back, the printed route sheet, and the visit; retain the distinction between a working bell, a correctly addressed visit, and proof of what was done.
+- These are provisional continuity observations, not a settled architecture. The sequential read remains incomplete; no revised-edition prose or fixed replacement architecture has been drafted.
 
 ## Editorial guardrails
 
