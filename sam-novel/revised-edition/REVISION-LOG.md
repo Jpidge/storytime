@@ -40,3 +40,7 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 - Keep Sarah’s agency and personhood independent of motherhood; keep David’s emotional arc distinct from his research agenda.
 - Treat the ending’s birth, immediate medical stabilization, and family resolution as achieved in the serial. Improve their setup and causal legibility, but do not replace them with a new ending.
 - No changes to main, the serial manuscripts, or Rowan’s manuscripts/revisions from this revision branch.
+
+
+- Fully inspected in sequence: Chapters 49–52 (continued in this run).
+- Chapters 49–52 distinguish a controlled bench comparison from historical evidence about the earlier event. The old and new battery tests, monitor clock, independent bench clock, source export, depot download, kitchen timer, Betty's recollection, and dispatch record must remain separate evidence streams. The controlled comparison supports only a bounded statement about the device's response after restart; it cannot reconstruct the missing minute or place Betty in the kitchen. Betty's own account is explicitly limited to what she remembers setting and doing, what she does not remember seeing, and where she wants that account sent. Preserve her authorship and control over the record; do not let a third-party caller's note substitute for her statement. These are provisional continuity observations, not a settled architecture.
