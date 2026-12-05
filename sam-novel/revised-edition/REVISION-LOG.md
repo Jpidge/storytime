@@ -20,8 +20,8 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 ## Reading progress
 
-- Fully inspected in sequence: Chapters 1–48.
-- Remaining: Chapters 49–84.
+- Fully inspected in sequence: Chapters 1–68.
+- Remaining: Chapters 69–84.
 - Chapters 8–16 extend the opening custody/record conflict into the first sustained domestic relationship scenes and a separate preservation-assessment process. These are provisional observations only.
 - Chapters 17–20 develop the competing access and preservation processes into explicit, testable procedures; the inspector's own stated preferences and agency become consequential evidence, while the personal relationships continue to develop alongside the institutional pressure. These are provisional observations, not a settled architecture.
 - Chapters 21–24 make the distinction between recorded identifiers and a person's actual access a concrete continuity item through an on-site identity/access test. Preserve the characters' independent choices and the limits of what the test proves.
