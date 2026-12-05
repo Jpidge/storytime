@@ -50,3 +50,9 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 - Keep Sarah’s agency and personhood independent of motherhood; keep David’s emotional arc distinct from his research agenda.
 - Treat the ending’s birth, immediate medical stabilization, and family resolution as achieved in the serial. Improve their setup and causal legibility, but do not replace them with a new ending.
 - No changes to main, the serial manuscripts, or Rowan’s manuscripts/revisions from this revision branch.
+
+## Drafting progress
+
+- **Section 1 — “The First Record”:** initial consolidated draft committed; requires source-by-source continuity and prose revision before the complete edition can be considered ready.
+- **Section 2 — “Departure and First Trust”:** first consolidated draft committed from serial Chapters 8–13. It preserves the assessment/release sequence, the separate inspector holds and named-custodian problem, Sarah’s departure, and the first private relationship movement. This is a working draft, not ready for Rowan’s critique; it needs a source-by-source continuity pass and later whole-book integration.
+- Drafted sections so far: 2 of 21 planned functional units. Sections 3–21 remain unwritten. The architecture remains provisional and may be adjusted only after testing the complete manuscript draft.
