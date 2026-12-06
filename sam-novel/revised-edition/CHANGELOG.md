@@ -13,3 +13,8 @@
 - **Section 4:** restored the unanswered question about Betty's ability to regain access after the reader change, preserving the distinction between a successful old-reader baseline and an unverified replacement-access outcome. Source: Chapter 22.
 
 - **Section 5:** restored the bell-function check from Chapter 34 before the corrected visit, preserving the distinction between a working bell and the visitor's failure to wait for an answer.
+
+
+## 2026-12-06
+
+- **Sections 9–10 — focused source comparison:** compared serial Chapters 70–72 against the revised architecture mapping. The December research distinction, relationship/consent progression, January 15 belongings versus March move-in, independent clinical assessment, failed and corrected preparation checks, and reserve-system failure/repair sequence are represented. No manuscript edit was justified. Detailed retained/omitted scene and elapsed-time checks remain open; the serial is unchanged.
