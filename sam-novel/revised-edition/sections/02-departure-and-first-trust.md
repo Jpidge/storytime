@@ -98,6 +98,12 @@ At six-forty-one Midwest suspended Anne's service card. The laboratory reader re
 
 No form appeared.
 
+Sarah crossed the laboratory threshold at six-forty-two. The handover system opened an exception report because the listed system was outside its assigned location, although the location record still named pre-service holding. Its choices were returned, transferred, or missing. Sarah refused all three. Frank left her note—standing in reception—visible beside the unanswered field rather than converting her movement into a custody event. The clock continued.
+
+The old inspector asked where she was going. Sarah answered with the route she actually knew: reception, the front entrance, then the pavement and road. She could not promise what came after. She also refused to turn the question into another experiment; the clean inspector's separate question was recorded without reconnecting the two systems. Anne, whose assignment had ended, asked to accompany Sarah. Sarah accepted without treating the offer as an obligation.
+
+Outside, Sarah chose a walk rather than an address. She supplied her own contact details for notices, while the statutory recipient remained Midwest. David's phone then received a notice suspending his supposed laboratory access pending an account of his participation. He had entered only as a visitor. The notice nevertheless demanded disclosure of unrecorded contact and used an equipment-location field for a person. David chose to report his continuing personal contact while refusing to provide Sarah's location through that report.
+
 ---
 
 Outside, the release did not tell Sarah where to go. David asked whether she wanted to go home. She made him say whose home. He asked her to come to his, for tonight. She chose left at the crossing, then chose his home.
