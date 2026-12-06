@@ -13,3 +13,5 @@
 ## 2026-12-06
 
 - **Section 3 — assessment authority and refusal outcome:** restored the distinction between Saye’s separate condition determination and Ellen’s appeal; clarified that the baseline would be retained as evidence, Sarah remained available while refusing capture, Saye referred for supervised-access authorization, the cable stayed sealed, and Sarah was free to leave. Checked against serial Chapters 16–17. No access authorization or examination is implied; the serial remains unchanged.
+
+- Section 4: restored the unanswered question about Betty's ability to regain access after the reader change, preserving the distinction between a successful old-reader baseline and an unverified replacement-access outcome. Source: Chapter 22.
