@@ -10,7 +10,7 @@ There was no side entrance from the road. Betty showed them the passage and the 
 
 Betty asked that the read-back be written down with its time. Anne kept a separate note on the envelope by the telephone. It was not a substitute for the service's sheet. It was a way for them to remember what had actually been said and when.
 
-Betty said the bell worked. Sarah and Anne went over after Betty had time to get home and tried it once from the front. They heard its two notes inside; Betty opened the door with the small key still in her hand and said she had heard it from the back. Sarah told Anne to record where the bell was, not to treat its operation as a substitute for the correct address.
+Betty said the bell worked. Sarah and Anne went over after Betty had time to get home and tried it once from the front. They heard its two notes inside; Betty opened the door with the small key still in her hand and said she had heard it from the back. Sarah said to tell the service where the bell was; its operation did not replace the need for the correct address.
 
 The man who arrived rang once, then knocked before Betty could reach the door. He apologized when she answered. His sheet named the front door, but the reference printed on it was still the original one. A small box on the reverse showed that the sheet had been printed at eight twelve, after dispatch had read back the correction. The replacement reference was nowhere on it.
 
