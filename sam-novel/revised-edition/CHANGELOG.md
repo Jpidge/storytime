@@ -8,3 +8,8 @@
 ## 2026-12-06
 
 - **Section 2 — departure and first trust:** restored the threshold/exception-report sequence after Sarah leaves the laboratory, the inspector's direct question about her route, and Anne's voluntary offer to accompany Sarah. Clarified David's visitor-status notice and his refusal to disclose Sarah's location through an equipment-contact report. Checked against serial Chapters 12–13; this is a continuity correction, not a change to the serial or the governing custody decisions.
+
+
+## 2026-12-06
+
+- **Section 3 — assessment authority and refusal outcome:** restored the distinction between Saye’s separate condition determination and Ellen’s appeal; clarified that the baseline would be retained as evidence, Sarah remained available while refusing capture, Saye referred for supervised-access authorization, the cable stayed sealed, and Sarah was free to leave. Checked against serial Chapters 16–17. No access authorization or examination is implied; the serial remains unchanged.
