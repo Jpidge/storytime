@@ -109,6 +109,7 @@ Outside, the release did not tell Sarah where to go. David asked whether she wan
 At the kitchen table the visitor-event notice still demanded an address for an ongoing contact. David entered the time they had left the laboratory. The form required a location for the listed system. Sarah told him not to supply hers through an equipment report.
 
 Account services could record an attempted report, but could not accept the objection in a way that removed the address requirement. Sarah gave her name and stated her objection. David asked the operator to record that he was reporting it. The operator read the sentence back accurately. The empty address field remained.
+
 The notice also suspended David's supposed laboratory access pending an account of his participation, although he had entered only as a visitor. It demanded disclosure of unrecorded contact and used an equipment-location field for a person. He reported the continuing personal contact without supplying Sarah's location.
 
 Anne left for her own place. Sarah asked whether someone would call her. Anne said probably. She did not want Sarah to answer; she wanted Sarah to ask how she was tomorrow.
