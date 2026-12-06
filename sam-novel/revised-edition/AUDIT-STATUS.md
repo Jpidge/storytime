@@ -10,9 +10,9 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 - The finite ending remains Chapter 84. The serial on `main` is not to be rewritten.
 - The locked shared mechanism and separate-book boundary remain governing constraints.
 
-## Integrated-read observation
+## Integrated-read observations
 
-- **Section 9 → Section 10, domestic chronology:** Section 9 places a box of Sarah's personal items at David's flat on Friday the fifteenth and has him make shelf space for her. Section 10 later says they moved into the flat near the water in March. This may be a deliberate interim arrangement, but the January scene currently risks reading as an earlier move-in. Clarify that the box is being left there temporarily (or otherwise state the intended living arrangement) so the March move remains unambiguous. No manuscript change is made in this audit entry.
+- **Section 9 → Section 10, domestic chronology — addressed:** Section 9 now explicitly distinguishes Sarah leaving a few belongings at David's flat while staying over from their later decision to move in together in March. The original Chapter 71 supports the interim arrangement: she has a key, stays at the flat, and retains her independent laboratory room. Section 10's March move remains the actual move-in. See the revision changelog.
 
 ## Audit gates still open
 
@@ -23,7 +23,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
 6. Verify Sarah, David, Betty, Anne, and the inspector retain independent agency and that no material has crossed from Rowan's books.
 7. Review repetition, pacing, section balance, prose, and the finite domestic ending.
-8. Record every change in a changelog and re-run the relevant continuity checks before creating one book-level PR for Rowan.
+8. Record every change in the changelog and re-run the relevant continuity checks before creating one book-level PR for Rowan.
 
 ## Handoff rule
 
