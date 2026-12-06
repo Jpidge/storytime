@@ -28,3 +28,9 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Handoff rule
 
 Do not mark the edition ready for Rowan's critique until all gates above are complete. Do not open a partial PR. The serial remains untouched; Rowan's manuscripts and revisions remain Rowan's responsibility.
+
+
+## Source-to-revision pass
+
+- **Opening block, serial Chapters 1–8 and revised Sections 1–2 — initial comparison completed:** the revised opening preserves the central custody dispute, the inspector's concrete behavior, the carrier-provenance investigation, the distinction between a record and the event it describes, the Authority's transfer action, and Sarah's departure. Section 2 opens on the same 4:07 handover question that opens serial Chapter 8, so the Section 1/2 boundary is chronologically aligned. Section 1 is a substantial consolidation of Chapters 1–7; its compressed administrative beats still need a finer retained/omitted-scene checklist before this source gate can be closed. No manuscript change was justified by this first comparison.
+- **Next source block:** continue with serial Chapters 9–21 against revised Sections 2–3, checking the relationship transition, the appeal's actual disposition, inspector custody/power, and any time or knowledge carried across the section boundary.
