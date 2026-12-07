@@ -115,3 +115,10 @@ Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused
 - The first movement-order sequence is absent: source power versus vehicle power, the component-absent-at-receipt amendment, the unchanged completeness flag, and suspension pending reconciliation. This is not merely transit texture; it shows the difference between permission to transport, a record’s completeness status, and authority to verify the assembled system. **Targeted restoration is recommended in Section 1 before this source block can close.**
 - The disputed digit’s observer disagreement and explicit row location are also absent. Preserve the uncertainty only if it continues to affect the twelve-number match; otherwise document why it is safely consolidated.
 - Chapter 5 is now accounted for at the focused comparison level, but Section 1’s opening source gate remains open pending the targeted restoration and exact elapsed-time/scene-order check. Chapters 6–84 remain unaccounted in this detailed ledger.
+
+
+### Chapter 5 — restoration addendum (2026-12-07)
+
+- Restored in Section 1 the first movement-order sequence: the source-power/vehicle-power distinction, the component-absent-at-receipt amendment, the unchanged completeness flag, the transport agent’s limited scope, and the resulting suspension pending component reconciliation. The later preservation order remains a separate, broader action.
+- Restored the photograph-table method and the disputed digit’s exact row/board location. The disagreement remains recorded as a disagreement rather than being silently resolved; it is explicitly not the missing twelfth carrier.
+- The source-to-revision treatment for these beats is now **restored**. The Section 1 opening source gate remains open for exact scene-order/elapsed-time verification and the remaining Chapters 6–7 accounting. No serial changes were made.
