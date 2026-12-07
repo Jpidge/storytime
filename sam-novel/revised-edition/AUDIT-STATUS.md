@@ -62,3 +62,9 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 7 against revised Section 1 — focused source accounting completed 2026-12-07; source gate remains open:** the architecture maps Chapter 7 to Section 1. Its 6:42 departure endpoint is followed by Section 2’s 4:07 carrier-answer opening from Chapter 8; treat this as a chronology checkpoint, not a split mapping or confirmed error. The four serial critique dispositions remain in the archived chapter review. Corrected Section 1’s interface description to state architecture 42, body 38, certificate body entry 38, and order interface field 42, with Anne’s verification. The inspector’s memory exchange and Sarah’s coded condition/carbon-copy record remain candidates for the later identity, agency, and evidence-provenance pass. Chapters 1–7 now have focused accounting; Chapter 8 and the remaining exact scene/chronology checks remain open. No serial or Rowan-book changes were made.
+
+
+## 2026-12-07 — Detailed source ledger progress
+
+- The detailed retained/consolidated/compressed ledger now covers serial Chapters 1–9. The separate focused structural comparisons elsewhere in this audit do not substitute for the scene-level ledger.
+- Next source comparison: Chapter 10 against revised Section Two. The whole-book source, chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
