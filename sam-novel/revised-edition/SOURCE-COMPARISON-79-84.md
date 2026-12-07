@@ -21,4 +21,4 @@ This does **not** close the source gate. Still required: exact chapter-by-chapte
 
 ## Next work
 
-All 84 serial chapters now have a focused structural comparison against the 21 revised sections. The next pass is no longer another first-pass source block: read all 21 revised sections as one continuous novel, build the exact scene/chronology ledger, and complete the evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates. Only then may one book-level critique PR be opened for Rowan.
+The focused structural comparisons for all 84 serial chapters are complete, and the continuous read of all 21 revised sections was completed on 2026-12-06 (see INTEGRATED-READ-2026-12-06.md). Do not repeat that read as the next phase. Build the exact retained/consolidated/omitted scene ledger against the 84 source chapters, reconcile dates, elapsed intervals, scene transitions and character knowledge (including the 74/78/82 checkpoints), then complete the evidence-provenance, locked-mechanism, consent/clinical-boundary, agency, separate-book and prose gates. Only after every gate is complete may one book-level critique PR be opened for Rowan.
