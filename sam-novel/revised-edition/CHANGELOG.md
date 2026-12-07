@@ -109,3 +109,11 @@
 - Recorded the remaining integrated checks: the exception report’s unassigned-location premise; remembered geography versus current service assignment; the 6:42 threshold and 6:51 bus interval; the channel change and additional-contact versus statutory-recipient distinction; and the compressed notice/response intent. The paper-cup/Anne cleanup beat is an omitted domestic character moment for the prose pass, not an automatic restoration.
 - Rowan’s Chapter Twelve serial critique is already addressed and archived; PR #19 is merged. This audit does not reopen the serial review or alter the serial.
 - No manuscript or Rowan-book changes were made. Chapters 13–84 and all integrated whole-book gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Thirteen source accounting
+
+- Completed detailed retained/consolidated/compressed/omitted scene accounting for serial Chapter Thirteen, “A Place for Tonight,” against revised Section Two. The detailed source ledger now covers Chapters 1–13.
+- Section Two preserves the failed ongoing-contact report, Sarah's location objection, Anne's independent departure and next-day request, the consent and reciprocity sequence with David, and Sarah's independently authored request for written preservation scope.
+- Carry forward the account-services call's future-visit/report distinction, inability to advise on compliance, call reference and limited operator identification, plus the 7:26 arrival, 7:34 call and 7:58 preservation-message anchors. Keep the additional-contact acknowledgement distinct from the statutory recipient.
+- No manuscript or serial change was justified. Rowan's books remain untouched; no Rowan handoff is implied. Next source comparison: Chapter Fourteen against revised Section Three.
