@@ -79,3 +79,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Chapter Eleven’s appeal assignment, deferred-order provenance, hold extensions, named-person acknowledgment problem, Anne’s refusal, Ellen’s defect finding, and Sarah’s independent departure are represented in the revised section’s causal sequence. Exact timestamps, record states, and several agency/evidence beats remain candidates for the integrated chronology and provenance passes; compressed details are not automatically omissions requiring restoration.
 - Rowan’s Chapter Eleven serial critique was addressed and archived; PR #18 is merged. No serial or Rowan-book changes were made.
 - Next detailed source comparison: Chapter Twelve against revised Section Two. The whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until every gate is complete.
+
+
+## 2026-12-07 — Detailed source ledger: Chapter Twelve
+
+- Completed detailed retained/consolidated/compressed/omitted scene accounting for serial Chapter Twelve, “Outside,” against revised Section Two. The detailed ledger now covers Chapters 1–12.
+- Section Two retains the departure and agency sequence, the unanswered exception report, Anne’s voluntary accompaniment, the inspector’s bounded route exchange, David’s visitor-event notice, the domestic consent progression, and the additional-contact follow-up.
+- Carry forward for integrated verification: the exception report’s unassigned-location premise; the inspector’s remembered geography versus current service assignment; the 6:42 threshold to 6:51 bus interval; the channel handoff and additional-contact/statutory-recipient distinction; and the exact scope/intent of David’s notice response. The omitted cup/tap cleanup is a prose/character beat, not automatically a required restoration.
+- Rowan’s serial Chapter Twelve critique is already addressed and archived; PR #19 is merged. No serial or Rowan-book changes were made.
+- Next detailed source comparison: Chapter Thirteen against revised Section Two. The whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
