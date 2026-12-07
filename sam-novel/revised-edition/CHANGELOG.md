@@ -53,3 +53,11 @@
 
 - Rechecked the complete revised Section One against the complete Chapter Six source after the initial ledger entry. The section does preserve the original yellow test sheet’s physical receipt, taped-over observation, evidence sleeve, and blank sender field. The earlier wording that called this chain-of-custody sequence omitted was too broad and has been corrected in the ledger and audit status.
 - The remaining compression candidates are narrower: the coordinator’s advance knowledge of the delivery, the later courier’s signed pickup, and Joan’s direct inspector exchange/two-signature handover. These are retained for chronology and agency verification; no manuscript restoration is authorized by this comparison alone.
+
+
+## 2026-12-07 — Chapter Seven source accounting and interface correction
+
+- Compared the complete serial Chapter Seven, “Four O’Clock,” against revised Sections One and Two. Recorded the split-section coverage, retained/consolidated/omitted scenes, and chronology/agency candidates in SOURCE-RETENTION-LEDGER.md.
+- Corrected Section One’s interface explanation: it now distinguishes architecture series 42, body series 38, the certificate’s body entry 38, and the order’s interface field 42, with Anne’s verification. The prior generic “certificate confused” wording was insufficiently precise.
+- The serial and its published post remain untouched. The Chapter Seven critique/disposition remains archived in the existing serial workflow; this whole-book source pass does not reopen it.
+- The inspector’s memory exchange and Sarah’s coded condition/carbon-copy record remain candidates for the later identity, agency, and evidence-provenance pass. The Rowan critique PR for the revised edition is not open; the audit remains in progress.
