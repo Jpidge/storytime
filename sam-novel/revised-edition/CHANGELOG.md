@@ -76,3 +76,11 @@
 - The revised section preserves the chapter’s causal spine, including the carrier-memory discrepancy, premature restoration preparation, body/interface mismatch, limited developmental finding, independent source-condition hold, cross-system call and power restrictions, Sarah’s departure, and the first domestic trust with David.
 - Exact timestamps, sender metadata, the consent-category objection, separate call/activity records, and the independent officer’s 6:38 authority rationale remain targeted checks for the integrated evidence and chronology passes. The 6:42-to-4:07 section-boundary step is explicitly non-linear and remains to be reconciled against the complete scene timeline.
 - Chapter Eight is now accounted for at focused scene level. Chapters 9–84 remain outside this detailed ledger; the whole-book audit remains in progress. No manuscript or serial change was made; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Nine source accounting
+
+- Completed focused scene-level comparison of serial Chapter Nine, “The Witness,” against revised Section Two. Recorded retained, consolidated and compressed beats in SOURCE-RETENTION-LEDGER.md.
+- The revised section preserves the evidence/source-condition conflict, rejected disposition routes, Joan’s carrier correction, the inspector’s question, the temporary hold, Martin Hale’s independent ruling, the premature restoration ticket and release under preservation conditions.
+- Exact chronology, form/basis-code provenance, the connection-log versus disposition-field distinction, the safety-risk exchange, the authorization-versus-ticket boundary, and Anne’s log-versus-escort distinction remain candidates for the integrated evidence, authority, agency and elapsed-time passes. No automatic restoration is inferred from compression.
+- Chapter Nine is now accounted for at focused scene level. The serial and Rowan’s books remain unchanged; no Rowan handoff is implied.
