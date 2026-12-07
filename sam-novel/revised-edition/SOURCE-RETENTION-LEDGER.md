@@ -62,3 +62,26 @@ Status: in progress. This is the detailed source-to-revision ledger, not a criti
 ## Remaining coverage
 
 Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
+
+
+## Block 2 — serial Chapter 4 → revised Section 1, “The First Record”
+
+### Chapter 4 — “Received Alive”
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Saturday intake at the relabelled laboratory; the intake worker verifies the pass and serial while Sarah insists on bringing the inspector inside. | The revised section compresses the delivery and receiving context into the return to the laboratory; the worker’s badge, wheel count, and Saturday signage are omitted as local texture. | Compressed; operational receipt retained |
+| Ruth Allen confirms she has the city return record but has not opened Sarah’s files; Sarah challenges the consent basis for recovery. | Retains Ruth’s limited source, the disputed custody record, and the distinction between receiving an item and deciding its status. | Retained; compressed |
+| Sarah asks that the inspector be received alive; Ruth asks the inspector directly, records its serial and location, and leaves the condition decision open. | Retains the direct question, the inspector’s serial/location response, and “I came back.” | Retained |
+| Sarah disputes custody and requests continued power; the source uses a separate signature for continued power after the dispute is read back. | The first revised draft compressed these into one signature event. The section now distinguishes the custody dispute from the separate continued-power authorization and states that Sarah reads both pages before signing. | Restored in this pass |
+| David initially reads a row as an installation; the full heading is “Last installation or stock event,” while the event type is “Received.” Sarah prevents a receipt from being treated as an installation. | The first revised draft moved directly from the rack photographs to the board’s earlier municipal use, omitting the event-type correction. The distinction is now restored before the local-number lookup. | Restored in this pass; evidence-provenance distinction retained |
+| The local board number leads to the municipal stair-lift job packet; its ordinary tests, repeated pause before obstruction, absence of a distance sensor, and original technician annotation constrain what the records can establish. | Retains the stair-lift provenance, the four-of-five pause, lack of a distance sensor, and the older “stopped when operator reached for switch” note beneath the later annotation. | Retained; compressed |
+| Ruth explains that the Authority holds the packet and that obtaining it requires attaching Sarah’s dispute; Sarah authorizes the request. | The first revised draft stated only that Ruth requested the packet as originating custodian. It now records the required attachment and Sarah’s explicit instruction to send it. | Restored in this pass |
+| David asks for the other board numbers and says he is coming; Sarah requests photographs first, then accepts his arrival. | The revised section retains the eleven/one number reconciliation and David’s presence in the later corridor sequence; the exact phone exchange and “photographs first” instruction are compressed. | Retained; compressed |
+
+### Chapter 4 disposition
+
+- The first revised draft preserved the main receiving-alive and stair-lift provenance sequence but compressed three consequential distinctions too far: custody versus continued-power consent, a stock receipt versus an installation, and the consent to attach Sarah’s dispute to the Authority request.
+- Those three distinctions are now explicit in Section 1. The source serial is unchanged.
+- Saturday intake texture, the intake worker’s incidental movements, Ruth’s knee/chair exchange, and some phone/corridor beats remain compressed or omitted because they do not independently change the custody or evidence chain.
+- This closes only the focused Chapter 4 scene accounting. Chapters 5–84 remain unaccounted in this detailed ledger; chronology, character-knowledge, evidence, mechanism, and prose gates remain open.
