@@ -40,3 +40,10 @@
 
 
 - **Section 1 — Chapter 5 transfer and evidence continuity:** restored the first movement-order suspension sequence, including the source-power/vehicle-power distinction, component-absent-at-receipt correction, unchanged completeness flag, and limited transport/verification authority. Restored the disputed photograph-table digit with its exact row and board identity. Kept the later broader preservation order distinct. Checked against original Chapter Five; no serial change. Detailed disposition is recorded in SOURCE-RETENTION-LEDGER.md.
+
+
+## 2026-12-07 — Chapter Six source accounting
+
+- Completed the focused scene-level comparison of serial Chapter Six, “The Handover,” against revised Section One. Recorded retained, compressed, and omitted beats in SOURCE-RETENTION-LEDGER.md.
+- The comparison confirms the core Authority transfer, Pier Six refusal, Saye admission, Sarah transfer, and access consequences are represented. It flags the unidentified delivery and chain-of-custody of the original yellow test sheet as a consequential omission for targeted restoration review, plus Joan’s handover agency and the exact 11:53–6:00 chronology for reconciliation.
+- Updated AUDIT-STATUS.md: Chapters 1–6 now have focused accounting; Chapter 7 and the detailed chronology/knowledge checks remain open. No manuscript or serial changes were made.
