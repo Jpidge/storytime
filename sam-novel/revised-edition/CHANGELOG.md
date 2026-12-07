@@ -30,3 +30,5 @@
 ## 2026-12-07
 
 - **Audit workflow correction:** reconciled the status file with the completed 2026-12-06 continuous-read record. The 21-section read is closed, not a pending task. The active phase is the exact 84-chapter retained/consolidated/omitted scene ledger and date/elapsed-time/character-knowledge reconciliation, followed by the remaining integrated gates. No manuscript or serial content changed; no Rowan handoff is implied.
+
+- **Detailed source-retention ledger started:** completed scene-level accounting for serial Chapters 1–2 against revised Section 1. Recorded retained and consolidated evidence/custody beats and incidental transit details omitted without changing agency or the decision chain. Chapters 3–84 remain unaccounted in this detailed ledger; Section 1's full source gate and the chronology/knowledge gates remain open. See [SOURCE-RETENTION-LEDGER.md](SOURCE-RETENTION-LEDGER.md).
