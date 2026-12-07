@@ -47,3 +47,9 @@
 - Completed the focused scene-level comparison of serial Chapter Six, “The Handover,” against revised Section One. Recorded retained, compressed, and omitted beats in SOURCE-RETENTION-LEDGER.md.
 - The comparison confirms the core Authority transfer, Pier Six refusal, Saye admission, Sarah transfer, and access consequences are represented. It flags the unidentified delivery and chain-of-custody of the original yellow test sheet as a consequential omission for targeted restoration review, plus Joan’s handover agency and the exact 11:53–6:00 chronology for reconciliation.
 - Updated AUDIT-STATUS.md: Chapters 1–6 now have focused accounting; Chapter 7 and the detailed chronology/knowledge checks remain open. No manuscript or serial changes were made.
+
+
+### Chapter Six comparison clarification — 2026-12-07
+
+- Rechecked the complete revised Section One against the complete Chapter Six source after the initial ledger entry. The section does preserve the original yellow test sheet’s physical receipt, taped-over observation, evidence sleeve, and blank sender field. The earlier wording that called this chain-of-custody sequence omitted was too broad and has been corrected in the ledger and audit status.
+- The remaining compression candidates are narrower: the coordinator’s advance knowledge of the delivery, the later courier’s signed pickup, and Joan’s direct inspector exchange/two-signature handover. These are retained for chronology and agency verification; no manuscript restoration is authorized by this comparison alone.
