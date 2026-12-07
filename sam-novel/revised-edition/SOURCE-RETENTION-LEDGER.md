@@ -332,3 +332,33 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - The contact-address channel and statutory-recipient distinction are compressed into the later domestic notice sequence. Confirm that the additional-contact record never implies a change to the statutory recipient.
 - Rowan’s Chapter Twelve serial critique was already addressed and archived; PR #19 is merged. This revised-edition source pass does not reopen the serial review or alter the serial.
 - Chapter 12 now has detailed source accounting. Chapters 13–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied; the serial and Rowan’s books remain untouched.
+
+
+## Block 9 — serial Chapter 13 → revised Section 2, “Departure and First Trust”
+
+### Chapter 13 — “A Place for Tonight”
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| David's door, the 7:26 arrival, and Anne's short voluntary stay on the landing/in the kitchen. | Section 2 moves directly from the outside choice to the kitchen, then preserves Anne's departure to her own place. It omits the arrival time, threshold welcome, and the brief three-person pause. | Domestic transition compressed |
+| David opens the visitor-event contact form; the ongoing-contact selection triggers a mandatory location for the listed system. Sarah refuses to let her address be supplied through an equipment report. | Section 2 preserves the mandatory address, Sarah's objection, and David's refusal to supply her location. | Retained |
+| The form will not accept the remarks without an address; David calls account services. | Section 2 preserves the failed submission and call, but compresses the exact field dependency and the pale-text phone-number discovery. | Procedural detail compressed |
+| At 7:34 the operator identifies a visitor-event restriction, explains the blank employer field, and says the restriction concerns future visits rather than the attempted report. | Section 2 retains the visitor-event context, blank employer field, and inability to accept an objection that removes the address requirement. It omits the exact time, operator's name limitation, and the full distinction between the future-visit restriction and the report being attempted. | Scope and provenance compressed |
+| Sarah identifies herself as the person whose address is being requested, objects directly, and asks that the objection be recorded; David independently asks the operator to record that he is reporting her objection. | Section 2 preserves Sarah's objection and David's report, including an accurate read-back. | Retained; exact exchange consolidated |
+| The operator cannot remove the address requirement or advise whether the attempted report is compliance; a call reference and limited operator identification are recorded on an envelope. | Section 2 says the attempt can be recorded but the empty address remains. It omits the compliance question, the call reference, Paul’s limited identification, and the physical envelope note. | Consequential audit-trail detail compressed |
+| Anne leaves for her own home; Sarah asks whether she may be contacted and promises to ask how Anne is tomorrow. Anne explicitly declines for Sarah to answer on her behalf. | Section 2 preserves Anne's independent departure, her request for a next-day check-in, and Sarah's promise. | Retained |
+| David shows Sarah the rooms, offers the sofa, and Sarah asks where he would sleep absent her presence. | Section 2 retains the room tour and the sofa/bed exchange in compressed form. | Retained |
+| Sarah initiates a kiss; David pauses to ensure she does not feel indebted for the help, and Sarah states that her desire predates his assistance. Both articulate their own wishes. | Section 2 preserves the consent boundary, Sarah's independent desire, David's reciprocal expression, and her choice to close the distance. | Retained; dialogue compressed |
+| Sarah's phone sounds twice; they choose to look together after the intimate exchange. | Section 2 preserves the interruption and their joint decision to return to the kitchen. | Retained |
+| At 7:58 Ellen's message acknowledges the additional-contact address and requests preservation of all relevant source-condition records, without defining the scope. | Section 2 preserves the acknowledgement and broad preservation request, but omits the explicit copy to Midwest and exact 7:58 time. | Retained; recipient/timing provenance compressed |
+| Sarah asks for a specific written preservation scope and sends the request without seeking David's approval. | Section 2 explicitly preserves her independent wording and sending of the request. | Retained |
+
+### Chapter 13 disposition
+
+- Revised Section 2 preserves the chapter's core domestic and consent sequence: the defective reporting form does not obtain Sarah's location; Sarah's objection is recorded; Anne leaves on her own terms; David does not convert shelter or assistance into an obligation; and Sarah independently asks for a defined preservation scope.
+- The most consequential compression is the account-services call's audit trail: the operator's distinction between a future-visit restriction and the report attempt, the inability to advise on compliance, the call reference, and the limited identification as “Paul in account services.” Verify whether these details are needed to support the later evidence/provenance chain before deciding on restoration.
+- Preserve the distinction between the additional-contact acknowledgement and Midwest's statutory-recipient status. Section 2's condensed message should not be read as changing the statutory recipient.
+- The source anchors 7:26 arrival, 7:34 call resolution, and 7:58 preservation request. Carry those times into the integrated elapsed-time ledger, while checking the 6:51 bus anchor from Chapter 12.
+- The domestic welcome and brief three-person pause are compressed; the consent, reciprocity, and Anne's independent departure are retained. Evaluate the smaller domestic beats during prose review rather than restoring them automatically.
+- Rowan's Chapter 13 serial critique status must be checked in its existing PR/review archive during the serial review audit; this source comparison does not reopen or alter that cycle.
+- Chapter 13 now has detailed source accounting. Chapters 14–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied; the serial and Rowan's books remain untouched.
