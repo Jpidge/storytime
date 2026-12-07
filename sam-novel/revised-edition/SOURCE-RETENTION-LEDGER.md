@@ -57,11 +57,11 @@ Status: in progress. This is the detailed source-to-revision ledger, not a criti
 - The haulier/manifest, Helen’s ticket hold, rack status, and factory-board fact remain causally legible.
 - Chapter 3’s consequential consent correction and unresolved rack exposure remain in the revised section; several yard logistics and local access details are compressed or omitted.
 - No Chapter 3 omission identified in this focused pass changes the central evidence/custody chain, but the green-reader/bolt mismatch is a candidate to recheck in the later exact continuity pass because access mismatch recurs as a motif.
-- This block does not close Section 1’s source gate: Chapters 4–7 still require the same detailed accounting. It also does not close elapsed-time or character-knowledge verification.
+- This block does not close Section 1’s source gate: Chapters 6–7 still require the same detailed accounting. It also does not close elapsed-time or character-knowledge verification.
 
 ## Remaining coverage
 
-Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
+Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 now have focused accounting. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
 
 
 ## Block 2 — serial Chapter 4 → revised Section 1, “The First Record”
@@ -84,7 +84,7 @@ Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused
 - The first revised draft preserved the main receiving-alive and stair-lift provenance sequence but compressed three consequential distinctions too far: custody versus continued-power consent, a stock receipt versus an installation, and the consent to attach Sarah’s dispute to the Authority request.
 - Those three distinctions are now explicit in Section 1. The source serial is unchanged.
 - Saturday intake texture, the intake worker’s incidental movements, Ruth’s knee/chair exchange, and some phone/corridor beats remain compressed or omitted because they do not independently change the custody or evidence chain.
-- This closes only the focused Chapter 4 scene accounting. Chapters 5–84 remain unaccounted in this detailed ledger; chronology, character-knowledge, evidence, mechanism, and prose gates remain open.
+- This closes only the focused Chapter 4 scene accounting. Chapter 5 is now accounted below; Chapters 6–84 remain unaccounted in this detailed ledger. Chronology, character-knowledge, evidence, mechanism, and prose gates remain open.
 
 
 ## Block 2 — serial Chapter 5 → revised Section 1, “The First Record”
@@ -112,7 +112,7 @@ Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused
 
 - The revised section preserves the central provenance result: the factory board remains in the clean inspector, while the twelfth carrier is a distinct loose component; the stair-lift record predates the pier events and cannot be explained by the lift’s specified inputs.
 - The originating-custodian route, preservation scope, and Sarah’s separate custody/power decisions remain represented.
-- The first movement-order sequence is absent: source power versus vehicle power, the component-absent-at-receipt amendment, the unchanged completeness flag, and suspension pending reconciliation. This is not merely transit texture; it shows the difference between permission to transport, a record’s completeness status, and authority to verify the assembled system. **Targeted restoration is recommended in Section 1 before this source block can close.**
+- The first movement-order sequence is absent: source power versus vehicle power, the component-absent-at-receipt amendment, the unchanged completeness flag, and suspension pending reconciliation. This is not merely transit texture; it shows the difference between permission to transport, a record’s completeness status, and authority to verify the assembled system. **Targeted restoration has now been made in Section 1;** the source gate remains open for exact scene-order/elapsed-time verification and Chapters 6–7 accounting.
 - The disputed digit’s observer disagreement and explicit row location are also absent. Preserve the uncertainty only if it continues to affect the twelve-number match; otherwise document why it is safely consolidated.
 - Chapter 5 is now accounted for at the focused comparison level, but Section 1’s opening source gate remains open pending the targeted restoration and exact elapsed-time/scene-order check. Chapters 6–84 remain unaccounted in this detailed ledger.
 
