@@ -33,15 +33,32 @@ Status: in progress. This is the detailed source-to-revision ledger, not a criti
 | Helen’s slippers and the fitter’s coffee/cup staging. | Some domestic/yard texture is compressed; the cup remains only insofar as it motivates the inspector’s warning and test. | Compressed |
 | David’s sister confirms the pickup/installation distinction and the rack’s six o’clock processing. | Retained in the revised section’s ticket/hold sequence. | Retained |
 
+### Chapter 3 — “Factory Only”
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The fitter’s cracked wedding saucer and the clean inspector’s dispatch tag establish the yard’s ordinary working environment and the planned seven o’clock dispatch. | The saucer anecdote is omitted; the dispatch/clean-unit status is retained through the factory-board and Pier Six sequence. | Omitted as texture; operational fact retained |
+| David obtains the city pass by entering the old inspector’s serial; the pass says “surrender,” not collection. | The revised section retains the pass’s destructive destination and the distinction between possession and consent. | Retained; compressed |
+| David’s badge reads green but the door bolt does not release. | The revised section retains the broader mismatch between apparently valid credentials and actual access, but this particular yard-door test is not separately staged. | Omitted as a local access beat |
+| The old inspector approaches the bench and listens while Sarah repeats the pier-film comparison with the clean inspector. | The revised section consolidates the comparison into the earlier controlled socket test and retains the old/new distinction. | Consolidated |
+| David records both traces; the clean inspector asks that the boot observation be included. | The revised section retains the paired traces and the clean inspector’s request to have its observation recorded. | Retained; compressed |
+| David sees his name in the consenting-party field; he corrects the form, distinguishing what he entered from what he had authority to consent to. | The revised section retains the correction and makes the custody/consent distinction explicit. | Retained |
+| The driver photographs both sides and routes David’s correction to the listed custodian. | The revised section retains the photographed correction and its attachment to the ticket. | Retained; compressed |
+| The clean inspector is moved from its blocks and dispatched factory-only to Pier Six. | The revised section retains the clean unit’s factory-board status and the separate Pier Six carrier evidence; the full loading-line departure is compressed. | Retained; compressed |
+| The rack remains available to the next installer despite Helen’s hold; eleven other recovery tickets remain live. | The revised section retains the unresolved stock/rack exposure and the limits of the single ticket hold. | Retained |
+| Sarah asks for the other recovery numbers; Helen declines further exposure; David is tasked to trace the boards while Sarah leaves with the old inspector. | The revised section retains the unresolved carrier provenance and division of work, but compresses the specific request/response and transport departure. | Retained; compressed |
+| The old inspector identifies the ramp’s load problem and asks for a physical adjustment before entering the van. | The revised section retains the inspector’s embodied, situated agency but omits this particular ramp exchange. | Omitted as non-load-bearing action |
+
 ### Block-level findings
 
 - The source-to-revision order is preserved: Sarah’s opening anomaly and David’s provenance question lead to the recovery ticket, the yard hold, and the bounded comparison.
 - The revised section keeps the distinction between the old inspector’s anticipatory trace and the replacement’s ordinary object tracking; it does not claim the replacement learned the capability.
 - The source’s cup incident and the controlled socket test are consolidated. The test remains explicit, so the comparison is not left as an unrepeatable anecdote.
 - The haulier/manifest, Helen’s ticket hold, rack status, and factory-board fact remain causally legible.
-- No source event in Chapters 1–2 was found to be omitted that changes agency, evidence, custody, or an irreversible decision in this focused pass.
-- This block does not close Section 1’s source gate: Chapters 3–7 still require the same detailed accounting. It also does not close elapsed-time or character-knowledge verification.
+- Chapter 3’s consequential consent correction and unresolved rack exposure remain in the revised section; several yard logistics and local access details are compressed or omitted.
+- No Chapter 3 omission identified in this focused pass changes the central evidence/custody chain, but the green-reader/bolt mismatch is a candidate to recheck in the later exact continuity pass because access mismatch recurs as a motif.
+- This block does not close Section 1’s source gate: Chapters 4–7 still require the same detailed accounting. It also does not close elapsed-time or character-knowledge verification.
 
 ## Remaining coverage
 
-Serial Chapters 3–84: not yet entered in this detailed ledger. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
+Serial Chapters 4–84: not yet entered in this detailed ledger. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
