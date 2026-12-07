@@ -61,3 +61,10 @@
 - Corrected Section One’s interface explanation: it now distinguishes architecture series 42, body series 38, the certificate’s body entry 38, and the order’s interface field 42, with Anne’s verification. The prior generic “certificate confused” wording was insufficiently precise.
 - The serial and its published post remain untouched. The Chapter Seven critique/disposition remains archived in the existing serial workflow; this whole-book source pass does not reopen it.
 - The inspector’s memory exchange and Sarah’s coded condition/carbon-copy record remain candidates for the later identity, agency, and evidence-provenance pass. The Rowan critique PR for the revised edition is not open; the audit remains in progress.
+
+
+### Chapter Seven mapping clarification — 2026-12-07
+
+- Corrected the source ledger and audit status: the architecture maps serial Chapters 1–7 to Section 1 and Chapters 8–13 to Section 2. Chapter 7’s 6:42 departure endpoint is followed by Chapter 8’s 4:07 carrier-answer opening. This is a backward time step at the section boundary and remains a chronology checkpoint; it is not a split mapping and is not yet classified as an error.
+- The 4:07 answer is the Chapter 7 carrier question’s cross-chapter payoff, not part of Chapter 7’s revised Section 1 coverage.
+- No further manuscript change was made for this clarification. The Section 1 interface correction remains in place.
