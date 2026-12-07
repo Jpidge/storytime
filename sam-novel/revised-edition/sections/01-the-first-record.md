@@ -126,11 +126,11 @@ It read its serial. It knew where it was. When Ruth asked where, it turned its c
 
 Ruth left the pen on the paper.
 
-Sarah disputed the custody record and requested continued power. Ruth read the statement back before Sarah signed. The inspector moved into the taped rectangle for its intake photograph. It asked whether this was a different place now.
+Sarah disputed the custody record and requested continued power. Ruth read the dispute back, then turned to a separate signature for continued power. Sarah read both pages before signing. The inspector moved into the taped rectangle for its intake photograph. It asked whether this was a different place now.
 
 “Somebody else is using it,” Sarah said.
 
-David sent the rack photographs. The local number beneath the carrier connector identified a board from a municipal stair lift, removed eight months before the pier railings came down. The job packet had been transferred to the Continuity Authority. Ruth requested it as the originating custodian of the inherited service records.
+David sent the rack photographs. He read the whole row aloud. The heading said “Last installation or stock event”; the entry itself said “Received.” Sarah stopped him from treating a receipt as an installation. The local number beneath the carrier connector identified a board from a municipal stair lift, removed eight months before the pier railings came down. The job packet had been transferred to the Continuity Authority. To obtain it, Ruth had to attach Sarah’s dispute to the request. She showed Sarah the required field; Sarah told her to send it. Ruth requested the packet as the originating custodian of the inherited service records.
 
 The packet arrived with a bench sheet. The lift had passed its ordinary tests. A handwritten note described a pause before an obstruction, repeated four times out of five, with no fault found. The lift had no distance sensor. Its specified inputs could not explain a pause before contact.
 
