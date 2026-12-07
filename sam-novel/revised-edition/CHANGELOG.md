@@ -84,3 +84,11 @@
 - The revised section preserves the evidence/source-condition conflict, rejected disposition routes, Joan’s carrier correction, the inspector’s question, the temporary hold, Martin Hale’s independent ruling, the premature restoration ticket and release under preservation conditions.
 - Exact chronology, form/basis-code provenance, the connection-log versus disposition-field distinction, the safety-risk exchange, the authorization-versus-ticket boundary, and Anne’s log-versus-escort distinction remain candidates for the integrated evidence, authority, agency and elapsed-time passes. No automatic restoration is inferred from compression.
 - Chapter Nine is now accounted for at focused scene level. The serial and Rowan’s books remain unchanged; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Ten source accounting
+
+- Completed the detailed scene-level comparison of serial Chapter Ten, “Until Six,” against revised Section Two, “Departure and First Trust.” Recorded retained, consolidated, reworked and compressed beats in SOURCE-RETENTION-LEDGER.md.
+- The revised section preserves the cross-system interaction and changed source condition, authority/classification conflict, Martin’s hold, named Pier Six acknowledgment, cessation of open audio, jurisdictional appeal, continued power at six, and named handover. Exact access, classification, technical-transfer, custody-delivery and minute-by-minute details remain compressed for the integrated chronology/evidence/agency passes.
+- The laboratory return and consent-sensitive hand exchange are reworked into the later domestic sequence rather than repeated in the same location. Verify the relocated scene’s chronology and agency in the integrated pass.
+- Rowan’s serial Chapter 10 critique is already addressed and archived; PR #17 is merged. This source audit does not reopen it. No manuscript or serial change was made; no Rowan handoff is implied.
