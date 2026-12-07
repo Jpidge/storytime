@@ -25,3 +25,8 @@
 - **Sections 17–21 — focused source comparison:** compared serial Chapters 79–84 against the revised edition. The Authority exception and containment boundaries, manual route, receiving-care/disclosure sequence, delivery and post-delivery record handling, inspector and family agency, and finite domestic ending are represented. The final section reflects the resolved name-thread and clarified door response from Rowan's Chapter 84 critique. No additional manuscript correction was justified. The exact retained/omitted scene ledger, elapsed-time and character-knowledge checks, and integrated whole-book gates remain open; the serial is unchanged. Full audit note: [SOURCE-COMPARISON-79-84.md](SOURCE-COMPARISON-79-84.md).
 
 - **Integrated read — all 21 revised sections:** completed a continuous read in sequence. No manuscript edit was justified by this pass. Detailed date/elapsed-time reconciliation, exact source-scene ledger, and the remaining integrated audit gates are still open. Record: [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
+
+
+## 2026-12-07
+
+- **Audit workflow correction:** reconciled the status file with the completed 2026-12-06 continuous-read record. The 21-section read is closed, not a pending task. The active phase is the exact 84-chapter retained/consolidated/omitted scene ledger and date/elapsed-time/character-knowledge reconciliation, followed by the remaining integrated gates. No manuscript or serial content changed; no Rowan handoff is implied.
