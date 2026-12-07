@@ -34,3 +34,6 @@
 
 
 - **Section 1 — Chapter 4 consent and event provenance:** detailed comparison against “Received Alive” found that the first revised draft compressed three consequential distinctions: Sarah’s custody dispute versus her separate continued-power authorization; a stock row whose event type was “Received” rather than an installation; and Sarah’s consent to attach her dispute to Ruth’s Authority request for the originating job packet. Restored these distinctions in Section 1 and recorded the exact scene accounting in [SOURCE-RETENTION-LEDGER.md](SOURCE-RETENTION-LEDGER.md). Chapters 5–84 remain unaccounted in the detailed ledger; the serial is unchanged.
+
+
+- **Detailed source-retention ledger — Chapter 5:** compared the complete original “Power Retained” against revised Section 1. The distinct factory board/loose carrier result, stair-lift provenance limit, originating-custodian route, and later preservation scope are represented. The first movement-order suspension sequence and its source-power/vehicle-power, component-absent-at-receipt, and unchanged-completeness distinctions are not represented; the disputed-observer digit is also compressed out. Recorded these as consequential omissions requiring targeted Section 1 restoration before the opening source gate closes. No manuscript or serial change was made in this pass; see SOURCE-RETENTION-LEDGER.md.
