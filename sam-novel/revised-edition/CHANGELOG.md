@@ -18,3 +18,5 @@
 ## 2026-12-06
 
 - **Sections 9–10 — focused source comparison:** compared serial Chapters 70–72 against the revised architecture mapping. The December research distinction, relationship/consent progression, January 15 belongings versus March move-in, independent clinical assessment, failed and corrected preparation checks, and reserve-system failure/repair sequence are represented. No manuscript edit was justified. Detailed retained/omitted scene and elapsed-time checks remain open; the serial is unchanged.
+
+- **Sections 14–16 — focused source comparison:** compared serial Chapters 76–78 against the revised sections. The classifier’s timing limitation remains separate from pregnancy evidence; the March culture comparison and April independent reproduction remain distinct from the May clinical intervention; the acute benefit, continuing harm, independent confirmation, and transfer decision retain their evidentiary and consent boundaries. Clarified Section 15’s chronology to name March and April explicitly. Detailed retained/omitted scene and elapsed-time checks remain open; the serial is unchanged.
