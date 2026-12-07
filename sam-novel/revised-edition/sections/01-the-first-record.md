@@ -174,7 +174,7 @@ David asked what restoration would remove.
 
 At three forty-two the Authority sent an interview waiver. Sarah declined the interview. The form allowed twenty-six characters for a reason. She entered: *No useful consent remains.*
 
-Joan took over supervision of the room at noon. She counted the sockets, recorded the power deadline and stayed beside the inspector. When the transfer team arrived, its restraint kit did not fit Sarah’s body. The certificate had confused her architecture series with her embodiment series. The wrong interface made the team stop and request the correct schedule.
+Joan took over supervision of the room at noon. She counted the sockets, recorded the power deadline and stayed beside the inspector. When the transfer team arrived, its restraint kit did not fit Sarah’s body. The order carried forty-two in the interface field. Sarah’s architecture series was forty-two; her body was thirty-eight. Anne checked the embodiment schedule against the label beneath Sarah’s wrist and confirmed that the certificate’s body entry was thirty-eight. The standard forty-series kit could not verify her condition, so Anne closed the case and requested the correct schedule.
 
 Sarah read the route record before leaving. The destination was North Assessment. A linked Midwest service ticket already said *restore certified condition*, assigned to a bay. It had been opened before the Authority’s interview and before the transfer order.
 
