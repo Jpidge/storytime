@@ -100,3 +100,12 @@
 - Section Two preserves the central appeal/hold/transfer chain, the anonymous issuing account, the same-custodian transfer defect, Anne’s independent refusal, Ellen’s review, continued power, and Sarah’s chosen departure. Exact template provenance, acknowledgment states, handover receipt/signature distinction, interim hold mechanics, person-present entry, Mike’s bounded “unable” response, and the activity-log basis remain for integrated chronology/evidence/agency verification.
 - Rowan’s Chapter Eleven critique is already addressed and archived; PR #18 is merged. This source audit does not reopen the serial review or alter the serial.
 - Detailed source accounting now covers Chapters 1–11. Chapters 12–84 and the integrated whole-book gates remain open. No Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Twelve source accounting
+
+- Completed the detailed retained/consolidated/compressed/omitted scene comparison for serial Chapter Twelve, “Outside,” against revised Section Two. The detailed source-retention ledger now covers Chapters 1–12.
+- Section Two preserves Sarah’s departure, refusal of false custody categories, Anne’s voluntary accompaniment, the old inspector’s bounded route question, David’s visitor-event notice, the outside/domestic choice, consent progression, additional-contact acknowledgement, and Sarah’s written-scope request.
+- Recorded the remaining integrated checks: the exception report’s unassigned-location premise; remembered geography versus current service assignment; the 6:42 threshold and 6:51 bus interval; the channel change and additional-contact versus statutory-recipient distinction; and the compressed notice/response intent. The paper-cup/Anne cleanup beat is an omitted domestic character moment for the prose pass, not an automatic restoration.
+- Rowan’s Chapter Twelve serial critique is already addressed and archived; PR #19 is merged. This audit does not reopen the serial review or alter the serial.
+- No manuscript or Rowan-book changes were made. Chapters 13–84 and all integrated whole-book gates remain open; no Rowan handoff is implied.
