@@ -16,7 +16,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 
 ## Audit gates still open
 
-1. Read all 21 revised sections as one continuous novel and reconcile elapsed time, scene transitions, and character location/knowledge.
+1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
 2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
