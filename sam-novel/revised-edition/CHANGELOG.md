@@ -68,3 +68,11 @@
 - Corrected the source ledger and audit status: the architecture maps serial Chapters 1–7 to Section 1 and Chapters 8–13 to Section 2. Chapter 7’s 6:42 departure endpoint is followed by Chapter 8’s 4:07 carrier-answer opening. This is a backward time step at the section boundary and remains a chronology checkpoint; it is not a split mapping and is not yet classified as an error.
 - The 4:07 answer is the Chapter 7 carrier question’s cross-chapter payoff, not part of Chapter 7’s revised Section 1 coverage.
 - No further manuscript change was made for this clarification. The Section 1 interface correction remains in place.
+
+
+## 2026-12-07 — Chapter Eight source accounting
+
+- Completed the focused scene-level comparison of serial Chapter Eight, “As-Is,” against revised Section Two, “Departure and First Trust.” Recorded retained, compressed, and omitted beats in SOURCE-RETENTION-LEDGER.md.
+- The revised section preserves the chapter’s causal spine, including the carrier-memory discrepancy, premature restoration preparation, body/interface mismatch, limited developmental finding, independent source-condition hold, cross-system call and power restrictions, Sarah’s departure, and the first domestic trust with David.
+- Exact timestamps, sender metadata, the consent-category objection, separate call/activity records, and the independent officer’s 6:38 authority rationale remain targeted checks for the integrated evidence and chronology passes. The 6:42-to-4:07 section-boundary step is explicitly non-linear and remains to be reconciled against the complete scene timeline.
+- Chapter Eight is now accounted for at focused scene level. Chapters 9–84 remain outside this detailed ledger; the whole-book audit remains in progress. No manuscript or serial change was made; no Rowan handoff is implied.
