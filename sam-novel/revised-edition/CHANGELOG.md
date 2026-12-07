@@ -92,3 +92,11 @@
 - The revised section preserves the cross-system interaction and changed source condition, authority/classification conflict, Martin’s hold, named Pier Six acknowledgment, cessation of open audio, jurisdictional appeal, continued power at six, and named handover. Exact access, classification, technical-transfer, custody-delivery and minute-by-minute details remain compressed for the integrated chronology/evidence/agency passes.
 - The laboratory return and consent-sensitive hand exchange are reworked into the later domestic sequence rather than repeated in the same location. Verify the relocated scene’s chronology and agency in the integrated pass.
 - Rowan’s serial Chapter 10 critique is already addressed and archived; PR #17 is merged. This source audit does not reopen it. No manuscript or serial change was made; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Eleven source accounting
+
+- Completed detailed scene-level comparison of serial Chapter Eleven, “The Named Person,” against revised Section Two. Recorded retained, consolidated, compressed and omitted beats in SOURCE-RETENTION-LEDGER.md.
+- Section Two preserves the central appeal/hold/transfer chain, the anonymous issuing account, the same-custodian transfer defect, Anne’s independent refusal, Ellen’s review, continued power, and Sarah’s chosen departure. Exact template provenance, acknowledgment states, handover receipt/signature distinction, interim hold mechanics, person-present entry, Mike’s bounded “unable” response, and the activity-log basis remain for integrated chronology/evidence/agency verification.
+- Rowan’s Chapter Eleven critique is already addressed and archived; PR #18 is merged. This source audit does not reopen the serial review or alter the serial.
+- Detailed source accounting now covers Chapters 1–11. Chapters 12–84 and the integrated whole-book gates remain open. No Rowan handoff is implied.
