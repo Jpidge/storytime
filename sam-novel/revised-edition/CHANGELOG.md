@@ -37,3 +37,6 @@
 
 
 - **Detailed source-retention ledger — Chapter 5:** compared the complete original “Power Retained” against revised Section 1. The distinct factory board/loose carrier result, stair-lift provenance limit, originating-custodian route, and later preservation scope are represented. The first movement-order suspension sequence and its source-power/vehicle-power, component-absent-at-receipt, and unchanged-completeness distinctions are not represented; the disputed-observer digit is also compressed out. Recorded these as consequential omissions requiring targeted Section 1 restoration before the opening source gate closes. No manuscript or serial change was made in this pass; see SOURCE-RETENTION-LEDGER.md.
+
+
+- **Section 1 — Chapter 5 transfer and evidence continuity:** restored the first movement-order suspension sequence, including the source-power/vehicle-power distinction, component-absent-at-receipt correction, unchanged completeness flag, and limited transport/verification authority. Restored the disputed photograph-table digit with its exact row and board identity. Kept the later broader preservation order distinct. Checked against original Chapter Five; no serial change. Detailed disposition is recorded in SOURCE-RETENTION-LEDGER.md.
