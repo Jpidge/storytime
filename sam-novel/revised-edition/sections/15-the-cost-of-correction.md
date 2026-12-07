@@ -8,7 +8,7 @@ David arrived out of breath from the stop. On the monitor, demand and delivery h
 
 Collins proposed a short, monitored course of the growth-control treatment while the team tested what continued use would do. The drug acted on a response pathway in the exchange tissue. It did not rewrite the child's genome or instruct the translator. By slowing excessive growth it could reduce the tissue's own demand. The concern was that the same pathway also participated in adaptation when supply changed.
 
-The earlier comparison had raised that question; its reproduction had not answered it. Collins made clear that the acute indication was real now. The hospital clinician joined the call, and both explained the proposal and its limits. They would measure exchange function as well as the fall in activity. A better-looking assay would not, by itself, count as success.
+March’s comparison had raised that question; the April reproduction had not answered it. Collins made clear that the acute indication was real now. The hospital clinician joined the call, and both explained the proposal and its limits. They would measure exchange function as well as the fall in activity. A better-looking assay would not, by itself, count as success.
 
 Sarah asked whether the treatment would prescribe the child's development. Collins distinguished treating measured harm from holding development to a preferred pattern. Sarah and David separately agreed to the limited treatment. A second nurse checked the prescription before it began. Saye had cleared acute use of the licensed profile through the Authority; any continuing course remained a separate decision under review.
 
