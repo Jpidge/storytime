@@ -71,3 +71,11 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 10 against revised Section 2 — detailed scene accounting completed 2026-12-07; source gate remains open:** the revised section preserves the cross-system interaction, changed source condition, failed authority/classification fields, Martin’s temporary hold, named Pier Six acknowledgment, cessation of open audio, jurisdictional appeal, six-o’clock power continuation, and Joan/Frank handover. It compresses the exact access-card/bolt test, generated-code and hazard-basis logic, negative technical-transfer checklist, detailed custody acknowledgment, and minute-by-minute 5:33–6:18 sequence. The laboratory return/hand exchange is reworked into the later domestic consent sequence rather than reproduced in place. Rowan’s Chapter 10 serial critique is already addressed and archived; PR #17 is merged and is not reopened. Chapter 10 is now accounted at focused scene level; Chapters 11–84 and all integrated gates remain open. No serial or Rowan-book changes were made.
+
+
+## 2026-12-07 — Detailed source ledger: Chapter Eleven
+
+- Completed the detailed retained/consolidated/compressed scene comparison for serial Chapter Eleven, “The Named Person,” against revised Section Two. The ledger now covers Chapters 1–11.
+- Chapter Eleven’s appeal assignment, deferred-order provenance, hold extensions, named-person acknowledgment problem, Anne’s refusal, Ellen’s defect finding, and Sarah’s independent departure are represented in the revised section’s causal sequence. Exact timestamps, record states, and several agency/evidence beats remain candidates for the integrated chronology and provenance passes; compressed details are not automatically omissions requiring restoration.
+- Rowan’s Chapter Eleven serial critique was addressed and archived; PR #18 is merged. No serial or Rowan-book changes were made.
+- Next detailed source comparison: Chapter Twelve against revised Section Two. The whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until every gate is complete.
