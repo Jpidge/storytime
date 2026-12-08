@@ -152,3 +152,12 @@
 - Section Three preserves Anne’s ownership of her account, the distinction between a referral and an access authorization, Sarah’s interested-party objection, the duty officer’s procedural-clarification requirement, David’s confession and Sarah’s chosen response, and Anne’s later arrival.
 - Recorded the 7:15 personnel-account and suspended-card state, 8:34 offer, 8:46 call, exact 9:27 objection submission, and forwarding/call sequence as chronology, record-state and agency checks. No manuscript or serial change was justified; no Rowan handoff is implied.
 - Next detailed source comparison: Chapter Eighteen against revised Section Three.
+
+
+## 2026-12-07 — Chapter Eighteen source accounting
+
+- Completed the detailed source-to-revision comparison for serial Chapter Eighteen against revised Section Three; the detailed ledger now covers Chapters 1–18.
+- Confirmed the revised section retains the procedure’s material limits, Ellen’s review/appeal role distinction, the separate Monday collection request, the inspector’s independent account and spatial questions, the accommodation request, and the request for the inspector’s own statement.
+- Recorded the transfer-paper/reference distinction, David’s visitor-sign-in offer, Anne’s alternate Facilities contact route, the unsigned request state, and exact clock anchors as candidates for integrated provenance, agency, and chronology checks. No automatic restoration was made.
+- Rowan’s Chapter Eighteen critique is already addressed and archived; PR #27 is merged. No serial or Rowan-book changes were made.
+- Next detailed source comparison: Chapter Nineteen against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
