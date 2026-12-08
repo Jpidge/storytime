@@ -117,3 +117,13 @@
 - Section Two preserves the failed ongoing-contact report, Sarah's location objection, Anne's independent departure and next-day request, the consent and reciprocity sequence with David, and Sarah's independently authored request for written preservation scope.
 - Carry forward the account-services call's future-visit/report distinction, inability to advise on compliance, call reference and limited operator identification, plus the 7:26 arrival, 7:34 call and 7:58 preservation-message anchors. Keep the additional-contact acknowledgement distinct from the statutory recipient.
 - No manuscript or serial change was justified. Rowan's books remain untouched; no Rowan handoff is implied. Next source comparison: Chapter Fourteen against revised Section Three.
+
+
+## 2026-12-07 — Chapter Fourteen source accounting
+
+- Completed detailed source-to-revision scene accounting for serial Chapter Fourteen, “Friday,” against revised Section Three. The source-retention ledger now covers Chapters 1–14.
+- The revised section retains the core preservation-versus-collection boundary, Sarah’s refusal of the managed-retention service, her separate personal record, and the exclusion of private material from the evidence record.
+- Recorded the compressed third-party authorization, licensed-account scope/permissions, refusal read-back, documentary details, and clock anchors for integrated verification.
+- Flagged the activity-record definition response for cross-check against Chapters 15–21 because the revised section may bring a later answer forward. No manuscript or serial edit was justified by this source comparison.
+- Rowan’s Chapter Fourteen critique is already addressed and archived in merged PR #21. No Rowan-book changes or critique handoff were made.
+- Next: Chapter Fifteen against revised Section Three.
