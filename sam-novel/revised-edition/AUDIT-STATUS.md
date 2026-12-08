@@ -200,3 +200,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Rowan’s Chapter Twenty-Six critique was already addressed and archived; PR #44 is merged. No serial review was reopened.
 - No revised manuscript edit was justified. Chapters 27–84 and all integrated gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Seven against revised Section Four.
+
+ 
+## 2026-12-08 — Chapter Twenty-Seven source accounting and Section Four clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Seven against revised Section Four. The detailed source-retention ledger now covers Chapters 1–27.
+- Clarified that the tablet photograph records 2:03 while Bill’s written 2:00 is the test start; the other photograph shows the dash on Helen’s screen. Neither image records Bill’s spoken account. Section Four now says so explicitly.
+- Restored the name/job-number read-back and Bill’s after-two contact availability as a request trail. The two site names remain South Gate and Pier Six, joined by a question mark rather than resolved. The invoice post-office box remains distinct from the physical gate.
+- The bus beat is recorded as omitted local staging for the later prose pass; it does not alter the evidence chain. Rowan’s Chapter Twenty-Seven critique is archived and PR #46 is merged; no serial review was reopened.
+- Chapters 28–84 and all integrated gates remain open. No Rowan-book or serial changes were made. No Rowan handoff is implied. Next: Chapter Twenty-Eight against revised Section Four.
