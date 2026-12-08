@@ -312,3 +312,11 @@
 - Clarified that Anne’s “ring once” on the envelope flap is the household’s own reminder, distinct from the visitor’s instruction on the service sheet.
 - Rowan’s critique on PR #62 was addressed and archived; PR #62 is merged. No serial review was reopened.
 - No serial or Rowan-book files were changed. Chapters 36–84 and all integrated audit gates remain open. Next: Chapter Thirty-Six against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Six source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Six against revised Section Five. The detailed source-retention ledger now covers Chapters 1–36.
+- Preserved the distinction between the dispatch-supplied original visit reference, the replacement reference still separate in email, the route destination (number 26), and the return-to-office instruction. The visitor sheet was printed at 8:12 after the read-back; its corrected entrance instruction does not establish that the replacement reference was activated.
+- Confirmed the visitor records the work on the back and copies it for Betty before she signs. The early knock remains a recorded departure from the wait instruction; the preceding bell test means it is not evidence of a failed indoor bell.
+- Rowan’s Chapter Thirty-Six critique was addressed and archived; PR #64 and publication PR #65 are merged. No revised manuscript edit was justified. Chapters 37–84 and integrated gates remain open. Next: Chapter Thirty-Seven against revised Section Five. No Rowan handoff is implied.
