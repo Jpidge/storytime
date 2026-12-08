@@ -91,3 +91,14 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 13 against revised Section 2 — detailed scene accounting completed 2026-12-07; source gate remains open:** the revised section preserves the defective ongoing-contact report, Sarah's location objection, Anne's independent departure and next-day request, David and Sarah's non-obligatory consent exchange, and Sarah's written-scope request. The account-services call's exact future-visit/report distinction, compliance limitation, call reference/operator identification, and the 7:26/7:34/7:58 time anchors remain for integrated audit. The additional-contact acknowledgement must remain distinct from Midwest's statutory-recipient status. Detailed source accounting now covers Chapters 1–13; Chapters 14–84 and all integrated gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Detailed source ledger: Chapter Fourteen
+
+- Completed the detailed retained/consolidated/compressed/omitted comparison for serial Chapter Fourteen, “Friday,” against revised Section Three. The detailed ledger now covers Chapters 1–14.
+- Section Three preserves the distinction between the company’s preservation duty and authority to collect Sarah’s records, Sarah’s refusal of the managed-retention service, her own account of the day, and the boundary excluding private material from the evidence record.
+- Carry forward the explicit third-party authorization, the named-person note, the managed service’s undefined record scope and licensed-account permissions, the exact refusal/read-back, and the 8:17/8:22/8:53/9:06 time anchors.
+- The revised section appears to state an answer to the activity-record definition question earlier than the Chapter 14 source itself supplies. Check Chapters 15–21 before deciding whether this is a relocated later answer or a chronology/provenance defect.
+- The meal and consent-sensitive domestic beats are compressed; assess their character/agency value in the integrated prose pass rather than restoring automatically.
+- Rowan’s Chapter Fourteen critique was addressed and archived; PR #21 is merged. No serial or Rowan-book changes were made.
+- Next detailed source comparison: Chapter Fifteen against revised Section Three. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
