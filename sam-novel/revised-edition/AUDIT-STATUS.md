@@ -131,3 +131,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Carry forward the explicit distinction between Friday’s transfer form containing Sarah’s number and the separate collection request whose reference governs the truck. Section Three signals a separate sheet but compresses Frank’s direct clarification. Also carry the visitor-sign-in exchange, Anne’s alternate Facilities contact route, the unsigned collection-request state, and the exact 10:03/10:19/10:41/10:48 anchors into the integrated provenance, agency, and chronology checks.
 - Rowan’s serial Chapter Eighteen critique was addressed and archived; PR #27 is merged. Its review cycle is not reopened by this separate whole-book source comparison.
 - No revised manuscript change was justified. Chapters 19–84 and all integrated gates remain open. Next detailed source comparison: Chapter Nineteen against revised Section Three. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Nineteen source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Nineteen against revised Section Three. The detailed source ledger now covers Chapters 1–19.
+- Section Three preserves the inspector’s authorship and approval of its own statement, correction of Ellen’s paraphrase, Sarah’s refusal to speak in its place, the Facilities work-order dilemma, and the inspector’s first self-chosen crossing into the corridor.
+- Carry the 11:06 statement metadata and 11:21 Facilities reply into the chronology/record-state pass. Verify the fitter/custodian disclosure question, the city-van distinction, and the phone/desk-line logistics against Chapters 18–20 before deciding whether compressed details need restoration.
+- Rowan’s serial Chapter Nineteen critique was addressed and archived; PR #30 is merged. Do not reopen that serial review.
+- No revised manuscript change was justified. Chapters 20–84 and the integrated gates remain open. Next detailed source comparison: Chapter Twenty against revised Section Three. No Rowan handoff is implied.
