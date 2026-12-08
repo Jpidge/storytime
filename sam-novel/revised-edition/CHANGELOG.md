@@ -303,3 +303,12 @@
 - Confirmed the section preserves Ruth’s limited help-desk role, separates the picture’s Pier Six screen from the actual booked address, and retains the two-note front-door bell test and correct-address instruction.
 - Rowan’s critique on PR #60 was addressed and archived; PR #60 and publication PR #61 are merged. No serial review was reopened.
 - No serial or Rowan-book files were changed. Chapters 35–84 and all integrated audit gates remain open. Next: Chapter Thirty-Five against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Five source accounting and Section Five clarification
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Thirty-Five against revised Section Five. The detailed ledger now covers Chapters 1–35.
+- Confirmed the house-number read-back, original booking reference versus unconfirmed replacement, side-entrance correction, dispatch read-back and separation of visitor instruction from household record.
+- Clarified that Anne’s “ring once” on the envelope flap is the household’s own reminder, distinct from the visitor’s instruction on the service sheet.
+- Rowan’s critique on PR #62 was addressed and archived; PR #62 is merged. No serial review was reopened.
+- No serial or Rowan-book files were changed. Chapters 36–84 and all integrated audit gates remain open. Next: Chapter Thirty-Six against revised Section Five. No Rowan handoff is implied.
