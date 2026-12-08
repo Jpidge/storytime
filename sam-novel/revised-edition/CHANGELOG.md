@@ -170,3 +170,12 @@
 - Recorded the 11:06 and 11:21 clock anchors, fitter/custodian disclosure question, city-van distinction, and phone/desk-line logistics for integrated chronology, provenance, and agency checks. No manuscript or serial change was justified.
 - Rowan’s Chapter Nineteen critique is already addressed and archived; PR #30 is merged. No serial or Rowan-book changes were made.
 - Next detailed source comparison: Chapter Twenty against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty against revised Section Three. The detailed source ledger now covers Chapters 1–20.
+- Section Three preserves the inspector’s self-directed reception/vestibule exploration, the loading-door distinction, the requested door accommodation, the provisional collection pause, and the serial-number clue that redirects the inquiry.
+- Recorded the 11:27 receptionist walk, 11:42 duty-officer message, front-step exchange, and Frank-to-Joan handover for integrated chronology, agency and prose checks.
+- Flagged a cross-chapter evidence/knowledge question: Chapter Twenty ends with the second serial number unidentified, while Section Three gives a south-flood-gate return-to-service entry and a gatehouse answer. Verify against Chapter Twenty-One and the later evidence chain before classifying this as consolidation or a continuity defect. No automatic restoration was made.
+- No manuscript or serial edit was justified. Next: Chapter Twenty-One against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
