@@ -209,3 +209,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Restored the name/job-number read-back and Bill’s after-two contact availability as a request trail. The two site names remain South Gate and Pier Six, joined by a question mark rather than resolved. The invoice post-office box remains distinct from the physical gate.
 - The bus beat is recorded as omitted local staging for the later prose pass; it does not alter the evidence chain. Rowan’s Chapter Twenty-Seven critique is archived and PR #46 is merged; no serial review was reopened.
 - Chapters 28–84 and all integrated gates remain open. No Rowan-book or serial changes were made. No Rowan handoff is implied. Next: Chapter Twenty-Eight against revised Section Four.
+
+
+## 2026-12-08 — Detailed source ledger: Chapter Twenty-Eight
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Eight against revised Section Four. The detailed source ledger now covers Chapters 1–28.
+- Section Four preserves the test/note file sequence, the unsigned visit state, and the separation between the gatehouse evidence and the contractor's system status. Carry the dispatch address read-back (which names no gate), the explicit email/inbox distinction, dispatch's acknowledgement of the missing signature, and Bill's page-open/page-close timestamps into the integrated chronology and evidence-provenance pass.
+- Rowan's critique on PR #48 was addressed and archived in sam-novel/critiques/rowan-on-ch-28.md; PR #48 is merged. No serial review was reopened.
+- Chapters 29–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Nine against revised Section Four.
