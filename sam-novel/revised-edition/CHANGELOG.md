@@ -206,3 +206,12 @@
 - Restored the source-supported physical result of the old-reader baseline: after the latch clicks, Betty pulls the door toward her. This confirms the existing card/reader/door combination without implying that the replacement reader has been tested.
 - Carry the explicit hold instruction, door/bar crossing and spatial positions, Betty’s route-based recognition, and the editable-field restraint into integrated continuity/agency/prose checks. Rowan’s Chapter 23 critique is already archived and PR #38 is merged; no serial review was reopened.
 - No serial or Rowan-book changes were made. Whole-book audit gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Four source accounting and Section Four correction
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Four against revised Section Four. The detailed source ledger now covers Chapters 1–24.
+- Confirmed the wet-card cause, separate inside-bar release, site-name control, marked-card photograph, and restoration of the old reader are preserved. Rowan’s addressed critique also removed the unused cutters.
+- Restored the exact 2:00 reader-swap anchor and the two failed outside handle pulls before the separate inside-bar release. This keeps the card test distinct from the door-bar test.
+- Carried the missing reed-marker outcome into the evidence/chronology pass without inventing whether water submerged it or the current carried it away.
+- Rowan’s Chapter Twenty-Four critique is archived and PR #40 is merged. No serial or Rowan-book changes were made; no Rowan handoff is implied.
