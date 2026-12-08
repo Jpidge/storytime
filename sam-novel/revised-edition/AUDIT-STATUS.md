@@ -171,3 +171,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Restored the explicit door-opening result of the old-reader baseline in Section Four. The old card now visibly releases the latch and opens the door; this remains distinct from the untested replacement.
 - Carry the explicit hold instruction, threshold/bar crossing, spatial positions, Betty’s route-based recognition, and editable-field restraint into integrated chronology, operational-continuity, agency and prose checks.
 - Rowan’s Chapter Twenty-Three critique was addressed and archived in the existing cycle; PR #38 is merged. No serial or Rowan-book changes were made. Chapters 24–84 and the integrated gates remain open. Next: Chapter Twenty-Four against revised Section Four. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Four source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Four against revised Section Four. The detailed source ledger now covers Chapters 1–24.
+- Added the source-supported 2:00 swap time and the two failed outside handle pulls before the distinct inside-bar release in Section Four.
+- Confirmed the wet-card retry, separate bar operation, South Gate/Pier Six control, marked-card evidence, and old-reader restoration remain represented.
+- Carry the reed-marker disappearance and its unresolved physical cause into the integrated evidence/chronology pass; do not infer whether it was submerged or carried away.
+- Rowan’s Chapter Twenty-Four critique was addressed and archived; PR #40 is merged. No serial or Rowan-book changes were made. Chapters 25–84 and integrated gates remain open. Next: Chapter Twenty-Five against revised Section Four. No Rowan handoff is implied.
