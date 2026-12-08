@@ -22,6 +22,14 @@ At two, the installer fitted the new reader and used the marked blank. Its light
 
 The tablet supplied another discrepancy. The new line carried the site name Pier Six. The gatehouse book said South Gate. The number was valid in the system, but it identified a different place. Sarah photographed the screen with the marked card beside it and asked the installer to put the old reader back. He did so. Betty tested her card once more and got the familiar click.
 
+
+
+The installer put the screws back and started the old reader again. Betty held her card flat to it. The click came; this time the door opened far enough for her to put a foot through. The old reader sent nothing to the tablet. It had proved that her card still admitted her, not what the replacement test had recorded.
+
+Sarah enlarged the photograph and read the line to Helen. The installer said the test line came from the reader, while the site name came from the job. When he opened the job, Pier Six remained above an empty signature space. Bill would not sign a statement that said only he had been there without saying where. The installer saved the visit unfinished, removed the selected phrase “door released,” and entered the observed distinction: the card had given a green indication, but the latch had not lifted. Sarah asked him to include both Pier Six and South Gate. He read the note back to Bill before saving it. Sarah wrote down the job number, though the installer could only say it ought to remain the same if the name changed.
+
+Betty asked whether the installer would return. She wanted him to come after she had been out to the water. Bill asked what time to record; Betty chose half past two, allowing for the longer route if the water was up. He wrote her request in the gatehouse book.
+
 The mistake was not a single wrong digit. The visit reference, the equipment number, and the site identifier had been treated as if they were interchangeable. Sarah called Helen, who could see the contractor's account but not the physical visit. The account belonged to Hale Marine Services. Helen offered to request the visit sheet. Bill asked that the request carry his number, so the answer would reach someone who had actually been there.
 
 The installer left the reader as it had been and took the box back. He said the job would update when he reached the hill. Sarah waited with Helen on the phone. A status changed to complete, though the latch had not been replaced and the site question remained open. The signature field contained a dash. Sarah corrected her note: an attachment was visible; its contents were not yet confirmed. Complete was the system's state, not a description of work Betty had seen finished.
