@@ -188,3 +188,12 @@
 - Corrected Section Three’s dispatch passage to preserve the 12:04 contractor acknowledgment, its specific reference, and the separate duty-officer review of transport versus Monday’s hold decision. This corrects a material actor/status conflation in the prior draft.
 - Carried the staple/handwriting sequence, Helen’s failed current-system search, the 12:20 binder-page receipt, and the limits of the gatehouse witness’s knowledge into the integrated provenance/chronology pass.
 - No serial or Rowan-book changes were made. Whole-book audit gates remain open; no Rowan handoff is implied. Next detailed source comparison: Chapter Twenty-Two against revised Section Four.
+
+
+## 2026-12-08 — Chapter Twenty-Two source accounting
+
+- Completed the detailed source-to-revision comparison for serial Chapter Twenty-Two against revised Section Four. The detailed source-retention ledger now covers Chapters 1–22.
+- Confirmed the section opening correctly carries forward the unanswered question about Betty’s access after the reader change; Bill’s answer about her going out at two does not resolve re-entry.
+- Recorded the compressed first-contact exchange with Betty, her name confirmation and independent boundary-setting, Bill’s “whatever comes up” installer instruction, Sarah’s request to retain the old reader, the uncertainty about which number is required, and the separate-original-photograph handling for the integrated agency and evidence-provenance passes.
+- No revised manuscript or serial change was justified. Rowan’s books remain untouched; no Rowan handoff is implied.
+- Next: Chapter Twenty-Three against revised Section Four. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open.
