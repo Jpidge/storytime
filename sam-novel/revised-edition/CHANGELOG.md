@@ -145,3 +145,10 @@
 - Recorded exact clock, reception-form, technician-identity, enumeration/session-record, and written step-to-record details as compression candidates for integrated chronology, evidence-provenance, agency and consent checks. The condition-determination proceeding is anchored in the current revised section; the Ruth identity distinction and exact operational-state definition callback remain cross-section verification items.
 - Rowan's serial Chapter Sixteen critique was addressed in the existing cycle; PR #25 is merged. This whole-book source comparison does not reopen the serial review or alter the serial.
 - No revised manuscript change was justified. Next: Chapter Seventeen against revised Section Three. The whole-book integrated gates remain open; no Rowan handoff is implied.
+
+## 2026-12-07 — Chapter Seventeen source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Seventeen, “Outside,” against revised Section Three, “The Terms of Access.” The source-retention ledger now covers Chapters 1–17.
+- Section Three preserves Anne’s ownership of her account, the distinction between a referral and an access authorization, Sarah’s interested-party objection, the duty officer’s procedural-clarification requirement, David’s confession and Sarah’s chosen response, and Anne’s later arrival.
+- Recorded the 7:15 personnel-account and suspended-card state, 8:34 offer, 8:46 call, exact 9:27 objection submission, and forwarding/call sequence as chronology, record-state and agency checks. No manuscript or serial change was justified; no Rowan handoff is implied.
+- Next detailed source comparison: Chapter Eighteen against revised Section Three.
