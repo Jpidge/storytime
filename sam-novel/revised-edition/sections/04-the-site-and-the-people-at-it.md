@@ -18,7 +18,7 @@ Betty wanted to go down to the water. Sarah went with her. The track was soft in
 
 From the steps the installer called that the blank was ready. Betty turned back, card still in her possession. On the way up she tried the old reader again. At first it did not respond; the card's corner was wet. She dried it on her sleeve and tried once more. The latch moved. Sarah did not let the first failure become evidence that the number had changed.
 
-The installer then fitted the new reader and used the marked blank. Its light came on. He tested the handle from outside and asked Bill to operate the inside bar. The door opened under the bar. When Sarah asked whether the card had opened it, the installer had to look again. His screen showed a successful entry, but the physical test had not yet established that the card, rather than the bar, had released the latch.
+At two, the installer fitted the new reader and used the marked blank. Its light came on. He tested the handle from outside and pulled it twice; the latch held both times. He asked Bill to operate the inside bar. The door opened under the bar. When Sarah asked whether the card had opened it, the installer had to look again. His screen showed a successful entry, but the physical test had not yet established that the card, rather than the bar, had released the latch.
 
 The tablet supplied another discrepancy. The new line carried the site name Pier Six. The gatehouse book said South Gate. The number was valid in the system, but it identified a different place. Sarah photographed the screen with the marked card beside it and asked the installer to put the old reader back. He did so. Betty tested her card once more and got the familiar click.
 
