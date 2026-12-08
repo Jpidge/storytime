@@ -122,3 +122,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - No revised manuscript or serial change was justified. Chapters 17–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next detailed source comparison: Chapter Seventeen against revised Section Three. No Rowan handoff is implied.
 
 - **Serial Chapter 17 against revised Section 3 — detailed scene accounting completed 2026-12-07; source gate remains open:** Section 3 preserves Anne’s independent account and Sarah’s refusal to speak for her, the distinction between referral and access authorization, Sarah’s interested-party objection, the duty officer’s demand for a specified procedure, David’s confession and Sarah’s chosen response, and Anne’s later arrival. The 7:15 personnel-account/card state, 8:34 and 8:46 anchors, exact 9:27 submission, and message-forwarding sequence remain compressed for record-state, chronology and agency verification. No manuscript or serial change was justified. Chapters 18–84 and the integrated gates remain open.
+
+
+## 2026-12-07 — Chapter Eighteen source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Eighteen against revised Section Three. The detailed source ledger now covers Chapters 1–18.
+- Section Three preserves the procedure’s interruption/extension clauses and Ellen’s explicit role distinction; the separate inspector collection and its urgency; the inspector’s own spatial account and request to speak; Sarah’s request for accommodation; and the effort to obtain the inspector’s own statement.
+- Carry forward the explicit distinction between Friday’s transfer form containing Sarah’s number and the separate collection request whose reference governs the truck. Section Three signals a separate sheet but compresses Frank’s direct clarification. Also carry the visitor-sign-in exchange, Anne’s alternate Facilities contact route, the unsigned collection-request state, and the exact 10:03/10:19/10:41/10:48 anchors into the integrated provenance, agency, and chronology checks.
+- Rowan’s serial Chapter Eighteen critique was addressed and archived; PR #27 is merged. Its review cycle is not reopened by this separate whole-book source comparison.
+- No revised manuscript change was justified. Chapters 19–84 and all integrated gates remain open. Next detailed source comparison: Chapter Nineteen against revised Section Three. No Rowan handoff is implied.
