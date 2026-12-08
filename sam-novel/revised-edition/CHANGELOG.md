@@ -320,3 +320,9 @@
 - Preserved the distinction between the dispatch-supplied original visit reference, the replacement reference still separate in email, the route destination (number 26), and the return-to-office instruction. The visitor sheet was printed at 8:12 after the read-back; its corrected entrance instruction does not establish that the replacement reference was activated.
 - Confirmed the visitor records the work on the back and copies it for Betty before she signs. The early knock remains a recorded departure from the wait instruction; the preceding bell test means it is not evidence of a failed indoor bell.
 - Rowan’s Chapter Thirty-Six critique was addressed and archived; PR #64 and publication PR #65 are merged. No revised manuscript edit was justified. Chapters 37–84 and integrated gates remain open. Next: Chapter Thirty-Seven against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Seven source accounting
+
+- Added the detailed Chapter Thirty-Seven comparison to the source-retention ledger. The entry distinguishes the closed visit from the still-open collection, records the listed date and empty address, and carries the original-versus-replacement reference relationship into the integrated provenance pass.
+- Verified the archived Rowan critique and merged serial PR #66/publication PR #67; Chapter Thirty-Eight PR #68 is also merged. No serial or Rowan-book files were changed, and no full-book critique handoff was opened.
