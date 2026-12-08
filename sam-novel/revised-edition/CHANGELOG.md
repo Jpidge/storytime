@@ -136,3 +136,12 @@
 - Recorded the compressed 9:23 and 10:02–10:14 anchors, Midwest copy provenance, Anne’s 8:30 follow-up, Sarah’s exact receiving-party wording, licensing-custodian address provenance, and the consent/agency beats around David’s corrected invitation.
 - The assessment-office sequence may carry forward the notice’s consequences; check Chapters 16–21 before deciding whether any delivery detail needs restoration. No manuscript or serial change was justified.
 - Next: Chapter Sixteen against revised Section Three. The integrated chronology, evidence, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-07 — Chapter Sixteen source accounting
+
+- Completed the detailed retained/consolidated/compressed/omitted scene comparison for serial Chapter Sixteen against revised Section Three. The detailed source-retention ledger now covers Chapters 1–16.
+- Section Three preserves the assessment's central authority and consent chain: Sarah attends and answers questions without consenting to capture; Ellen's appeal jurisdiction remains distinct from Saye's assessment; the baseline is proposed as evidence; the cable stays sealed; supervised-access authorization is referred; Sarah remains free to leave.
+- Recorded exact clock, reception-form, technician-identity, enumeration/session-record, and written step-to-record details as compression candidates for integrated chronology, evidence-provenance, agency and consent checks. The condition-determination proceeding is anchored in the current revised section; the Ruth identity distinction and exact operational-state definition callback remain cross-section verification items.
+- Rowan's serial Chapter Sixteen critique was addressed in the existing cycle; PR #25 is merged. This whole-book source comparison does not reopen the serial review or alter the serial.
+- No revised manuscript change was justified. Next: Chapter Seventeen against revised Section Three. The whole-book integrated gates remain open; no Rowan handoff is implied.
