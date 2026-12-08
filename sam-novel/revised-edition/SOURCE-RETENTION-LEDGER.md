@@ -794,3 +794,12 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - The peg bag’s practical purpose and unfinished seam carry forward as domestic continuity. The revised section keeps the repair action without reproducing every stitch-level beat.
 - Rowan’s Chapter 31 critique was addressed and archived in the serial cycle; PR #54 is merged. The separate publishing PR #55 is also merged. No serial review was reopened and no serial or Rowan-book files were changed in this full-book audit.
 - Chapter 32 is the next source comparison against revised Section 4. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open.
+
+
+## 2026-12-08 — Chapter Thirty-Two source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Two against revised Section Four. The detailed source-retention ledger now covers Chapters 1–32.
+- Section Four preserves the bag's practical test without claiming that a teaspoon proves the bag's real-world carrying performance; the dispatch picture and its partially obscured button; the separate site identifier; Helen's directory lookup rather than opening/accepting the link; the request for provenance pages; and Sarah's refusal to move the visit while the reference questions remain unanswered.
+- The serial chapter's critique disposition confirms that the visit remains on hold, both site numbers are read and recorded, the Pier Six number is checked against Sarah's copy, Helen's call from outside is explained, and the picture's unsigned authorship is left unresolved. PR #56 is merged; the critique is archived. No duplicate review or serial edit was made.
+- Section Four consolidates the two directory results and the repeat request. It does not reproduce both site numbers or stage every unanswered question separately; retain those as evidence-provenance/chronology checks rather than restoring detail automatically. The focused comparison does not justify another manuscript edit.
+- Chapters 33–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. Next: Chapter Thirty-Three against revised Section Five. No Rowan handoff is implied.
