@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–36; Chapters 37–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -28,6 +28,10 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Handoff rule
 
 Do not mark the edition ready for Rowan's critique until all gates above are complete. Do not open a partial PR. The serial remains untouched; Rowan's manuscripts and revisions remain Rowan's responsibility.
+
+## Latest detailed source-accounting milestone
+
+- **Serial Chapter 36 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** Section Five preserves the dispatch-supplied original reference, the 8:12 visitor-sheet print after the instruction read-back, the corrected entrance instruction, and the completed work record/copy before Betty signs. The route to number 26 and return-to-office line are compressed; retain their distinct provenance in the integrated evidence pass. Rowan’s critique on PR #64 was addressed and archived; PR #64 and publication PR #65 are merged. No revised manuscript edit was justified. Chapters 37–84 and integrated gates remain open. Next: Chapter Thirty-Seven against revised Section Five. No Rowan handoff is implied.
 
 ## Source-to-revision pass
 
