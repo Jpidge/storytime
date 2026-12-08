@@ -224,3 +224,13 @@
 - Restored the installer’s distinction between the reader-generated test line and the job-supplied site name; Bill’s refusal to sign without a location; the unfinished visit state; removal of the selected “door released” result; and the corrected note/read-back.
 - Restored Sarah’s qualified job-number check and Betty’s independent request for a return after her water outing, at half past two, recorded by Bill.
 - Chapters 26–84 and all integrated audit gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+
+
+
+## 2026-12-08 — Chapter Twenty-Six source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Six against revised Section Four; the detailed source ledger now covers Chapters 1–26.
+- Confirmed the revised section preserves the unresolved attachment identity and distinguishes the system’s completion status from work actually completed at the gate.
+- Recorded the signature dash versus photographed blank, offline upload condition, attachment sequence, return-visit uncertainty, and book-number provenance for integrated chronology/evidence review.
+- Rowan’s Chapter Twenty-Six critique is archived and PR #44 is merged. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+- Next: Chapter Twenty-Seven against revised Section Four. Whole-book audit gates remain open.
