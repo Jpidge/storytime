@@ -102,3 +102,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - The meal and consent-sensitive domestic beats are compressed; assess their character/agency value in the integrated prose pass rather than restoring automatically.
 - Rowan’s Chapter Fourteen critique was addressed and archived; PR #21 is merged. No serial or Rowan-book changes were made.
 - Next detailed source comparison: Chapter Fifteen against revised Section Three. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
+
+
+## 2026-12-07 — Detailed source ledger: Chapter Fifteen
+
+- Completed detailed retained/consolidated/compressed/omitted scene accounting for serial Chapter Fifteen, “No,” against revised Section Three. The detailed ledger now covers Chapters 1–15.
+- The revised section preserves Ellen’s activity-record restriction, Anne’s independent account and control over it, the distinct Saye assessment authority, and the notice’s limits on entry and compulsory accompaniment.
+- Carry forward the 9:23 and 10:02–10:14 clock anchors; the Midwest copy and licensing-custodian address provenance; Anne’s 8:30 follow-up; Sarah’s exact receiving-party capacity; and the compressed consent/agency beats at David’s flat.
+- Check Chapters 16–21 to determine whether the assessment-office sequence carries forward the notice’s consequences before treating any compressed delivery detail as a required restoration. No manuscript or serial edit was justified.
+- Next detailed source comparison: Chapter Sixteen against revised Section Three. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
