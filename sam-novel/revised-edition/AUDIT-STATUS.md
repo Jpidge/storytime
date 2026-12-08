@@ -180,3 +180,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Confirmed the wet-card retry, separate bar operation, South Gate/Pier Six control, marked-card evidence, and old-reader restoration remain represented.
 - Carry the reed-marker disappearance and its unresolved physical cause into the integrated evidence/chronology pass; do not infer whether it was submerged or carried away.
 - Rowan’s Chapter Twenty-Four critique was addressed and archived; PR #40 is merged. No serial or Rowan-book changes were made. Chapters 25–84 and integrated gates remain open. Next: Chapter Twenty-Five against revised Section Four. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Five source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-Five against revised Section Four. The detailed ledger now covers Chapters 1–25.
+- Section Four now distinguishes the restored old-reader physical opening (with no tablet event) from the replacement-reader green indication and failed physical release. It also preserves the test-line/job-name provenance distinction, Bill’s refusal to sign an incomplete location statement, the unfinished visit correction/read-back, and Betty’s requested return after her water outing at half past two.
+- Keep the old-reader and replacement-reader observations separate in the evidence ledger. The job number’s persistence across a name change remains qualified by the installer (“ought to”), not confirmed.
+- Chapters 26–84 remain for detailed source accounting. Integrated chronology, character knowledge, evidence provenance, mechanism, consent/clinical boundaries, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Six against revised Section Four.
