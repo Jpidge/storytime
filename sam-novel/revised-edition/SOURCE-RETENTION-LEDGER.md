@@ -606,3 +606,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Restored the source-supported physical outcome of the old-reader baseline in Section Four: after the latch clicks, Betty pulls the door toward her. This makes the tested combination observable without implying anything about the unconnected replacement reader.
 - Carry the missing explicit hold instruction, the door/bar crossing and who remains on each side, Betty’s route-based recognition, and the omitted editable-field restraint into the integrated operational, spatial, agency and prose checks. The section spans multiple source chapters; do not expand it mechanically without checking the later sequence.
 - Detailed source accounting now covers Chapters 1–23. Chapters 24–84 and the integrated chronology, character-knowledge, evidence-provenance, locked-mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+
+
+
+## Block 24 — serial Chapter 24 → revised Section 4, “The Site and the People at It”
+
+### Chapter 24 — return from the water and the replacement-reader test
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty guides Sarah over the wet ground, demonstrates how she reads the water against the lower bolt, and sets a reed marker for tomorrow. | Section 4 preserves Betty’s practical knowledge of the route, the plank/bolts, and the reed as a comparison marker. It compresses the exact water-level observation and the return walk. | Core observation retained; exact reading and marker placement remain chronology/evidence details. |
+| The installer calls that the blank is ready. Betty asks whether he can wait; Sarah calls them back. On return, Betty’s wet card first fails at the old reader, then works after she dries it. | Section 4 preserves the failed read, explicitly identifies the wet card, and records the successful retry. | Retained with causal explanation; the control-reader baseline remains intact. |
+| The tablet’s clock turns to 2:00. The installer asks to swap the reader; Sarah confirms it can be restored if necessary, and Bill holds the door while the work proceeds. | Section 4 preserves the contingency, Bill’s help, and the swap, but did not state the clock time. | Added the source-supported 2:00 anchor to Section Four. |
+| The new reader lights; the installer presents the marked blank and pulls the handle twice. Both pulls fail. Bill then operates the inside bar, allowing the installer to pass through; the installer distinguishes the bar’s operation from card access. | Section 4 preserves the separate inside-bar release and Sarah’s observation that the card has not been shown to release the latch, but compressed the two failed outside pulls. | Added the two failed pulls and held latch before the separate bar release. This makes the physical test sequence explicit. |
+| Sarah compares the tablet’s time and number with the blank and the gatehouse book’s South Gate label; the tablet says Pier Six. She photographs the tablet and marked card, then asks for the old reader to be restored. | Section 4 preserves the two site names, marked-card photograph, and restoration of the old reader. | Retained; paired site-name control is present. |
+| The reed marker is missing when Betty returns; the track is under water and Betty says she will put it higher tomorrow. | Section 4 preserves the marker’s original purpose but not its later disappearance or the exact condition at the return. | Carry forward as an unresolved physical-provenance detail. Do not claim whether current or rising water displaced the reed without source support. |
+
+### Chapter 24 disposition
+
+- Section Four retains Rowan’s addressed corrections: the wet-card explanation, the independent inside-bar release, the South Gate/Pier Six comparison, and the removal of the unused cutters.
+- Added the exact 2:00 swap anchor and the two failed outside handle pulls, preserving the distinction between a green light, an attempted card release, and the separate inside-bar operation.
+- The reed’s disappearance remains a bounded evidence question: the source establishes that the track is under water and the marker is no longer where Betty placed it, but does not establish whether it was submerged in place or carried away. Do not invent a cause.
+- Rowan’s Chapter 24 critique is archived in sam-novel/critiques/rowan-on-ch-24.md; PR #40 is merged. No serial review was reopened.
+- Detailed source accounting now covers Chapters 1–24. Chapters 25–84 and all integrated gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
