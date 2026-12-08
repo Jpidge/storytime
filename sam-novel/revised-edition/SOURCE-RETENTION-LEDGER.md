@@ -769,3 +769,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Carry the precise box-label read-back, first-opening/no-under-tape condition, contemporaneous wording and timestamp, installer’s limited knowledge of the relationship between box and visit numbers, Betty’s not-yet-tested status at the start of the call, and the no-transfer/read-back sequence into the integrated chronology, evidence-provenance, and agency passes.
 - No revised manuscript edit was justified by this focused comparison. No serial or Rowan-book files were changed. Chapters 31–84 and all integrated gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Thirty-One against revised Section Four.
+
+
+## Block 4 — serial Chapter 31 → revised Section 4, “The Site and the People at It”
+
+### Chapter 31 — “The Peg Bag” (source title as filed)
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Immediately after Bill’s call, Sarah and Anne distinguish the visit reference from the equipment/box number; neither identifies Betty’s card. | Section 4 preserves the separate job, equipment, site and card identities, and Betty’s decision to show rather than surrender her card. The exact post-call exchange with Anne is consolidated into the domestic bag scene. | Retained; compressed |
+| Anne proposes taking the peg bag to Betty so she can carry her card; the torn seam makes the bag unusable until repaired. | Section 4 carries the cloth bag, loose seam, Anne’s repair attempt and the card-carrying purpose. The peg-bag continuity is rendered as a small cloth bag rather than a repeated prop description. | Retained; consolidated |
+| Helen reports a dispatch request to replace the earlier reference with the number from the new box, describing it as the correct record for yesterday’s visit. | Section 4 preserves Helen’s request to replace the first reference, Sarah’s refusal to accept it, and the need to keep the first test and later delivery distinct. It does not repeat all of Chapter 31’s message read-back. | Retained; compressed |
+| Sarah asks who issued the request and has Helen read the message before any acceptance. | Section 4 retains the request and the refusal to accept the replacement, but the dispatch source and full message read-back are not separately staged. | Compressed; candidate for exact provenance/chronology check |
+| Helen says the old number would disappear from her screen; Sarah asks that both visits remain separately findable until dispatch explains their relationship. | Section 4 preserves the screen-level replacement risk and Sarah’s instruction to leave both entries in place pending an explanation. The distinction between the screen and Bill’s separate book is represented elsewhere in the section but should remain explicit in the integrated evidence ledger. | Retained; compressed |
+| Sarah identifies the new number as belonging to the box taken away, with the expected card absent; Bill recorded the empty cutout before removal. | Section 4 retains the morning-kit/box distinction, the empty packing cutout recorded before removal, and the separately recorded box number. | Retained |
+| Helen sends a question rather than pressing the acceptance control; the replacement remains pending. | Section 4 says Helen sends a question and the references remain separate. The explicit button label and email-versus-accept sequence are compressed. | Retained; compressed |
+| Anne turns the bag inside out, finds the unfinished seam, and begins the repair with blue thread; Sarah clears the receipt so she can lay the seam flat. | Section 4 preserves the loose seam, teaspoon test, and domestic repair. The precise blue-thread and last-stitch details are compressed. | Retained; compressed |
+
+### Chapter 31 disposition
+
+- The revised section preserves the chapter’s central decision: do not accept a reference replacement that would erase or obscure the earlier test before the relationship between the records is established.
+- The two visit/equipment references remain separate; the new number is not allowed to overwrite the original evidence trail.
+- The dispatch source, message wording, screen-versus-book destination, and explicit acceptance-button sequence are candidates for the integrated evidence-provenance pass. The focused comparison does not establish that the revised edition needs another scene; it records exactly what has been compressed.
+- The peg bag’s practical purpose and unfinished seam carry forward as domestic continuity. The revised section keeps the repair action without reproducing every stitch-level beat.
+- Rowan’s Chapter 31 critique was addressed and archived in the serial cycle; PR #54 is merged. The separate publishing PR #55 is also merged. No serial review was reopened and no serial or Rowan-book files were changed in this full-book audit.
+- Chapter 32 is the next source comparison against revised Section 4. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open.
