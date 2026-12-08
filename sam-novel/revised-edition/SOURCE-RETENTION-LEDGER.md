@@ -700,3 +700,25 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Twenty-Seven critique was addressed in the serial cycle and archived in sam-novel/critiques/rowan-on-ch-27.md; existing PR #46 is merged. Do not reopen that review or alter the serial.
 - No Rowan-book material was changed. Chapters 28–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Eight against revised Section Four.
+
+
+## Block 28 — serial Chapter 28 → revised Section 4, “The Site and the People at It”
+
+### Chapter 28 — the visit-sheet link and the signature premise
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Bill receives the reply at the gatehouse inbox rather than his requested number; the link asks him to certify that he signed. | Section Four identifies the requested copy and the link’s false signature premise, but the channel is compressed. | Preserve the distinction between a gatehouse email inbox, the physical gate address, and the invoice post-office box. The revised text’s link should remain an electronic delivery, not a postal destination. |
+| Betty taps at the office window while Bill is at the computer and asks him to look at the grass. | Section Four preserves Betty’s independent water/grass routine but compresses this office-window staging. | Character/staging detail; assess in final prose pass. |
+| Sarah asks dispatch for the visit sheet, supplies the road address, and waits for the gate name. Dispatch reads back the service entrance but does not name a gate. | Section Four carries the separate address and unresolved South Gate/Pier Six identities, but does not explicitly record this dispatch exchange. | Carry forward: the street address supplied to dispatch contains no gate name. Do not infer that the office address identifies either site. |
+| Sarah says Bill did not sign. Dispatch does not read the correction back before offering to resend the link. | Section Four preserves the unsigned state and the request for the complete sheet, but compresses the unacknowledged correction. | Keep no signature distinct from the dash placeholder and from dispatch’s later file delivery; verify whether the office actually acknowledged the correction. |
+| Dispatch says the file contains a test and a note. Helen initially sees one attachment; Bill directs her to the next page, where his spoken account follows the test and names both sites. | Section Four preserves the test/note sequence and Bill’s account on the later page. | Retained. Keep the attachment’s two-page order distinct from the initial single attachment indicator. |
+| Bill records when he opens and closes the page; Sarah asks him to preserve the book record while the link remains available. | Section Four retains Bill’s record-keeping and the printed-copy trail, but compresses the open/close timestamps. | Carry exact access-time anchors into chronology/provenance reconciliation. |
+
+### Chapter 28 disposition
+
+- Detailed source accounting now covers Chapters 1–28. The revised Section Four preserves the substantive test/note sequence and the distinction between the electronic status, the unsigned visit, and the physical work observed at South Gate.
+- Rowan’s critique on existing PR #48 was addressed and archived in sam-novel/critiques/rowan-on-ch-28.md; PR #48 is merged. The archived disposition clarifies the gatehouse inbox, establishes that the street address carries no gate name, and has dispatch acknowledge the missing signature. Do not reopen that serial review.
+- Carry the dispatch address read-back, the unacknowledged/acknowledged signature correction, and the page-open/page-close times into the integrated chronology and evidence-provenance pass. No further manuscript edit was justified by this source comparison.
+- No serial or Rowan-book changes were made. Chapters 29–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Nine against revised Section Four.
