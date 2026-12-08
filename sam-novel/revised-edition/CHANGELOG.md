@@ -243,3 +243,11 @@
 - Restored the name/job-number read-back and Bill’s bounded after-two availability in the visit-sheet request. Kept South Gate and Pier Six distinct and unresolved.
 - Recorded the passing-bus beat as omitted local staging for the later prose pass. Rowan’s serial critique is already archived and PR #46 is merged; no serial or Rowan-book changes were made.
 - Next: Chapter Twenty-Eight against revised Section Four. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Eight source accounting
+
+- Completed detailed comparison of serial Chapter Twenty-Eight against revised Section Four; the source ledger now covers Chapters 1–28.
+- Recorded the dispatch address read-back with no gate name, the gatehouse inbox versus physical/invoice address distinction, the missing-signature correction and dispatch acknowledgement, and the open/close page timestamps for integrated chronology and provenance checks.
+- Rowan's Chapter Twenty-Eight critique was addressed and archived; existing PR #48 is merged. No serial review was reopened and no serial or Rowan-book files were changed.
+- Chapters 29–84 and all integrated audit gates remain open. Next source comparison: Chapter Twenty-Nine. No Rowan handoff is implied.
