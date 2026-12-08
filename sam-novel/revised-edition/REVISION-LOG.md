@@ -93,3 +93,10 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 ## 2026-12-07 — detailed source comparison
 
 - **Section 1 — serial Chapter 4:** restored the separate authorization for continued power, the “Received” event type under the “Last installation or stock event” heading, and Sarah’s explicit consent to attach her dispute to the Authority request for the transferred job packet. These preserve the distinction between custody, power, a receipt, an installation, and consent to further record transfer. Detailed scene accounting is in SOURCE-RETENTION-LEDGER.md. The serial remains unchanged.
+
+ 
+## 2026-12-08 — Section Four source clarification (serial Chapter 27)
+
+- In “The Site and the People at It,” clarified the distinction between Bill’s 2:00 test start and the tablet photograph’s 2:03 timestamp; identified the separate dash image as Helen’s screen and stated that neither photograph records Bill’s spoken account.
+- Restored the name/job-number read-back and Bill’s after-two availability in the visit-sheet request. Kept South Gate and Pier Six named but unresolved, and did not treat availability as a confirmed appointment.
+- This is a source-supported clarification in the separate full-book edition only. The serial and Rowan’s books remain untouched. Detailed source accounting is in SOURCE-RETENTION-LEDGER.md.
