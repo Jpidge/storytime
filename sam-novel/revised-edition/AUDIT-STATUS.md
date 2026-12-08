@@ -248,3 +248,6 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 34 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** confirmed Ruth’s limited screen-identification role, the distinction between the picture’s site and the booked address, and the two-note front-door bell test. Restored Helen’s explicit full-picture receipt/read-back and Bill’s read-back cross-checked against Sarah’s receipt before the separate booking-address question. Rowan’s critique on PR #60 was addressed and archived; PR #60 and publication PR #61 are merged. Chapters 35–84 and all integrated gates remain open. Next: Chapter Thirty-Five against revised Section Five.
+
+
+- **Serial Chapter 35 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** confirmed the address read-back, original booking/replacement-reference distinction, side-entrance correction, dispatch confirmation and two-record boundary. Clarified Anne’s “ring once” envelope note as the household reminder. Rowan’s critique on PR #62 was addressed and archived; PR #62 is merged. Chapters 36–84 and integrated gates remain open. Next: Chapter Thirty-Six against revised Section Five.
