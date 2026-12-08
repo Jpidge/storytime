@@ -251,3 +251,13 @@
 - Recorded the dispatch address read-back with no gate name, the gatehouse inbox versus physical/invoice address distinction, the missing-signature correction and dispatch acknowledgement, and the open/close page timestamps for integrated chronology and provenance checks.
 - Rowan's Chapter Twenty-Eight critique was addressed and archived; existing PR #48 is merged. No serial review was reopened and no serial or Rowan-book files were changed.
 - Chapters 29–84 and all integrated audit gates remain open. Next source comparison: Chapter Twenty-Nine. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Nine source accounting and Section Four correction
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Nine against revised Section Four. The detailed source ledger now covers Chapters 1–29.
+- Clarified the installer’s question about the new card: he meant the card listed as delivered in that morning’s kit, distinct from the card he had taken away.
+- Restored the exact box-number comparison: the first group matches the job number on Sarah’s receipt; the second begins with a different digit. Bill requests a repeat and Sarah records the number separately.
+- The Pier Six/South Gate discrepancy is explicit in Section Four. Carry Betty’s independent recognition and Sarah’s prior work at Pier Six into the character-knowledge/agency pass rather than inventing a date.
+- Rowan’s Chapter Twenty-Nine critique was addressed and archived; existing PR #50 is merged. No serial review was reopened. No serial or Rowan-book files were changed.
+- Chapters 30–84 and all integrated audit gates remain open. No Rowan handoff is implied. Next: Chapter Thirty against revised Section Four.
