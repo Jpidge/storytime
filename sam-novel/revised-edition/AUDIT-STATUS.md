@@ -162,3 +162,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - The site visit preserves the later physical tests and record discrepancies. Carry the compressed first-contact exchange, Betty’s direct self-identification and boundary-setting, the installer’s “whatever comes up” rule, the request to keep the old reader connected, Sarah’s uncertainty about the required number, and the separate original photographs into the agency, technical-provenance, and chronology passes.
 - No manuscript or serial change was justified by this comparison. Rowan’s manuscripts remain untouched; no critique handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Three against revised Section Four. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open.
+
+
+## 2026-12-08 — Chapter Twenty-Three source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Three against revised Section Four. The detailed source ledger now covers Chapters 1–23.
+- Confirmed the receipt comparison: the grey proposed value matches the surviving second serial. Section Four keeps the replacement uncommitted and preserves the blank-card workaround and old-reader baseline.
+- Restored the explicit door-opening result of the old-reader baseline in Section Four. The old card now visibly releases the latch and opens the door; this remains distinct from the untested replacement.
+- Carry the explicit hold instruction, threshold/bar crossing, spatial positions, Betty’s route-based recognition, and editable-field restraint into integrated chronology, operational-continuity, agency and prose checks.
+- Rowan’s Chapter Twenty-Three critique was addressed and archived in the existing cycle; PR #38 is merged. No serial or Rowan-book changes were made. Chapters 24–84 and the integrated gates remain open. Next: Chapter Twenty-Four against revised Section Four. No Rowan handoff is implied.
