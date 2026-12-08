@@ -269,3 +269,12 @@
 - Confirmed that the revised section distinguishes the morning-kit card from the test card, preserves the empty packing cutout, the installer’s lack of the earlier printed page, the request for a timed copy, and Betty’s limited voluntary disclosure of her card.
 - Recorded the remaining exact sequence and provenance checks: flap-label read-back, first-opening/no-under-tape condition, contemporaneous wording and timestamp, box-versus-visit identifier limits, Betty’s not-yet-tested status at the start of the call, and Bill’s read-back of the card digits.
 - No manuscript correction was justified by this focused comparison. No serial or Rowan-book files were changed. Chapters 31–84 and the integrated gates remain open. No Rowan handoff is implied. Next: Chapter Thirty-One against revised Section Four.
+
+
+## 2026-12-08 — Chapter Thirty-One source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Thirty-One against revised Section Four. The detailed source ledger now covers Chapters 1–31.
+- Confirmed the revised section preserves the separation of visit, equipment, site and card identities; the empty packing cutout; the risk of overwriting the earlier reference; Sarah’s instruction to retain both entries; and the domestic bag-repair continuity.
+- Recorded the compressed dispatch-message/read-back and screen-versus-book destination distinctions for the integrated evidence-provenance pass. No additional manuscript correction was justified by this focused comparison.
+- Rowan’s Chapter Thirty-One critique was addressed and archived; PR #54 is merged, and the separate publishing PR #55 is merged. No serial review was reopened; no serial or Rowan-book files were changed.
+- Chapters 32–84 and all integrated audit gates remain open. Next: Chapter Thirty-Two against revised Section Four. No Rowan handoff is implied.
