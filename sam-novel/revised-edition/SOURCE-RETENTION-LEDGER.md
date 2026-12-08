@@ -677,3 +677,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter 26 critique was submitted on existing PR #44 and is archived in `sam-novel/critiques/rowan-on-ch-26.md`; PR #44 is merged. The archived disposition records the revision’s challenge to the completion status, retention of attachment uncertainty, signature explanation, book-number provenance, key staging, and unconfirmed return. Do not reopen the serial review.
 - No full-book manuscript edit was justified by this source comparison. No serial or Rowan-book changes were made. Chapters 27–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter 27 against revised Section Four.
+
+ 
+## Block 27 — serial Chapter 27 → revised Section 4, “The Site and the People at It”
+
+### Chapter 27 — the spoken account, the book, and the request
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Helen distinguishes the gate address from the invoice address; the latter is a post-office box with a named account holder, later identified as Hale Marine Services. | Section 4 retains the separate invoice address and identifies the contractor account as Hale Marine Services, but compresses Helen’s address read-back and the dispatch offer. | Retained; compressed. Keep the invoice destination distinct from the physical site and the job reference. |
+| Anne watches the bus slow at the post and pass without opening its doors; she remarks that the driver can see the post but cannot see the people in the car. | Section 4 omits this passing-bus beat. It does not change the visit, evidence, or access chain; its possible connection to Anne’s earlier missed bus remains a small character/staging question. | Omitted as non-load-bearing staging; leave for the final prose pass rather than importing it automatically. |
+| Bill asks whether Sarah can see a copy of what he said. Sarah starts to offer two photographs, then recognizes that one records the dash on Helen’s screen and the other the tablet before the note was saved; neither captures Bill’s spoken words. The job attachment remains visible but unidentified. | Section 4 preserves the unconfirmed attachment and Bill’s request for the visit sheet, but its prior compression did not state why the photographs could not answer his question. | Restored in Section 4: the two images’ subjects and their inability to document Bill’s spoken account are explicit. The attachment’s identity remains unresolved. |
+| Bill writes the test start as 2:00 and checks it against the tablet photograph taken at 2:03. He records the installer’s account of the green indication and failed latch, then writes South Gate and Pier Six with a question mark rather than choosing between them. | Section 4 already retained Bill’s independent book entry, the two site names, and the question mark, but omitted the explicit distinction between the start time and the later photograph time. | Restored in Section 4: 2:00 is the start; 2:03 is the photograph’s later timestamp. The two site names remain explicit and unresolved. |
+| Bill asks Helen to request the visit sheet. He supplies the name from the preceding book page and the job number from Sarah’s receipt; Helen reads both back. He leaves his number and says he will be available after two the next day. | Section 4 retained the request for the visit sheet but compressed the requester/name and job-number read-back and Bill’s availability. | Restored in Section 4 as request provenance and a bounded return-contact window; no visit is treated as confirmed merely because Bill is available. |
+
+### Chapter 27 disposition
+
+- Detailed source accounting now covers Chapters 1–27. Section Four preserves the distinction between a screen image, an attachment indicator, a handwritten account, and the contractor’s requested visit sheet.
+- The Section Four revision now states the photograph’s 2:03 time separately from Bill’s 2:00 test start; it also makes explicit that neither photograph records his spoken words. The existing South Gate/Pier Six question mark remains unresolved rather than being converted into a site determination.
+- The request’s name/job-number read-back and Bill’s after-two availability are restored as a request trail, not as proof that a return visit was scheduled. The invoice post-office box remains distinct from the gate address.
+- The bus beat is omitted from the revised section as local staging; retain it as a possible character-texture consideration for the prose pass, not an evidence-chain omission.
+- Rowan’s Chapter Twenty-Seven critique was addressed in the serial cycle and archived in sam-novel/critiques/rowan-on-ch-27.md; existing PR #46 is merged. Do not reopen that review or alter the serial.
+- No Rowan-book material was changed. Chapters 28–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Eight against revised Section Four.
