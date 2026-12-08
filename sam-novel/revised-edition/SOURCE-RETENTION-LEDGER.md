@@ -840,3 +840,24 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Thirty-Four critique was addressed and archived in the serial cycle; PR #60 is merged and publication PR #61 is merged. The critique is not reopened by this full-book comparison.
 - No serial or Rowan-book files were changed. Chapters 35–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Thirty-Five against revised Section Five.
+
+
+## Block 5 — serial Chapter 35 → revised Section 5, “Correcting the Visit”
+
+### Chapter 35 — the booking address, old instruction, and household copy
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty and Anne use a pencil tied to the table as a household writing tool; Anne draws two boxes on an envelope flap. | Section Five preserves the envelope as the household’s separate note surface, though the pencil/string and two-box setup are compressed. | Retained; compressed. |
+| Helen opens the original appointment from its email, reads the road and house number, and Sarah reads back twenty-six against Betty’s own address. | Section Five retains the original appointment, the correct street/house number distinction, and the later correction from sixty-two to twenty-six. | Retained; cross-chapter consolidated. |
+| The original booking carries the old reference; the replacement remains in the email and is not yet confirmed for use on the booking. | Section Five preserves the old reference on the booking and the replacement’s absence from the visitor sheet, while compressing Sarah’s explicit “use unconfirmed” note. | Retained; exact status wording compressed. Carry the reference authority distinction into the integrated provenance pass. |
+| The booking’s side-entrance instruction conflicts with Betty’s lived knowledge of the property; she directs the visitor to the front door, ring once, and allow time. | Section Five retains the wrong neighbouring path, Betty’s correction, and the front-door/ring-once/wait instruction. | Retained. |
+| Helen can see only a Save control; Sarah asks for the instruction to be sent by email and read back from the visitor’s sheet before the booking is treated as corrected. | Section Five preserves dispatch’s read-back and distinguishes the old history from the visitor’s corrected sheet. | Retained; compressed. |
+| Sarah records the old instruction, Betty’s words, and the read-back time; Anne writes “ring once” on the envelope as the household’s own reminder. | Section Five preserves Anne’s separate envelope note and timekeeping but did not specify the “ring once” household reminder. | Restored: the envelope flap now carries “ring once” as a household copy, explicitly separate from the visitor’s instruction. |
+
+### Chapter 35 disposition
+
+- Detailed source accounting now covers serial Chapters 1–35. Section Five preserves the address correction, original-booking versus replacement-reference distinction, side-entrance correction, dispatch read-back, and separate household record.
+- Clarified the envelope’s “ring once” note as the household’s reminder, not a second visitor instruction.
+- Rowan’s Chapter Thirty-Five critique was addressed and archived; PR #62 is merged. Its disposition confirms the house-number read-back, reference distinction, visitor-sheet instruction, and household reminder. No serial review was reopened.
+- No serial or Rowan-book files were changed. Chapters 36–84 and all integrated audit gates remain open. Next: Chapter Thirty-Six against revised Section Five. No Rowan handoff is implied.
