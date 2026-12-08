@@ -161,3 +161,12 @@
 - Recorded the transfer-paper/reference distinction, David’s visitor-sign-in offer, Anne’s alternate Facilities contact route, the unsigned request state, and exact clock anchors as candidates for integrated provenance, agency, and chronology checks. No automatic restoration was made.
 - Rowan’s Chapter Eighteen critique is already addressed and archived; PR #27 is merged. No serial or Rowan-book changes were made.
 - Next detailed source comparison: Chapter Nineteen against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Nineteen source accounting
+
+- Completed the detailed source-to-revision comparison for serial Chapter Nineteen against revised Section Three; the detailed ledger now covers Chapters 1–19.
+- Confirmed the inspector’s own statement and pre-submission approval, correction of Ellen’s paraphrase, Sarah’s non-substitution, the Facilities work-order dilemma, and the inspector’s chosen corridor crossing are preserved.
+- Recorded the 11:06 and 11:21 clock anchors, fitter/custodian disclosure question, city-van distinction, and phone/desk-line logistics for integrated chronology, provenance, and agency checks. No manuscript or serial change was justified.
+- Rowan’s Chapter Nineteen critique is already addressed and archived; PR #30 is merged. No serial or Rowan-book changes were made.
+- Next detailed source comparison: Chapter Twenty against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
