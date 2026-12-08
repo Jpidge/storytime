@@ -179,3 +179,12 @@
 - Recorded the 11:27 receptionist walk, 11:42 duty-officer message, front-step exchange, and Frank-to-Joan handover for integrated chronology, agency and prose checks.
 - Flagged a cross-chapter evidence/knowledge question: Chapter Twenty ends with the second serial number unidentified, while Section Three gives a south-flood-gate return-to-service entry and a gatehouse answer. Verify against Chapter Twenty-One and the later evidence chain before classifying this as consolidation or a continuity defect. No automatic restoration was made.
 - No manuscript or serial edit was justified. Next: Chapter Twenty-One against revised Section Three. Whole-book audit gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-One source accounting and Section Three correction
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-One against revised Section Three. The detailed source ledger now covers Chapters 1–21.
+- Resolved the Chapter Twenty cross-chapter serial-number question: Chapter Twenty-One supplies the older binder page and subsequent gatehouse query. The crossed-out date supports a destination lead, not an arrival date; the gatehouse worker’s statement is limited to what was present when his shift began.
+- Corrected Section Three’s dispatch passage to preserve the 12:04 contractor acknowledgment, its specific reference, and the separate duty-officer review of transport versus Monday’s hold decision. This corrects a material actor/status conflation in the prior draft.
+- Carried the staple/handwriting sequence, Helen’s failed current-system search, the 12:20 binder-page receipt, and the limits of the gatehouse witness’s knowledge into the integrated provenance/chronology pass.
+- No serial or Rowan-book changes were made. Whole-book audit gates remain open; no Rowan handoff is implied. Next detailed source comparison: Chapter Twenty-Two against revised Section Four.
