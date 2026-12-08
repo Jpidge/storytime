@@ -255,3 +255,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 35 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** confirmed the address read-back, original booking/replacement-reference distinction, side-entrance correction, dispatch confirmation and two-record boundary. Clarified Anne’s “ring once” envelope note as the household reminder. Rowan’s critique on PR #62 was addressed and archived; PR #62 is merged. Chapters 36–84 and integrated gates remain open. Next: Chapter Thirty-Six against revised Section Five.
+
+
+## 2026-12-08 — Chapter Thirty-Seven source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Seven against revised Section Five; the detailed ledger now covers Chapters 1–37.
+- Confirmed the revised section preserves the closed-visit/open-collection distinction, Betty’s concern about removal, the test-unit description, the listed collection date, and the empty-address issue and later correction.
+- Carry the original visit reference versus replacement collection reference into the integrated evidence-provenance pass: the section keeps the two transactions separate but does not explicitly identify the collection reference in this passage. Also verify the exact date against the later Tuesday sequence, the read-back procedure, and van staging.
+- Rowan’s Chapter Thirty-Seven critique was addressed and archived; PR #66 and publication PR #67 are merged. PR #68 for Chapter Thirty-Eight is also merged. No serial review was reopened; no serial or Rowan-book files were changed.
+- Chapters 38–84 and all integrated audit gates remain open. Next: Chapter Thirty-Eight against revised Section Five. No Rowan handoff is implied.
