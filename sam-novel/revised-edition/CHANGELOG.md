@@ -285,3 +285,12 @@
 - Completed the detailed source-to-revision comparison for serial Chapter Thirty-Two against revised Section Four; the ledger now covers Chapters 1–32.
 - Recorded the retained bag test, unsigned dispatch picture, separate site identifier, safe directory lookup, provenance-page request and explicit hold on moving the visit. The serial critique disposition and merged PR #56 were checked; no review was duplicated.
 - Carried the two site-number records and the unanswered dispatch requests into integrated evidence-provenance/chronology checks. No additional revised-manuscript edit was justified. Next: Chapter Thirty-Three against revised Section Five.
+
+
+## 2026-12-08 — Chapter Thirty-Three source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Three against revised Section Five; the ledger now covers Chapters 1–33.
+- Recorded the retained bag/key test and the separation of original visit reference, replacement reference, first test, delivery, and site questions. The screen heading is not treated as proof of the booked visit location.
+- Carried the compressed receipt-side site question and Betty’s address read-back into the integrated evidence-provenance, chronology, and agency checks. No further revised-manuscript edit was justified.
+- Verified Rowan’s Chapter Thirty-Three critique disposition and merged PR #58; no serial review was reopened. No serial or Rowan-book files were changed.
+- Chapters 34–84 and the integrated audit gates remain open. Next: Chapter Thirty-Four against revised Section Five. No Rowan handoff is implied.
