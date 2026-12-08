@@ -294,3 +294,12 @@
 - Carried the compressed receipt-side site question and Betty’s address read-back into the integrated evidence-provenance, chronology, and agency checks. No further revised-manuscript edit was justified.
 - Verified Rowan’s Chapter Thirty-Three critique disposition and merged PR #58; no serial review was reopened. No serial or Rowan-book files were changed.
 - Chapters 34–84 and the integrated audit gates remain open. Next: Chapter Thirty-Four against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Four source accounting and Section Five correction
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Thirty-Four against revised Section Five. The detailed ledger now covers Chapters 1–34.
+- Restored explicit confirmation that Helen received the complete picture on the existing thread and read the site heading/number; restored Bill’s read-back checked against Sarah’s separate receipt before the booking-address question is opened.
+- Confirmed the section preserves Ruth’s limited help-desk role, separates the picture’s Pier Six screen from the actual booked address, and retains the two-note front-door bell test and correct-address instruction.
+- Rowan’s critique on PR #60 was addressed and archived; PR #60 and publication PR #61 are merged. No serial review was reopened.
+- No serial or Rowan-book files were changed. Chapters 35–84 and all integrated audit gates remain open. Next: Chapter Thirty-Five against revised Section Five. No Rowan handoff is implied.
