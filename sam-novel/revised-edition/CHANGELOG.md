@@ -215,3 +215,12 @@
 - Restored the exact 2:00 reader-swap anchor and the two failed outside handle pulls before the separate inside-bar release. This keeps the card test distinct from the door-bar test.
 - Carried the missing reed-marker outcome into the evidence/chronology pass without inventing whether water submerged it or the current carried it away.
 - Rowan’s Chapter Twenty-Four critique is archived and PR #40 is merged. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Twenty-Five source accounting and Section Four correction
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-Five against revised Section Four. The detailed source ledger now covers Chapters 1–25.
+- Restored the post-reassembly old-reader test: Betty’s card physically opens the door, while the old reader produces no tablet event. This remains distinct from the replacement-reader test’s green indication and failed physical release.
+- Restored the installer’s distinction between the reader-generated test line and the job-supplied site name; Bill’s refusal to sign without a location; the unfinished visit state; removal of the selected “door released” result; and the corrected note/read-back.
+- Restored Sarah’s qualified job-number check and Betty’s independent request for a return after her water outing, at half past two, recorded by Bill.
+- Chapters 26–84 and all integrated audit gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
