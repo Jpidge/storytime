@@ -861,3 +861,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Clarified the envelope’s “ring once” note as the household’s reminder, not a second visitor instruction.
 - Rowan’s Chapter Thirty-Five critique was addressed and archived; PR #62 is merged. Its disposition confirms the house-number read-back, reference distinction, visitor-sheet instruction, and household reminder. No serial review was reopened.
 - No serial or Rowan-book files were changed. Chapters 36–84 and all integrated audit gates remain open. Next: Chapter Thirty-Six against revised Section Five. No Rowan handoff is implied.
+
+
+## Block 5 — serial Chapter 36 → revised Section 5, “Correcting the Visit”
+
+### Chapter 36 — the visitor’s sheet, reference authority, and the household copy
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The visitor rings once, knocks before Betty reaches the door, then acknowledges he should have waited; Betty says the bell works from the kitchen. | Section Five retains the ring followed by the knock and the apology. The preceding front-door test establishes that the bell is heard inside; the visitor’s inability to hear it outside is not evidence that it failed indoors. | Retained across Chapters 34–36; the early knock remains an observable departure from the wait instruction, not proof of a bell fault. |
+| The visitor checks Betty’s printed name before proceeding and confirms the entrance instruction: front door, ring once, wait. | Section Five preserves the printed-name check and the corrected visitor instruction on his sheet. | Retained; the sheet’s instruction is distinct from its reference number. |
+| Sarah compares the visit sheet’s reference with her receipt. The visitor says dispatch gave him the original reference that morning; he cannot find the replacement number on his sheet. | Section Five states that the visitor’s sheet carries the original reference and that the replacement is absent. | Retained; the source makes the dispatch authority explicit. Do not imply the replacement was active merely because it existed in Helen’s email. |
+| The sheet’s reverse has three lines: print time, route, and return instruction. The visitor reads 8:12; Sarah checks it against Helen’s earlier read-back. The route ends at number 26; the third line says to return the sheet to the office. | Section Five preserves the 8:12 print time and the fact that it followed dispatch’s read-back, but compresses the explicit read-back of the route and the return-to-office line. | Partially retained. Keep the route destination (26) separate from the reference identifier and preserve the return-to-office instruction as document-routing provenance in the integrated evidence pass. |
+| Sarah records “8:12, original reference on visit sheet” and keeps the replacement on its own line. | Section Five retains the original reference on the visitor’s sheet and the separate replacement-reference query, but not this exact contemporaneous note. | Relationship retained; exact note compressed. Carry the distinction into the integrated chronology. |
+| The visitor opens his case carefully, lays down fitted brown paper, and removes the tray; Anne records both ring and knock in separate boxes and writes the time. | Section Five compresses the case staging and Anne’s two-box household record. | Case staging and Anne’s contemporaneous record are omitted from the revised section; preserve as intentional local texture unless the final pacing pass finds a causal need. |
+| Betty asks whether the sheet records the work. The visitor distinguishes the blank for Betty’s name from the work written on the back, then completes the work record and copies the two lines for her before she signs. | Section Five says he writes the work on the back and makes a copy, but compresses the explicit distinction between the signature blank and the work record. | Functional outcome retained. The source’s explicit clarification resolves the ambiguous blank and should remain clear in the integrated record/consent check. |
+
+### Chapter 36 disposition
+
+- Detailed source-to-revision accounting now covers serial Chapters 1–36. Section Five retains the original reference actually supplied by dispatch, the current 8:12 visitor-sheet print, the corrected entrance instruction, the address route, and the completed work/copy before Betty signs.
+- Preserve three separate identifiers/fields in the integrated provenance pass: the visit reference, the route destination (number 26), and the return-to-office instruction. The replacement reference remains separate and is not shown as active on this visit.
+- Rowan’s critique on PR #64 was addressed and archived; the review disposition confirms dispatch’s reference authority, the print-time/route read-back, and the visitor’s completed work record on both copies before signature. PR #64 and publication PR #65 are merged. No serial review was reopened.
+- No revised-manuscript correction was justified by this focused comparison. No serial or Rowan-book files were changed. Chapters 37–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Thirty-Seven against revised Section Five.
