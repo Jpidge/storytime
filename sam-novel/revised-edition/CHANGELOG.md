@@ -234,3 +234,12 @@
 - Recorded the signature dash versus photographed blank, offline upload condition, attachment sequence, return-visit uncertainty, and book-number provenance for integrated chronology/evidence review.
 - Rowan’s Chapter Twenty-Six critique is archived and PR #44 is merged. No serial or Rowan-book changes were made; no Rowan handoff is implied.
 - Next: Chapter Twenty-Seven against revised Section Four. Whole-book audit gates remain open.
+
+ 
+## 2026-12-08 — Chapter Twenty-Seven source accounting and Section Four clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Twenty-Seven; the ledger now covers Chapters 1–27.
+- Clarified the 2:00 test-start versus 2:03 tablet-photograph timestamps and stated that the two photographs show screen states, not Bill’s spoken account.
+- Restored the name/job-number read-back and Bill’s bounded after-two availability in the visit-sheet request. Kept South Gate and Pier Six distinct and unresolved.
+- Recorded the passing-bus beat as omitted local staging for the later prose pass. Rowan’s serial critique is already archived and PR #46 is merged; no serial or Rowan-book changes were made.
+- Next: Chapter Twenty-Eight against revised Section Four. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
