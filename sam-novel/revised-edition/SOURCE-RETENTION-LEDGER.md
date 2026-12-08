@@ -629,3 +629,25 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - The reed’s disappearance remains a bounded evidence question: the source establishes that the track is under water and the marker is no longer where Betty placed it, but does not establish whether it was submerged in place or carried away. Do not invent a cause.
 - Rowan’s Chapter 24 critique is archived in sam-novel/critiques/rowan-on-ch-24.md; PR #40 is merged. No serial review was reopened.
 - Detailed source accounting now covers Chapters 1–24. Chapters 25–84 and all integrated gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+
+
+## Block 25 — serial Chapter 25 → revised Section 4, “The Site and the People at It”
+
+### Chapter 25 — restored reader, job record, and Betty’s return request
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The installer secures the old reader; Betty tests her bent card and physically opens the door. The old reader produces no tablet event. | Section Four previously said only that the old reader had been restored and Betty got a familiar click. It did not carry the post-reassembly physical opening or the absence of a tablet event. | Restored both observations, keeping the old-reader retest distinct from the failed replacement-reader test. |
+| Sarah enlarges the photograph; Helen asks whether the displayed line came from the reader or the job sheet. The installer distinguishes the test line from the job-supplied site name. | Section Four carried the general mismatch but not the installer’s explicit source distinction. | Restored the two provenance sources so a test event is not mistaken for the job’s site label. |
+| The job opens to Pier Six above an empty signature field. Bill refuses to sign without a location; the installer saves the visit unfinished, removes the selected “door released” result, and records the green indication separately from the latch’s failure. | Section Four described a later status as complete and a dash in the signature field, but omitted this live correction and the distinction between the selected result and the observed physical outcome. | Restored the contemporaneous challenge, unfinished state, correction, and read-back. Preserve this separate from later status changes and attachments. |
+| Sarah asks for both Pier Six and South Gate in the note; the installer reads it back. Sarah records the job number and asks whether it survives a name change; the installer says it ought to. | The existing section retained the two names and later references, but not this bounded uncertainty about job-number stability. | Restored the paired names, read-back, and qualified—not guaranteed—number continuity. Carry exact job-number/reference linkage into the provenance pass. |
+| Betty asks whether the installer will return and requests a visit after her water outing; she chooses half past two, with a longer route if the water is up. Bill records her requested time. | Section Four retained later delivery and record-routing events but omitted Betty’s own return condition and the time she chose. | Restored Betty’s independent scheduling request and Bill’s recording of it; verify against the subsequent visit sequence. |
+
+### Chapter 25 disposition
+
+- Detailed source accounting now covers Chapters 1–25. The chapter’s material addition is not merely another old-reader click: it is a post-reassembly physical opening with no tablet event, alongside the separate replacement-reader test record.
+- Revised Section Four now distinguishes the reader-generated test line from the job-supplied site name, preserves Bill’s refusal to certify an incomplete location statement, and records the installer’s correction as an unfinished visit rather than a completed door release.
+- Betty’s request for the return visit after her water outing, at half past two, is restored as her own condition and choice.
+- The earlier green indication and failed physical release remain attached to the replacement-reader test; the later physical opening belongs to the restored old reader. Do not merge these into one test result.
+- No serial or Rowan-book changes were made. Rowan’s Chapter 25 critique state was checked as part of the repository review; no new review cycle was opened or duplicated.
+- Next detailed source comparison: Chapter 26 against revised Section Four. All integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
