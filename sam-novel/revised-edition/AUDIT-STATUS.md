@@ -143,3 +143,13 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 
 
 - **Serial Chapter 20 against revised Section 3 — detailed source accounting completed 2026-12-08; source gate remains open:** Section 3 preserves the inspector’s self-directed reception/vestibule exploration, loading-door distinction, door accommodation, provisional collection pause and second serial-number clue. Carry the 11:27 receptionist walk and 11:42 duty-officer message into chronology; assess the omitted Sarah/David front-step exchange and Frank-to-Joan handover in the agency/prose pass. The source ends with the second serial number unidentified, while Section 3 supplies a south-flood-gate return-to-service entry and gatehouse answer. Verify this against Chapter 21 and the later evidence chain before deciding whether it is a valid consolidation or a character-knowledge/provenance defect. No manuscript or serial edit was justified. The detailed source ledger now covers Chapters 1–20; Chapters 21–84 and all integrated gates remain open. Next: Chapter Twenty-One against revised Section Three. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Detailed source ledger: Chapter Twenty-One
+
+- Completed the detailed source-to-revision comparison for serial Chapter Twenty-One against revised Section Three. The detailed source ledger now covers Chapters 1–21.
+- Resolved the Chapter Twenty serial-number cross-chapter question: Chapter Twenty-One supplies the binder page and gatehouse query. The crossed-out date does not establish arrival timing; the gatehouse statement is limited to presence when the worker came on shift.
+- Corrected Section Three’s dispatch record to distinguish the 12:04 contractor acknowledgment and its reference from the duty officer’s separate transport review and Monday’s hold decision.
+- Remaining Chapter Twenty-One provenance/chronology checks: binder staple and handwriting order, Helen’s failed current-system correction, exact 12:20 page receipt, and scope of the gatehouse witness’s knowledge.
+- No serial or Rowan-book changes were made. The source-to-revision gate and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Two against revised Section Four.
