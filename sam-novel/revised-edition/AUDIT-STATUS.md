@@ -111,3 +111,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Carry forward the 9:23 and 10:02–10:14 clock anchors; the Midwest copy and licensing-custodian address provenance; Anne’s 8:30 follow-up; Sarah’s exact receiving-party capacity; and the compressed consent/agency beats at David’s flat.
 - Check Chapters 16–21 to determine whether the assessment-office sequence carries forward the notice’s consequences before treating any compressed delivery detail as a required restoration. No manuscript or serial edit was justified.
 - Next detailed source comparison: Chapter Sixteen against revised Section Three. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s critique PR until all gates are complete.
+
+
+## 2026-12-07 — Detailed source ledger: Chapter Sixteen
+
+- Completed the focused scene-level comparison of serial Chapter Sixteen against revised Section Three. The detailed source-retention ledger now covers Chapters 1–16.
+- Section Three preserves the assessment's causal spine, Sarah's attendance without consent to capture, the separate jurisdiction of Ellen's appeal and Saye's assessment, the baseline's evidentiary purpose, the sealed cable, the supervised-access referral, and Sarah's freedom to leave.
+- Recorded the compressed 6:40–8:28 chronology, Anne's rescheduled call, David's conditional presence, the reception form's exact false statement, the technician's identity distinction, the enumeration/session-record sequence, and the written step-to-record safeguard for integrated verification.
+- The current revised section anchors the “condition determination” within Saye's assessment. The exact Ruth identity distinction and shared operational-state wording remain cross-section checks against Rowan's already-addressed serial critique; do not reopen PR #25.
+- No revised manuscript or serial change was justified. Chapters 17–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next detailed source comparison: Chapter Seventeen against revised Section Three. No Rowan handoff is implied.
