@@ -127,3 +127,12 @@
 - Flagged the activity-record definition response for cross-check against Chapters 15–21 because the revised section may bring a later answer forward. No manuscript or serial edit was justified by this source comparison.
 - Rowan’s Chapter Fourteen critique is already addressed and archived in merged PR #21. No Rowan-book changes or critique handoff were made.
 - Next: Chapter Fifteen against revised Section Three.
+
+
+## 2026-12-07 — Chapter Fifteen source accounting
+
+- Completed detailed scene-level comparison of serial Chapter Fifteen, “No,” against revised Section Three. The source-retention ledger now covers Chapters 1–15.
+- Section Three preserves Ellen’s instruction not to use the disputed activity-record definition pending clarification; Anne’s independent account and ownership of it; the separate Saye assessment notice; the delivery-only signature; and the limits on entry and compulsory accompaniment.
+- Recorded the compressed 9:23 and 10:02–10:14 anchors, Midwest copy provenance, Anne’s 8:30 follow-up, Sarah’s exact receiving-party wording, licensing-custodian address provenance, and the consent/agency beats around David’s corrected invitation.
+- The assessment-office sequence may carry forward the notice’s consequences; check Chapters 16–21 before deciding whether any delivery detail needs restoration. No manuscript or serial change was justified.
+- Next: Chapter Sixteen against revised Section Three. The integrated chronology, evidence, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
