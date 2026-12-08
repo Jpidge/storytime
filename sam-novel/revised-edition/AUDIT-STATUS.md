@@ -189,3 +189,14 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Keep the old-reader and replacement-reader observations separate in the evidence ledger. The job number’s persistence across a name change remains qualified by the installer (“ought to”), not confirmed.
 - Chapters 26–84 remain for detailed source accounting. Integrated chronology, character knowledge, evidence provenance, mechanism, consent/clinical boundaries, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Six against revised Section Four.
+
+
+
+## 2026-12-08 — Chapter Twenty-Six source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Twenty-Six against revised Section Four. The detailed ledger now covers Chapters 1–26.
+- Confirmed Section Four preserves the distinction between the system's “complete” status and unfinished physical work, keeps the attachment contents unconfirmed, and retains the independent South Gate lookup without collapsing job, equipment, site and book references.
+- Carried the dash-versus-blank signature representation, offline upload condition, exact attachment sequence, requested-versus-confirmed return visit, and David’s book-number copying provenance into the integrated chronology/evidence pass.
+- Rowan’s Chapter Twenty-Six critique was already addressed and archived; PR #44 is merged. No serial review was reopened.
+- No revised manuscript edit was justified. Chapters 27–84 and all integrated gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Seven against revised Section Four.
