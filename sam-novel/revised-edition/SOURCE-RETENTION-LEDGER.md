@@ -815,3 +815,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Thirty-Three critique was addressed and archived in the serial cycle; PR #58 is merged. The review disposition records the original visit reference in the subject, restoration of the site question, its entry on the receipt, a shut bag with the string reachable, the brass disc identified as a tag, and Betty’s receipt named directly. The serial review was not reopened.
 - No further revised-manuscript correction was justified by this focused comparison. No serial or Rowan-book files were changed. Chapters 34–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Thirty-Four against revised Section Five.
+
+
+## Block 5 — serial Chapter 34 → revised Section 5, “Correcting the Visit”
+
+### Chapter 34 — the picture’s site, the booking address, and the bell
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty checks that the cloth bag is drawn shut and the knot remains reachable. | Section Five opens the earlier bag sequence with the mouth held open for insertion and the string test; it does not repeat this later closed-state check. | Compressed across the section; chapter-specific closed state is not separately stated. Carry only if needed for prop continuity. |
+| Betty reports that the bell worked while the door was open; Sarah distinguishes that claim from a test at the closed door. | Section Five preserves Betty’s report and stages a later front-door test after she has time to return. | Retained; chronology consolidated. |
+| Bill identifies the second caller as Ruth from the help desk and explains Helen’s handoff: Helen sent the picture and gave Ruth Bill’s number when she could not stay on the line. | Section Five names Ruth and identifies her help-desk role, but compresses the explicit handoff path from Helen. | Partially retained; handoff provenance compressed. |
+| Ruth can see the whole window and identifies the picture’s screen as Pier Six, while disclaiming authority to dispatch anyone or identify the booked visit. | Section Five explicitly limits Ruth to identifying the screen and its number, not dispatch or booking authority. | Retained; compressed. |
+| Sarah requests the complete picture on the existing message thread; Helen later confirms receipt and reads the site name and number from the top. | The prior Section Five draft requested the image but did not explicitly confirm its arrival. | Restored: Helen’s receipt confirmation and read-back are now explicit. |
+| Sarah records Pier Six beside the picture question; Bill asks where to record the answer, reads his entry back, and Sarah checks it against her receipt. | The prior draft placed the answer with the picture but omitted Bill’s read-back and cross-check. | Restored in Section Five; the receipt and Bill’s sheet remain separate records. |
+| Sarah opens a new question about the address on the booking itself, distinct from the picture’s screen/site. | Section Five distinguishes the picture’s Pier Six screen from the original appointment and its road/entrance instruction. | Retained; the distinction is now explicit in the adjacent record sequence. |
+| Sarah and Anne test the bell from the front after Betty has had time to arrive; two notes are heard inside and Betty answers from the back. | Section Five preserves the two-note test, Betty’s response from the back, and the requirement for a correct address and entrance instruction. | Retained; compressed. |
+| The bell itself has no number; Sarah uses the number fixed to the brick and tells the service to identify the bell by its location at the correct address. | Section Five turns the observation into the practical instruction to use the front door and ring once; it does not state that the bell lacks a number. | Functional direction retained; absence of a bell number compressed as nonessential texture. |
+
+### Chapter 34 disposition
+
+- Detailed source accounting now covers serial Chapters 1–34. Section Five preserves Ruth’s limited screen-identification role, the distinction between the picture’s site and the booked address, and the independently witnessed front-door bell test.
+- Restored two verifiable record steps in Section Five: Helen’s confirmation that the full picture arrived and her read-back of its heading; and Bill’s read-back checked against Sarah’s separate receipt before the booking-address question is opened.
+- Rowan’s Chapter Thirty-Four critique was addressed and archived in the serial cycle; PR #60 is merged and publication PR #61 is merged. The critique is not reopened by this full-book comparison.
+- No serial or Rowan-book files were changed. Chapters 35–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Thirty-Five against revised Section Five.
