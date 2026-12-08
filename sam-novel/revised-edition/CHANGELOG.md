@@ -278,3 +278,10 @@
 - Recorded the compressed dispatch-message/read-back and screen-versus-book destination distinctions for the integrated evidence-provenance pass. No additional manuscript correction was justified by this focused comparison.
 - Rowan’s Chapter Thirty-One critique was addressed and archived; PR #54 is merged, and the separate publishing PR #55 is merged. No serial review was reopened; no serial or Rowan-book files were changed.
 - Chapters 32–84 and all integrated audit gates remain open. Next: Chapter Thirty-Two against revised Section Four. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Two source accounting
+
+- Completed the detailed source-to-revision comparison for serial Chapter Thirty-Two against revised Section Four; the ledger now covers Chapters 1–32.
+- Recorded the retained bag test, unsigned dispatch picture, separate site identifier, safe directory lookup, provenance-page request and explicit hold on moving the visit. The serial critique disposition and merged PR #56 were checked; no review was duplicated.
+- Carried the two site-number records and the unanswered dispatch requests into integrated evidence-provenance/chronology checks. No additional revised-manuscript edit was justified. Next: Chapter Thirty-Three against revised Section Five.
