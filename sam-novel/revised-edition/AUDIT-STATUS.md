@@ -153,3 +153,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Remaining Chapter Twenty-One provenance/chronology checks: binder staple and handwriting order, Helen’s failed current-system correction, exact 12:20 page receipt, and scope of the gatehouse witness’s knowledge.
 - No serial or Rowan-book changes were made. The source-to-revision gate and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Two against revised Section Four.
+
+
+## 2026-12-08 — Chapter Twenty-Two source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-Two against revised Section Four. The detailed source ledger now covers Chapters 1–22.
+- Confirmed that Section Four correctly carries the unanswered question about Betty’s access after the reader change into its opening; Bill’s statement that she goes out at two is not treated as an answer about re-entry.
+- The site visit preserves the later physical tests and record discrepancies. Carry the compressed first-contact exchange, Betty’s direct self-identification and boundary-setting, the installer’s “whatever comes up” rule, the request to keep the old reader connected, Sarah’s uncertainty about the required number, and the separate original photographs into the agency, technical-provenance, and chronology passes.
+- No manuscript or serial change was justified by this comparison. Rowan’s manuscripts remain untouched; no critique handoff is implied.
+- Next detailed source comparison: Chapter Twenty-Three against revised Section Four. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open.
