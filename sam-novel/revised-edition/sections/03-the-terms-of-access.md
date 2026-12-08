@@ -66,7 +66,7 @@ Frank showed it reception and the vestibule. A woman at the desk explained that 
 
 Sarah watched the ordinary corridor through a phone held low. A man with a mug stepped aside to let the inspector pass. He did not stop to make a decision about what it was. He waited, then continued on his way.
 
-The duty officer later paused collection while considering the statement. The contractor still had to confirm that the instruction reached dispatch. Sarah sent the message to reception and asked Joan to read it aloud to the inspector. The pause was not yet a permanent accommodation, and the appeal had not yet been decided. But the statement had entered the record under the inspector’s own name, with its own words attached.
+At 12:04, Ellen forwarded the contractor’s dispatch acknowledgment: Monday’s collection was marked paused against the reference on Frank’s sheet. The duty officer would review the transport request separately from Monday’s decision on the hold. Sarah sent the acknowledgment to reception and asked Joan to read it aloud to the inspector. The pause was not yet a permanent accommodation, and the appeal had not yet been decided. But the statement had entered the record under the inspector’s own name, with its own words attached.
 
 David found an old installation sheet in a storekeeper’s binder. A receipt carried two serial numbers, one crossed out; the page beneath it listed the other number and a return-to-service entry for the south flood gate. The date column had been crossed out. The sheet established a place to ask about, not proof that the unit had been there on a particular day.
 
