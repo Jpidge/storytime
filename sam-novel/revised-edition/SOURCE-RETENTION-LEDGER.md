@@ -722,3 +722,25 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Carry the dispatch address read-back, the unacknowledged/acknowledged signature correction, and the page-open/page-close times into the integrated chronology and evidence-provenance pass. No further manuscript edit was justified by this source comparison.
 - No serial or Rowan-book changes were made. Chapters 29–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Nine against revised Section Four.
+
+
+## Block 29 — serial Chapter 29 → revised Section 4, “The Site and the People at It”
+
+### Chapter 29 — the printed sheet, the pier name, and the second box number
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Bill prints the second page, checks the job number on both pages, and keeps a spare for whoever may return. | Section Four preserves the printed two-page test/note sequence, the spare copy for a returning worker, and the printed-time label. It compresses the explicit comparison of the job number on page one and page two. | Core copy custody retained; exact two-page number check compressed. Carry the page-level reference check into the provenance pass. |
+| Betty asks whether Pier Six is a gate and whether their name appears. Bill explains that it is a pier; Betty identifies the note’s statement that the actual place is South Gate while the heading says Pier Six. | Section Four states that Pier Six appears at the top and the note identifies the actual gate as South Gate. It resolves the location discrepancy but compresses Betty’s independent reading and question. | Discrepancy retained and clarified; Betty’s own recognition is compressed. Preserve her independent interpretation in the agency/prose pass. |
+| Bill marks the time as *printed*, distinguishing it from the test and photograph times. | Section Four records the printed time and its label. | Retained. Keep the four separate time roles distinct. |
+| The installer asks for the new card; Sarah says he took it. He clarifies that he means the card listed as delivered in that morning’s kit. | The first revised treatment recorded the empty packing cutout but compressed the question and clarification. | Restored in Section Four: the expected card is distinguished from the card the installer had taken away. |
+| The installer reads a second box number. Its first group matches the job number on Sarah’s receipt; the second group begins with a different digit. Bill requests a repeat, and Sarah records it separately. | The prior section said only that the later box number differed from the first test reference. | Restored in Section Four: the first-group match and second-group divergence are explicit, with the new number kept separate from the job reference. |
+| Betty’s question reveals that Sarah previously worked on inspection machines at Pier Six. | Section Four does not yet anchor this history. | Carry to the character-knowledge/chronology pass; do not invent a date or expand the backstory without source support. |
+
+### Chapter 29 disposition
+
+- Detailed source accounting now covers serial Chapters 1–29. Section Four was corrected in two places: the installer’s clarification about which card was expected, and the exact first-group match/second-group divergence in the later box number.
+- The Pier Six/South Gate discrepancy is now explicit in the revised section, but Betty’s independent recognition and Sarah’s prior work at Pier Six remain candidates for the integrated agency/character-knowledge pass.
+- Rowan’s Chapter Twenty-Nine critique was addressed and archived in the existing serial cycle; PR #50 is merged. The archived disposition records the location clarification, number comparison, spare-copy recipient, card distinction, and Sarah’s Pier Six history. Do not reopen the serial review.
+- No serial or Rowan-book changes were made. Chapters 30–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Thirty against revised Section Four.
