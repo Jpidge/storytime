@@ -218,3 +218,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 - Rowan's critique on PR #48 was addressed and archived in sam-novel/critiques/rowan-on-ch-28.md; PR #48 is merged. No serial review was reopened.
 - Chapters 29–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No serial or Rowan-book changes were made; no Rowan handoff is implied.
 - Next detailed source comparison: Chapter Twenty-Nine against revised Section Four.
+
+
+## 2026-12-08 — Chapter Twenty-Nine source accounting
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-Nine against revised Section Four. The detailed ledger now covers Chapters 1–29.
+- Restored the distinction between the card the installer had taken away and the card listed as delivered in the morning kit. Restored the number comparison: the first group matches the receipt’s job number; the second begins with a different digit and is recorded separately.
+- The Pier Six/South Gate discrepancy remains explicit. Betty’s independent recognition and Sarah’s prior work at Pier Six remain for the integrated character-knowledge and agency pass.
+- Rowan’s Chapter Twenty-Nine critique was addressed and archived in the existing serial cycle; PR #50 is merged. No serial or Rowan-book changes were made. Chapters 30–84 and the integrated gates remain open; no Rowan handoff is implied.
+- Next detailed source comparison: Chapter Thirty against revised Section Four.
