@@ -197,3 +197,12 @@
 - Recorded the compressed first-contact exchange with Betty, her name confirmation and independent boundary-setting, Bill’s “whatever comes up” installer instruction, Sarah’s request to retain the old reader, the uncertainty about which number is required, and the separate-original-photograph handling for the integrated agency and evidence-provenance passes.
 - No revised manuscript or serial change was justified. Rowan’s books remain untouched; no Rowan handoff is implied.
 - Next: Chapter Twenty-Three against revised Section Four. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open.
+
+
+## 2026-12-08 — Chapter Twenty-Three source accounting and Section Four correction
+
+- Completed detailed retained/consolidated/compressed scene accounting for serial Chapter Twenty-Three against revised Section Four. The detailed source ledger now covers Chapters 1–23.
+- Section Four retains the arrival, installer setup, receipt-to-tablet match, blank-card workaround, old-reader baseline and Betty’s invitation to the water. The grey proposed value is explicitly matched to the surviving second serial; the replacement remains uncommitted.
+- Restored the source-supported physical result of the old-reader baseline: after the latch clicks, Betty pulls the door toward her. This confirms the existing card/reader/door combination without implying that the replacement reader has been tested.
+- Carry the explicit hold instruction, door/bar crossing and spatial positions, Betty’s route-based recognition, and the editable-field restraint into integrated continuity/agency/prose checks. Rowan’s Chapter 23 critique is already archived and PR #38 is merged; no serial review was reopened.
+- No serial or Rowan-book changes were made. Whole-book audit gates remain open; no Rowan handoff is implied.
