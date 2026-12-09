@@ -507,3 +507,11 @@
 - Preserved the Friday clock-alignment limitation and the reason for the later dual-clock repeat. The later controlled run does not retroactively timestamp Friday’s observation.
 - The mug, tea towel, dry paper, and post remain compressed domestic staging for the integrated character/prose pass. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Next: Chapter Fifty-Eight against revised Section Seven. The wider chronology, evidence, mechanism, consent/clinical-boundary, agency, book-separation, and prose gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapters Fifty-Eight through Sixty source accounting and Section Seven clarification
+
+- Completed detailed source-to-revision accounting for serial Chapters Fifty-Eight through Sixty against revised Section Seven; the detailed source-retention ledger now covers Chapters 1–60.
+- Restored the stopwatch identification and nine-second interval, the 10:41 Startup boundary and 10:42 first stored zero, the noon preservation deadline, Betty’s dated envelope notation, the 11:43 before-noon file-save confirmation, the dated visits-address source, and the distinct order of the visits transmission and Betty’s receipt confirmation.
+- Verified Rowan’s critiques on PRs #110, #112, and #114 were addressed and archived; the chapter PRs are merged. Publication PRs #111 and #113 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Next: Chapter Sixty-One against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
