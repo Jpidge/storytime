@@ -515,3 +515,11 @@
 - Restored the stopwatch identification and nine-second interval, the 10:41 Startup boundary and 10:42 first stored zero, the noon preservation deadline, Betty’s dated envelope notation, the 11:43 before-noon file-save confirmation, the dated visits-address source, and the distinct order of the visits transmission and Betty’s receipt confirmation.
 - Verified Rowan’s critiques on PRs #110, #112, and #114 were addressed and archived; the chapter PRs are merged. Publication PRs #111 and #113 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Next: Chapter Sixty-One against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-One source accounting and Section Eight clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-One against revised Section Eight; the detailed source-retention ledger now covers Chapters 1–61.
+- Restored the visits-record interface, the distinction between collection outcome and the attached signed question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
+- Verified Rowan’s critique on PR #116 was addressed and archived; PR #116 and publication PR #117 are merged. PR #118 is merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Next: Chapter Sixty-Two against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
