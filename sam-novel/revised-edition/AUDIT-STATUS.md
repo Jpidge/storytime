@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–44; Chapters 45–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–45; Chapters 46–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -31,7 +31,7 @@ Do not mark the edition ready for Rowan's critique until all gates above are com
 
 ## Latest detailed source-accounting milestone
 
-- **Serial Chapter 43 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** the depot receipt and readings attachment, plate match, installation-to-disconnection range, 6:14 0.4-watt row and following zero, one-minute sampling limit, socket measurement point, printed column heading, and bounded oven-timer recollection are accounted for. Section Six now preserves the depot scan’s “received” stamp as a receipt mark only and Betty’s confirmation that the household tick records the collection they watched. No cause is assigned to the sample or unsampled interval. Chapters 44–84 and integrated gates remain open. Next: Chapter Forty-Four against revised Section Six. No Rowan handoff is implied.
+- **Serial Chapter 45 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** the clock-only timer observation, physical pencil-mark movement, Anne’s confirmation after three display changes, separate zero reading on Bill’s monitor, and 0.32-watt bench-meter result for this timer are accounted for. The 6:13 preceding row, 6:14 Startup flag, original-download/blank-export distinction, and absence of a recorded stop event are preserved without assigning a cause. The architecture maps Chapters 43–52 to Section Six and Chapters 53–60 to Section Seven. Rowan’s critique on serial PR #82 was addressed and archived; PR #82 and publication PR #83 are merged. PR #84 (Chapter Forty-Six) and publication PR #85 are also merged. Chapters 46–84 and integrated gates remain open. Next: Chapter Forty-Six against revised Section Six. No Rowan handoff is implied.
 
 ## Source-to-revision pass
 
