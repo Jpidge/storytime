@@ -1171,3 +1171,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #88 was addressed and archived in sam-novel/critiques/rowan-on-ch-48.md; PR #88 and publication PR #89 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 49–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Nine against revised Section Six.
+
+
+## Block 15 — serial Chapter 49 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 49 — paired battery tests and record identity
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The test conversation occurs Monday the thirtieth, after Mo’s Saturday-the-twenty-eighth message; Sarah labels the resulting sheet “Monday 30 November, depot,” not Wednesday the eighteenth. | Section Six now dates the controlled comparison Monday the thirtieth; the household reading and later depot test remain separate dates and records. | Retained; chronology explicit. |
+| Mo observes the old-battery test with the bench clock and monitor aligned at 9:10; after disconnection and a one-minute wait, the bench clock reads 9:11 while the monitor remains at 9:10. | Section Six now explicitly states that the old battery remains installed for the first test and preserves both readings and the one-minute interval. | Retained; battery attribution and interval clarified. |
+| Mo repeats the disconnection test with the new battery: both clocks show 9:20 before disconnection and 9:21 after the one-minute interval. | Section Six now states the 9:20 starting point, second disconnection, one-minute wait, and matching 9:21 readings. | Retained; parallel procedure explicit. |
+| The computer lead remains disconnected during both tests, so the computer does not reset the monitor between the unplugged interval and observation. | Section Six retains the computer lead on the bench for the first test and makes the repeated unplugged procedure explicit for the second. | Retained. |
+| Mo’s signed sheet identifies the plate number as 4173, alongside both clock pairs and the fitter’s initials. | Section Six now names plate 4173 rather than leaving the identifier implicit. | Retained; evidence identity explicit. |
+| Betty refuses to place Monday’s test times under Wednesday’s household reading; Sarah labels the sheet with the depot date. | Section Six keeps the later test separate from Wednesday’s unsampled interval and does not use it to reconstruct that day. | Retained; provenance boundary preserved. |
+| Betty works the envelope sum; Anne’s shoe grit falls to the floor and she puts it on the windowsill; the pencil is the string-tethered kitchen pencil. | The section consolidates the test and evidence chain and does not carry the envelope arithmetic, shoe/grit staging, or pencil handling into this passage. | Omitted local domestic staging; the kitchen-pencil identity remains a continuity check for later prose review. |
+
+### Chapter 49 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Nine against revised Section Six; the detailed ledger now covers Chapters 1–49.
+- Made the old-battery and new-battery tests parallel and unambiguous: each begins with aligned clocks, disconnects the monitor with the computer lead left aside, and records the result after one minute. The old battery loses a minute; the replacement does not.
+- Named plate 4173 on the signed test sheet and retained the Monday 30 November date, keeping the depot test separate from the Wednesday household record.
+- The envelope sum, Anne’s grit, and pencil staging are omitted as local domestic texture in this evidence-focused section; no result or record is substituted for the source test.
+- Rowan’s Chapter Forty-Nine critique was addressed and archived in sam-novel/critiques/rowan-on-ch-49.md; PR #90 and publication PR #91 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 50–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty against revised Section Six.
