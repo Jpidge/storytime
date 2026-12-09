@@ -379,3 +379,12 @@
 - Verified the 6:14 0.4-watt row, following zero, one-minute sampling interval, 9:52 disconnection match, front-socket measurement point, visible column heading, and limits of Betty’s oven-timer recollection. No claim is made about the unsampled interval or the cause of the reading.
 - No serial or Rowan-book files were changed. Chapters 44–84 and integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
 - Next: Chapter Forty-Four against revised Section Six.
+
+
+## 2026-12-09 — Chapter Forty-Four source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-Four against revised Section Six; the detailed ledger now covers Chapters 1–44.
+- Restored the Monday-the-twenty-third date and filing of the depot reply beside Friday’s printout; identified the photograph as Jo’s image of the collected monitor; clarified Bill’s own monitor provenance and the limitation created by the different model.
+- Confirmed the empty-front control and repeated night-light observation are retained. The lag remains observed but unexplained. The timer’s clock-only test is carried into Section Seven; the monitor’s reading is not treated as proof of Jo’s instrument behavior.
+- Rowan’s critique on PR #80 was addressed and archived; PR #80 and publication PR #81 are merged. Chapter Forty-Five PR #82 is also merged. No serial or Rowan-book files were changed.
+- Chapters 45–84 and all integrated audit gates remain open. Next: Chapter Forty-Five against revised Section Seven. No Rowan handoff is implied.
