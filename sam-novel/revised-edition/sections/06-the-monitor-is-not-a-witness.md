@@ -2,6 +2,8 @@
 
 The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file on the laptop while Betty fetched Jo’s sheet. The plate number matched. The scan of the depot’s copy carried a *received* stamp. The last entry was the zero recorded at disconnection on Thursday morning. Farther up the page, among the zeroes, a single figure interrupted the column.
 
+Sarah also had a separate reply from the depot, dated Monday the twenty-third. She clipped it to Friday’s printout. The picture at the bottom showed Jo’s collected monitor; its caption said Jo had taken the photograph before packing it.
+
 “Six fourteen on Wednesday,” Sarah said. “Zero point four watts.”
 
 Betty had been in the kitchen then. She remembered setting the oven timer for quarter past six and stopping it before it rang. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; nothing on the page showed what had happened between readings.
@@ -10,7 +12,7 @@ Betty had been in the kitchen then. She remembered setting the oven timer for qu
 
 Sarah checked the heading. The figure came from the socket on the front of the block, not the block’s own supply. She sent the depot a question and printed the row with its column heading visible. Betty asked her to keep the original receipt and the printout together.
 
-Bill brought a night-light and a timer to test his own monitor. Its model number was close to Jo’s, but the last two letters differed. He made no claim that one could stand in for the other. With the front socket empty, his display settled at zero. When Anne plugged in the night-light, the light came on before the monitor showed 1.8 watts. They repeated the test. The same number appeared, sooner the second time. They could see the order of events, but not the exact instant at which the light’s draw had settled.
+Bill brought a night-light and a timer to test his own monitor. It was his; he used it at his bench to check what he was leaving on overnight. It was grey, with a dial where Jo’s had had a light. Sarah read the model number from the photograph of Jo’s collected unit, and Bill turned his monitor so she could read his. The last two letters differed. They could use Bill’s monitor to see what his model did, but its readings could not establish what Jo’s monitor had done. With the front socket empty, his display settled at zero. When Anne plugged in the night-light, the light came on before the monitor showed 1.8 watts. They repeated the test. The same number appeared, sooner the second time. They could see the order of events, but not the exact instant at which the light’s draw had settled.
 
 The timer was a different test. Its dial moved with nothing plugged into it. Bill’s monitor continued to show zero. At his bench, a separate meter measured the timer at 0.32 watts. Anne wrote the figure down. Bill made her keep the two readings on separate lines: the grey monitor at Betty’s socket, and the bench meter measuring this timer. It was close to the earlier number, but it was not Jo’s monitor and not Betty’s block.
 
