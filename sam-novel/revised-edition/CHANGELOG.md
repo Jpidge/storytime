@@ -361,3 +361,12 @@
 - Completed the Chapter Forty-One source comparison against revised Section Five; the detailed source-retention ledger now covers Chapters 1–41.
 - Verified the tape date/earlier fitter-note match, Tuesday-to-Thursday chronology, both collected items, complete job read-back, emailed sheet, and Betty’s chair reminder. The existing revised section already carries these beats; no manuscript edit was warranted.
 - Verified Rowan’s critique disposition and merged serial PR #74/publication PR #75. Next source comparison: Chapter Forty-Two. Integrated whole-book gates remain open.
+
+
+## 2026-12-09 — Chapter Forty-Two source accounting and Section Five clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-Two against revised Section Five; the detailed source ledger now covers Chapters 1–42.
+- Restored the explicit 9:52 disconnection time and Betty’s read-back. Staged Jo handing the job sheet to Betty before the kitchen inspection.
+- Confirmed the revised section distinguishes the live zero/current-draw display from the stored sampling log, explains the dot’s sampling function, records the log-copy request, and preserves the two-item collection. The log remains requested rather than inspected; no historical readings are invented.
+- Verified Rowan’s critique disposition on merged PR #76; no review was reopened. No serial or Rowan-book files were changed.
+- Chapters 43–84 and integrated audit gates remain open. Next: Chapter Forty-Three against revised Section Five. No Rowan handoff is implied.
