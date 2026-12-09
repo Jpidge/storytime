@@ -908,3 +908,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #66 was addressed and archived; the disposition records the date and item wording, the two references in the sent query, the address question, and the envelope/van transitions. PR #66 and publication PR #67 are merged. Chapter Thirty-Eight PR #68 is also merged; the serial progression therefore continues beyond this source-audit milestone. No serial review was reopened.
 - No revised-manuscript edit was justified by this focused comparison. No serial or Rowan-book files were changed. Chapters 38–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Thirty-Eight against revised Section Five.
+
+
+## Block 5 — serial Chapter 38 → revised Section 5, “Correcting the Visit”
+
+### Chapter 38 — address transposition, equipment identity, and collection hold
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty compares the supplied collection address with her own street and identifies 62 as an impossible house number; it is 26 with the digits reversed. | Section Five states the wrong number, Betty’s immediate recognition, and the reversal explicitly. | Retained; origin of the transposition remains unknown, correctly not attributed to a person without evidence. |
+| Sarah records the plate number from the test unit; Betty distinguishes the final digit from a scratch and Helen reads the complete number back. | Section Five gives the full plate number, 4173, and retains the independent read-back. | Retained; physical identification is distinct from the generic collection description. |
+| The collection says only “equipment,” not the plate number or the exact test-unit description. Helen is asked to match the description to the connected unit. | Section Five preserves the generic label, then records dispatch matching the plate number and corrected address to the return sheet. | Retained and consolidated across the section; the office’s authority to correct the depot-owned return sheet is kept distinct from the original visit record. |
+| Helen is asked to hold the collection and call before sending anyone; Betty says she is going out at ten. The acknowledgement confirms receipt only, not a hold. | Section Five explicitly distinguishes receipt of the message from removal from the driver’s list; the depot entry remains open pending supervisor action. | Retained and resolved later in the section. Do not treat the first acknowledgement as an approved hold. |
+| Anne’s pencil is suspended by a string; when the table is pulled out, the pencil falls between the leg and wall and Betty puts it on the envelope. | Section Five gives the pencil a temporary place on the envelope so its string will not catch, then retains the table/pencil movement in the later domestic sequence. | Consolidated; the revised section clarifies the practical resting place, though the exact original hook/location is not specified. |
+| The phone is carried down to Betty while she is beside the unit. | Section Five stages the call and Sarah’s crouching beside Betty without specifying the handset’s mobility. | Functional action retained; phone/cable mechanics remain a minor staging question, not a reason to invent a cordless handset. |
+| Betty keeps her plans when Tuesday remains on the screen; the next day the driver does not come, the depot holds the item, and the authorized correction proceeds through a later call. | Section Five explicitly carries the sequence through driver-list removal, depot-only authority, corrected address/plate match, supervisor release and the eventual scheduled collection. | Retained across the section; the serial’s unresolved endpoint is deliberately developed into a completed later chain. |
+
+### Chapter 38 disposition
+
+- Detailed source-to-revision accounting now covers serial Chapters 1–38. The transposed address, exact plate number, generic equipment label, limits of the first acknowledgement, and Betty’s independent decision to keep her plans are preserved.
+- The section distinguishes message receipt, driver-list hold, depot record, supervisor authority, and eventual collection. These are separate operational states, not one inferred approval.
+- Carry the unknown origin of the 62/26 transposition and the handset mechanics into the integrated provenance/staging pass; do not invent an author or a cordless phone.
+- Rowan’s critique on PR #68 was addressed and archived in the merged chapter cycle. No duplicate review or serial edit was made in this full-book comparison.
+- No revised-manuscript correction was justified by this focused comparison. Chapters 39–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Thirty-Nine against revised Section Five.
