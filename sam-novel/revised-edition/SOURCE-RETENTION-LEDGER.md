@@ -1349,3 +1349,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #106 was addressed and archived; PR #106 and publication PR #107 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 57–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Seven against revised Section Seven.
+
+
+## Block 20 — serial Chapter 57 → revised Section 7, “What the Log Can Say”
+
+### Chapter 57 — the Startup line and the request for a clock-aligned repeat
+
+| Original source detail | Revised-edition treatment | Disposition |
+|---|---|---|
+| On Monday 7 December Sarah opens Mo’s reply; the Startup line has a time and a blank watts field, while the following minute’s row contains zero. | Section Seven preserves the blank Startup field and the next minute’s zero as different record states. | Retained; the blank is not converted into zero. |
+| Mo’s Friday display observations were written against the bench clock, but she had not checked the monitor clock against it; the two records cannot be aligned to establish which log line corresponds to the brief display. | Section Seven states that the note and log cannot be aligned more exactly by time. | Retained; no timestamp correspondence is invented. |
+| Betty asks Sarah to identify where the machine itself recorded the brief display; Sarah can point only to Startup, which records the start but no watts value. | Section Seven now makes this exchange explicit: the Startup line is not a recorded watt measurement for the display interval. | Restored; preserves the difference between a human observation and a machine record. |
+| Betty asks that monitor 4173 remain on the bench and that the fitter record both clocks while Mo watches the display. | Section Seven preserves the hold request and the clock-aligned repeat, including the fitter’s stopwatch and Mo’s observations. | Retained; the later controlled run remains separate from Friday’s unaligned note. |
+| Betty moves her mug to protect the Friday sheet; the paper is dry and unmarked, and the post arrives during the conversation. | The mug, tea towel, paper handling, and post are compressed in the consolidated evidence sequence. | Compressed domestic staging; retain for integrated character/prose review, not as measurement evidence. |
+
+### Chapter 57 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Seven against revised Section Seven; the detailed ledger now covers Chapters 1–57.
+- Restored Sarah and Betty’s explicit distinction between the Startup entry and a watt reading: the machine recorded that it started, but the field for watts was blank. This does not establish a logged sample during the brief display observation.
+- Preserved the Friday clock-alignment limitation and the reason for the subsequent dual-clock repeat. The later stopwatch run is not used to retroactively timestamp Friday’s observation.
+- The mug, tea towel, dry paper, and post remain compressed domestic staging for the integrated character and prose pass. No causal or measurement claim is inferred from them.
+- The serial is unchanged. No Rowan-book file or shared mechanism specification was changed.
+- Chapters 58–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Eight against revised Section Seven.
