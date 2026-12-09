@@ -355,3 +355,9 @@
 - Kept Thursday’s usual lifting round distinct from Nita’s later confirmed Thursday 9–11 appointment. The corrected address alone does not lift the hold.
 - Rowan’s critique on PR #72 was addressed and archived; PR #72 is merged. PR #74 and publication PR #75 for Chapter Forty-One are also merged. No serial review was reopened and no Rowan manuscript was changed.
 - Next: Chapter Forty-One against revised Section Five. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
+
+## 2026-12-08 — Chapter Forty-One source accounting
+
+- Completed the Chapter Forty-One source comparison against revised Section Five; the detailed source-retention ledger now covers Chapters 1–41.
+- Verified the tape date/earlier fitter-note match, Tuesday-to-Thursday chronology, both collected items, complete job read-back, emailed sheet, and Betty’s chair reminder. The existing revised section already carries these beats; no manuscript edit was warranted.
+- Verified Rowan’s critique disposition and merged serial PR #74/publication PR #75. Next source comparison: Chapter Forty-Two. Integrated whole-book gates remain open.
