@@ -498,3 +498,12 @@
 - Restored Betty’s exact question about whether the monitor retained a row during the brief 0.4 W display, even if the row’s value was zero. Section Seven preserves the Startup row’s blank watts field and the next minute’s zero without inventing an intervening sample.
 - The bread/knife/plate exchange remains compressed staging for the integrated prose and agency pass. Rowan’s critique on PR #106 was addressed and archived; PR #106 and publication PR #107 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 57–84 and all integrated gates remain open. Next: Chapter Fifty-Seven against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-Seven source accounting and Startup-field clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Seven against revised Section Seven; the detailed ledger now covers Chapters 1–57.
+- Clarified Sarah’s answer when Betty asks where the machine recorded the brief display: the Startup entry records that the monitor started, but its watts field is blank. The human display observation is not a machine-recorded watt value.
+- Preserved the Friday clock-alignment limitation and the reason for the later dual-clock repeat. The later controlled run does not retroactively timestamp Friday’s observation.
+- The mug, tea towel, dry paper, and post remain compressed domestic staging for the integrated character/prose pass. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Next: Chapter Fifty-Eight against revised Section Seven. The wider chronology, evidence, mechanism, consent/clinical-boundary, agency, book-separation, and prose gates remain open; no Rowan handoff is implied.
