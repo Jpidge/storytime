@@ -278,3 +278,12 @@ The detailed source-retention ledger is authoritative through Chapter Thirty-Eig
 - Restored the pencil string’s source-supported anchor to the kitchen table leg in Section Five. The passing-van exchange remains compressed local staging; no driver identity is inferred.
 - Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. PR #72 for Chapter Forty is also merged. No serial review was reopened; no Rowan-book changes were made.
 - Chapters 40–84 and all integrated audit gates remain open. Next: Chapter Forty against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Forty source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty against revised Section Five; the detailed source ledger now covers Chapters 1–40.
+- Restored Betty’s offer to return the connected unit, Martin’s direct plate-to-unit confirmation, the supervisor’s two o’clock arrival and hold-release condition, the read-back of Betty’s number/question, and the “call me” reminder.
+- Preserved the distinction between Thursday’s usual lifting round and Nita’s later confirmed Thursday 9–11 appointment. The pencil remains tethered to the kitchen table leg.
+- Rowan’s critique on PR #72 was addressed and archived; PR #72 is merged. PR #74 and publication PR #75 for Chapter Forty-One are also merged. No serial review was reopened; no Rowan-book changes were made.
+- Chapters 41–84 and all integrated audit gates remain open. Next: Chapter Forty-One against revised Section Five. No Rowan handoff is implied.
