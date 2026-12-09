@@ -6,7 +6,7 @@ Sarah also had a separate reply from the depot, dated Monday the twenty-third. S
 
 “Six fourteen on Wednesday,” Sarah said. “Zero point four watts.”
 
-Betty had been in the kitchen then. She remembered setting the oven timer for quarter past six and stopping it before it rang. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; nothing on the page showed what had happened between readings.
+Betty had been in the kitchen then. She remembered the oven running and setting its timer for quarter past six, then stopping it before it rang. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; nothing on the page showed what had happened between readings.
 
 “Can it tell us what the block was doing?” Betty asked.
 
