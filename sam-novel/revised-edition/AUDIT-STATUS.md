@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–38; Chapters 39–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–40; Chapters 41–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -31,7 +31,7 @@ Do not mark the edition ready for Rowan's critique until all gates above are com
 
 ## Latest detailed source-accounting milestone
 
-- **Serial Chapter 38 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** the transposed address (62/26), exact plate number (4173), generic equipment label, independent number read-back, and the distinction between message receipt, driver-list hold, depot record, supervisor authority, and eventual collection are preserved. The unknown origin of the transposition and handset mechanics remain bounded provenance/staging checks. Rowan’s critique on PR #68 was addressed and archived; PR #68 is merged. No revised-manuscript edit was justified. Chapters 39–84 and integrated gates remain open. Next: Chapter Thirty-Nine against revised Section Five. No Rowan handoff is implied.
+- **Serial Chapter 40 against revised Section 5 — detailed source accounting completed 2026-12-08; source gate remains open:** the Tuesday return, Betty’s offer to return the connected unit, plate-to-unit confirmation, generic equipment label, continuing collection hold, supervisor release condition, two o’clock handoff, read-back, and household reminder are accounted for. The distinction between the usual Thursday round and the later confirmed appointment is preserved. Chapters 41–84 and integrated gates remain open. Next: Chapter Forty-One against revised Section Five. No Rowan handoff is implied.
 
 ## Source-to-revision pass
 
