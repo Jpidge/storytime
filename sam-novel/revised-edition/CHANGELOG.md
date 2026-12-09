@@ -370,3 +370,12 @@
 - Confirmed the revised section distinguishes the live zero/current-draw display from the stored sampling log, explains the dot’s sampling function, records the log-copy request, and preserves the two-item collection. The log remains requested rather than inspected; no historical readings are invented.
 - Verified Rowan’s critique disposition on merged PR #76; no review was reopened. No serial or Rowan-book files were changed.
 - Chapters 43–84 and integrated audit gates remain open. Next: Chapter Forty-Three against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Three source accounting and Section Six provenance clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-Three against revised Section Six; the detailed source ledger now covers Chapters 1–43.
+- Clarified that the depot scan’s “received” stamp is a receipt mark, not validation of the readings. Restored Betty’s confirmation that the household tick records the collection she and Anne watched; it is not a measurement.
+- Verified the 6:14 0.4-watt row, following zero, one-minute sampling interval, 9:52 disconnection match, front-socket measurement point, visible column heading, and limits of Betty’s oven-timer recollection. No claim is made about the unsampled interval or the cause of the reading.
+- No serial or Rowan-book files were changed. Chapters 44–84 and integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. No Rowan handoff is implied.
+- Next: Chapter Forty-Four against revised Section Six.
