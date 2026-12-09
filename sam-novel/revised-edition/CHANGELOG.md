@@ -462,3 +462,12 @@
 - Restored the old envelope’s “ring once” flap/wear and the new white envelope’s origin in the printer-paper drawer. No full email address or wider dispatch policy was invented.
 - Rowan’s critique on PR #96 was addressed and archived; PR #96 and publication PR #97 are merged. Chapter Fifty-Three PR #98 is merged. No serial or Rowan-book files were changed.
 - Next: Chapter Fifty-Three against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-Three source accounting and Section Seven submission clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Three against revised Section Seven; the detailed ledger now covers Chapters 1–53.
+- Restored the legible-name result of the retaken photograph, the exact subject line and depot-book date source, the replacement-reference provenance, attachment handling, and Betty’s own Send action.
+- Kept the message receipt distinct from a visit number; Betty notices that the filing question remains unanswered and leaves the message open.
+- Rowan’s critique on PR #98 was addressed and archived; PR #98 and publication PR #99 are merged. No serial or Rowan-book files were changed.
+- Next: Chapter Fifty-Four against revised Section Seven. No Rowan handoff is implied.
