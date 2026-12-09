@@ -523,3 +523,12 @@
 - Restored the visits-record interface, the distinction between collection outcome and the attached signed question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
 - Verified Rowan’s critique on PR #116 was addressed and archived; PR #116 and publication PR #117 are merged. PR #118 is merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Next: Chapter Sixty-Two against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Two source accounting and equipment-query sequence
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Two against revised Section Eight; the detailed source ledger now covers Chapters 1–62.
+- Restored the signed sheet’s 19 November date, the caller’s access to the complete log, monitor 4173’s stores location and next-morning booking, the risk of log clearing, the substitute-monitor arrangement, and Betty’s verification of Ellis’s name.
+- Kept the proposed check separate from the later controlled wall-meter comparison. The test result remains bounded and does not establish the earlier household connection.
+- Verified Rowan’s critique on PR #118 was addressed and archived; PR #118 is merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Next: Chapter Sixty-Three against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
