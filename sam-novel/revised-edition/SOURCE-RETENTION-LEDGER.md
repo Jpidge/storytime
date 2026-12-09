@@ -1309,3 +1309,21 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Fifty-Four critique was addressed and archived at sam-novel/critiques/rowan-on-ch-54.md. The existing Chapter Fifty-Four PR #101 and publication PR #103 are merged; the duplicate identical review submissions are preserved once in the archive disposition. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - Chapters 55–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Five against revised Section Seven.
+
+
+### Chapter 55 source accounting
+
+| Original source detail | Revised-edition treatment | Disposition |
+|---|---|---|
+| Bill reads the signed depot test sheet and distinguishes what the clock did during the test from what the monitor measured. | Section Seven now preserves Bill’s evidentiary limit: the clock result does not establish what the monitor drew at the household socket. | Restored as a concise character-grounded statement of the measurement boundary. |
+| Betty asks for a new empty-front test of monitor 4173 and specifies that the duration watched must be reported; Sarah reads back the request and Betty adds that it must be a new test. | Section Seven already preserves the request, the empty-front condition, the plate number, and the duration requirement. | Retained; no further change needed. |
+| Betty turns the chair away from the oven toward the table after sending the request. | The revised section already records her turning away from the oven while the request is sent. | Retained in consolidated form; no duplicated staging added. |
+
+### Chapter 55 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Five against revised Section Seven; the detailed ledger now covers Chapters 1–55.
+- Restored Bill’s limit on what the signed clock test can establish. The clock result is not treated as a measurement of the monitor’s household wattage.
+- Confirmed the new empty-front test request for plate 4173, its requested duration, and Betty’s explicit instruction that it be a new test are already preserved. The chair movement is consolidated without duplication.
+- Rowan’s Chapter Fifty-Five critique was addressed and archived at sam-novel/critiques/rowan-on-ch-55.md; serial PR #104 and publication PR #105 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- Chapters 56–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Six against revised Section Seven.
