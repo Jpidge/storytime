@@ -1005,3 +1005,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #74 was addressed and archived in sam-novel/critiques/rowan-on-ch-41.md; PR #74 and publication PR #75 are merged. The review’s date, sheet-check, day anchor, email-address distinction, monitor-identification basis, and chair-reminder questions are resolved in the serial disposition and the revised section.
 - Chapters 42–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No serial or Rowan-book files were changed. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Two against revised Section Five.
+
+
+## Block 8 — serial Chapter 42 → revised Section 5, “Correcting the Visit”
+
+### Chapter 42 — Thursday collection, monitor record, and household close
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty places the chair so she can see the socket; Sarah prints the address at the top of the sheet for checking at the door. | Section Five retains the chair beside the socket and the emailed job sheet with the corrected address, plate, time window, and entrance instruction. | Retained; the chair is a household aid, not part of the fitter’s instruction. |
+| The bell rings once at 9:40; nobody knocks, and Betty waits until the second note dies before standing. | Section Five preserves the one-ring/wait instruction and the successful visit’s compliance. | Retained; the earlier bell test and the actual arrival are separate events. |
+| Jo identifies plate 4173 and the plug monitor; Betty asks what happens to its numbers when it is removed. | Section Five identifies both collected items and distinguishes the live display from the stored sampling log. | Retained; current draw is not treated as historical evidence. |
+| The display reads zero; the sampling dot flashes even at zero. Jo explains that the display is current draw and the dot indicates a sample. | Section Five preserves zero and explains the dot’s sampling function, without treating either as the historical log. | Retained; display and stored record remain distinct. |
+| Betty asks for “now” to be written and requests a copy of the log. Jo records “zero at disconnection,” writes 9:52, and records the log-copy request; Betty reads the line back. | Section Five already records the “now” qualification, zero-at-disconnection entry, and log-copy request. The explicit 9:52 time and Betty’s read-back are now restored. | Restored; the time-stamped observation is not confused with the unseen historical samples. |
+| Betty asks to bring the fitter’s sheet inside; Jo hands it over and Betty carries it to the kitchen. | Section Five now stages the handoff before the socket inspection. | Restored; physical movement is explicit. |
+| The zero remains briefly after unplugging, then the display goes dark; Jo packs the monitor with the test unit and leaves a copy listing the plate, time, and two items. | Section Five preserves the display’s brief hold, the two-item collection, and the copy left with Betty. | Retained; no inference about prior activity is made from the zero. |
+| Anne waits to tick the envelope until the case is out and the gate has shut. The pencil remains tethered; Betty moves the table half an inch so she can retrieve it, and the chair remains beside the socket until the two sheets are together. | Section Five preserves the delayed tick, pencil tether and reachable gap, and leaves the chair beside the socket until the copies are together. | Retained; household close and physical staging are continuous. |
+
+### Chapter 42 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Two against revised Section Five; the detailed ledger now covers Chapters 1–42.
+- Restored the explicit 9:52 disconnection time and Betty’s read-back, and staged Jo handing over the job sheet before the kitchen inspection. The section already distinguishes the current display from the stored log, explains the sampling dot, records the request for a log copy, and preserves the post-disconnection zero and two-item collection.
+- The stored log remains requested, not inspected; the revision does not invent its contents or claim that historical readings were verified. The zero is limited to the moment of disconnection.
+- Rowan’s Chapter Forty-Two critique was addressed and archived in the existing serial cycle; PR #76 is merged. No serial review was reopened and no Rowan-book files were changed.
+- Chapters 43–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Three against revised Section Five.
