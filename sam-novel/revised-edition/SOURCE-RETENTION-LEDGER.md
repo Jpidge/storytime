@@ -1450,3 +1450,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Restored the visits-record interface, the distinction between collection outcome and attached question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
 - Rowan’s critique on PR #116 was addressed and archived at sam-novel/critiques/rowan-on-ch-61.md; PR #116 and publication PR #117 are merged. Chapter #118 is also merged.
 - No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+
+
+## Block 26 — serial Chapter 62 → revised Section 8, “The Correction’s Destination”
+
+### Chapter 62 — the equipment query reaches the depot
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty checks that the equipment caller has the photograph of her signed sheet and confirms its 19 November date against her own copy. | Section Eight now dates the signed sheet explicitly and keeps it distinct from the later depot test. | Restored; anchors the date to the document being checked. |
+| Betty asks whether the complete log is available, including runs from before the monitor returned to the depot. | Section Eight states that the whole log is open to the equipment caller. | Restored; preserves the scope of the evidence supplied. |
+| Betty asks whether the monitor measures only the socket load or also its own consumption. The caller cannot answer without checking the wiring. | Section Eight retains the distinction between the monitor’s saved socket reading and its own wall-side consumption. | Retained; the question motivates the controlled comparison. |
+| Monitor 4173 is located in stores, booked for another job the next morning, and would have its log cleared before release. | Section Eight now records the stores location, next-morning booking, and risk of clearing the log. | Restored; preserves the time-sensitive reason to test before dispatch. |
+| Equipment offers a substitute monitor so 4173 can be checked while still in its returned state. | Section Eight records the substitution arrangement before describing the subsequent controlled result. | Restored; preserves the sequence and avoids implying the test was already complete during the call. |
+| Betty asks that the reason for the check be carried forward, requests the check time, and writes down Ellis’s name after verifying its spelling. | Section Eight records her request, the timing follow-up, and her verification of Ellis’s name beside the query reference. | Restored; preserves Betty’s control of the query and its human point of contact. |
+
+### Chapter 62 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Two against revised Section Eight; the detailed ledger now covers Chapters 1–62.
+- Clarified the signed-sheet date, availability of the complete log, monitor 4173’s temporary stores location and threatened log-clearing deadline, the substitute-monitor arrangement, and Betty’s verification of Ellis’s name.
+- Kept the equipment caller’s proposed check distinct from the subsequent controlled test and its result. The later wall-meter comparison does not reconstruct the earlier household event.
+- Rowan’s critique on serial PR #118 was addressed and archived; PR #118 is merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 63–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next: Chapter Sixty-Three against revised Section Eight.
