@@ -326,3 +326,12 @@
 
 - Added the detailed Chapter Thirty-Seven comparison to the source-retention ledger. The entry distinguishes the closed visit from the still-open collection, records the listed date and empty address, and carries the original-versus-replacement reference relationship into the integrated provenance pass.
 - Verified the archived Rowan critique and merged serial PR #66/publication PR #67; Chapter Thirty-Eight PR #68 is also merged. No serial or Rowan-book files were changed, and no full-book critique handoff was opened.
+
+
+## 2026-12-08 — Chapter Thirty-Eight source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Eight against revised Section Five; the detailed source-retention ledger now covers Chapters 1–38.
+- Confirmed the 62/26 transposition is explicit while its origin remains unknown; the plate number 4173 and independent read-back are present; the generic “equipment” description is reconciled through the later depot/plate match.
+- Preserved the distinction between message receipt, driver-list hold, depot record, supervisor authority, and eventual collection. Betty’s decision to keep her plans after receipt-only acknowledgement remains intact.
+- Recorded handset mechanics and the pencil’s precise resting place as minor staging/provenance checks, without inventing a cordless phone or an unseen actor.
+- Rowan’s Chapter Thirty-Eight critique was addressed and archived; PR #68 is merged. No serial or Rowan-book changes were made. Chapters 39–84 and integrated audit gates remain open. Next: Chapter Thirty-Nine against revised Section Five. No Rowan handoff is implied.
