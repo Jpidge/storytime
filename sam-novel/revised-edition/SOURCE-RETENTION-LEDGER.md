@@ -1513,3 +1513,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Added the 10:20 anchor, named the monitor’s own 0.4 W draw, attributed the disputed wording to the clerk’s paraphrase, and made “copy to follow” explicit.
 - Rowan’s critique on PR #122 was addressed and archived; the serial chapter/publication cycle is already complete. No serial or Rowan-book file was changed.
 - Chapters 65–84 and all integrated gates remain open. No Rowan handoff is implied.
+
+
+## Block 28 — serial Chapter 65 → revised Section 8, “The Correction’s Destination”
+
+### Chapter 65 — closing the temporary equipment instruction
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Sarah forwards the saved equipment reply, fitter’s sheet, and log with Jo’s visit number and the equipment reference. | Section Eight preserves the complete reply/evidence bundle and its routing into the visit record. | Retained in consolidated form; the three-item bundle remains identifiable. |
+| Jo confirms she has the note and equipment reply, then offers to visit Thursday morning. | Section Eight consolidates the follow-up into the correction-routing sequence; the precise call/visit appointment staging is not repeated. | Compressed; exact visit timing remains a chronology detail for the integrated pass. |
+| Betty distinguishes the completed collection/test from the unresolved historical question; she does not ask Jo to rewrite the original sheet. | Section Eight explicitly separates the equipment result from the earlier household event and preserves the original record. | Retained explicitly. |
+| Jo reads the instruction from the photograph, identifies its scope as the test using monitor 4173, and states that the test ended with collection. | Section Eight records the instruction’s bounded application and its end when the monitor was collected. | Retained; no retrospective change to the signed sheet. |
+| Betty asks for a dated note on the visit; Jo says the photograph remains unchanged and the note is attached to the visit with the equipment reply. | Section Eight preserves the dated closure attached to the visit, separate from the original sheet. | Retained explicitly; record and attachment boundaries remain distinct. |
+| Jo reads the proposed note aloud before sending; Betty asks for the note to be sent to Sarah as well. | Section Eight carries the note through the visit correction and subsequent routing. | Consolidated; the read-back is not separately staged. |
+| Betty places the pencil so it covers no writing, dries the knife, and closes the drawer. | The revised section retains the broader domestic transition but not every object-handling beat. | Compressed domestic staging; retain for later character/agency/prose review, not automatic restoration. |
+
+### Chapter 65 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Five against revised Section Eight; the ledger now covers Chapters 1–65.
+- Confirmed the revised section preserves the instruction’s limited scope, the end of the test on collection, and the dated visit-note closure without altering the original signed sheet or converting the depot test into an answer about the earlier household period.
+- The serial critique on PR #124 was addressed and archived at sam-novel/critiques/rowan-on-ch-65.md; PR #124 and publication PR #125 are merged. The attachment count and Wednesday/Thursday anchor were resolved in the serial, not by changing the full-book edition.
+- No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Chapters 66–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next: Chapter Sixty-Six against revised Section Eight.
