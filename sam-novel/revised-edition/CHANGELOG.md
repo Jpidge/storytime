@@ -398,3 +398,12 @@
 - Confirmed the 6:13 preceding row, 6:14 Startup flag, blank export notes column, and absence of a recorded stop event. No cause is assigned to the interruption or the earlier household reading.
 - Rowan’s critique on PR #82 was addressed and archived; PR #82 and publication PR #83 are merged. Chapter Forty-Six PR #84 and publication PR #85 are also merged. No serial or Rowan-book files were changed in this full-book pass.
 - Chapters 46–84 and integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Forty-Six against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Six source accounting and Section Six clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Six against revised Section Six; the detailed source ledger now covers Chapters 1–46.
+- Clarified the three distinct possible causes of a Startup event — a pulled plug, power failure, or restart while the plug and power remain present — as unresolved alternatives. No cause is inferred.
+- Confirmed the 6:13/6:14 row relationship, original status-strip provenance, Chapter 42 origin of Anne’s envelope tick, and the controlled old-/new-battery comparison. The signed depot sheet preserves the substantive test record; local bench-pad and timer handoff staging is consolidated.
+- Rowan’s critique on PR #84 was addressed and archived in the PR disposition; PR #84 and publication PR #85 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 47–84 and all integrated gates remain open. Next: Chapter Forty-Seven against revised Section Six. No Rowan handoff is implied.
