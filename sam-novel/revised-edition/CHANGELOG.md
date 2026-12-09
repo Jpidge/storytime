@@ -416,3 +416,13 @@
 - Kept the 0 W grey-monitor observation and 0.32 W bench-meter result separate. The depot’s later battery comparison is preserved; the unavailable pre-set clock reading remains unavailable.
 - Rowan’s critique on serial PR #86 was addressed and archived in sam-novel/critiques/rowan-on-ch-47.md; PR #86 and publication PR #87 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 48–84 and all integrated gates remain open. Next: Chapter Forty-Eight against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Eight source accounting and Section Six chronology clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Eight against revised Section Six; the detailed source ledger now covers Chapters 1–48.
+- Dated Mo’s pictured depot-book follow-up Saturday the twenty-eighth and identified the fitter’s “clock slow” slip as a note about the monitor, made at Thursday’s download before the computer set its time. No numerical offset is supplied or inferred.
+- Dated the controlled old-/new-battery clock comparison Monday the thirtieth, matching Chapter Forty-Nine. The Friday battery failure remains a later test and is not projected back to Wednesday.
+- Confirmed the one-minute unplugged timer observation and unchanged pencil mark are preserved. The small handoff of the short bench pencil to Anne is compressed; retain the distinction from the string-tethered kitchen pencil for the later object-continuity pass.
+- Rowan’s Chapter Forty-Eight critique was addressed and archived in sam-novel/critiques/rowan-on-ch-48.md; PR #88 and publication PR #89 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 49–84 and all integrated audit gates remain open. Next: Chapter Forty-Nine against revised Section Six. No Rowan handoff is implied.
