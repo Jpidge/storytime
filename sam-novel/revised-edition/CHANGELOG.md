@@ -545,3 +545,11 @@
 - Completed detailed source-to-revision accounting against revised Section Eight; ledger coverage now reaches Chapters 1–64.
 - Clarified the 10:20 reply anchor, monitor own-draw reading, clerk paraphrase, and interim copy-to-follow state.
 - Rowan’s critique on PR #122 was addressed and archived; serial unchanged. Next: Chapter Sixty-Five. Integrated gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Five source accounting and instruction-closure boundary
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Five against revised Section Eight; the detailed ledger now covers Chapters 1–65.
+- Confirmed the full-book edition preserves the temporary instruction’s bounded purpose, its end when monitor 4173 was collected, and the dated note attached to the visit while leaving the original signed sheet unchanged. The equipment test remains distinct from any claim about the earlier household condition.
+- The serial critique on PR #124 was addressed and archived; PR #124 and publication PR #125 are merged. The attachment count and Wednesday/Thursday date anchor were resolved in the serial. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Reconciled the audit-status checkpoint, which had lagged the detailed ledger and changelog. Chapters 66–84 and all integrated gates remain open. Next: Chapter Sixty-Six against revised Section Eight. No Rowan handoff is implied.
