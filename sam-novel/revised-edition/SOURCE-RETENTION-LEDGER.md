@@ -1030,3 +1030,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Forty-Two critique was addressed and archived in the existing serial cycle; PR #76 is merged. No serial review was reopened and no Rowan-book files were changed.
 - Chapters 43–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Three against revised Section Five.
+
+
+## Block 9 — serial Chapter 43 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 43 — receipt provenance and the first readings review
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The depot emails two attachments on Friday the twentieth: a collection receipt and the readings. The scanned depot copy carries a “received” stamp; Sarah and Betty compare its plate number with Jo’s sheet. | Section 6 opens with the depot receipt and readings arriving together and confirms the plate match. It did not explicitly preserve the stamp on the scanned copy. | Clarified in Section 6: the stamp is recorded as a receipt mark, not treated as validation of the readings or proof of completeness. |
+| The readings begin on the twelfth, when the monitor was installed; the last row is Thursday 9:52, matching Jo’s disconnection sheet, with zero beside it and no later entry. | Section 6 states the first date, the 9:52 zero, and the match to the disconnection record. | Retained; installation start and disconnection endpoint remain distinct. |
+| The Wednesday eighteenth 6:14 row shows 0.4 watts; the next one-minute sample is zero. Betty remembers setting the oven timer for 6:15 and stopping it before it rang, but does not remember looking at the socket. | Section 6 preserves the 6:14/0.4 W row, next zero, one-minute sampling interval, and the limited oven-timer recollection. | Retained; memory is not converted into observation of the socket. |
+| Sarah explains that the monitor samples once every sixty seconds and cannot show what happened between samples. Betty asks whether the block itself caused the reading; the column does not identify what the monitor counts. | Section 6 specifies that the reading is from the socket on the front of the block, not the block’s own supply, and records the question to the depot. | Retained and sharpened; the measured point is not misidentified as the block’s internal consumption. |
+| Betty asks for the dated row to be printed with its column heading visible and for the original receipt and printout to be kept together. | Section 6 preserves the printed row with its heading and the instruction to retain the receipt and printout together. | Retained. |
+| Anne taps the envelope tick made after Jo left and asks whether it stays. Betty confirms that they watched Jo take the equipment and leaves the tick in place. | Section 5 records the delayed tick after the case is out and the gate is shut; Section 6 retained the envelope but not this explicit confirmation of what the tick records. | Restored in Section 6 as Betty’s confirmation of the observed collection; the tick remains a household record, not a measurement. |
+
+### Chapter 43 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Three against revised Section Six; the detailed source ledger now covers Chapters 1–43.
+- Clarified the depot scan’s “received” stamp as a receipt mark only, and restored Betty’s confirmation that the household tick records the collection they watched. Neither is elevated into proof of measurement validity or contents.
+- The 6:14 0.4-watt sample, next zero, 60-second interval, 9:52 disconnection match, visible column heading, and limits of Betty’s oven-timer memory are preserved. The reading is attributed to the front socket, not the block’s own supply.
+- No claim is made about the unsampled interval or the cause of the 0.4-watt reading. The serial remains unchanged.
+- Chapters 44–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Four against revised Section Six.
