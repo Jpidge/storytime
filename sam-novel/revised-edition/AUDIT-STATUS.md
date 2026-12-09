@@ -269,3 +269,12 @@ The continuous read of all 21 revised sections was completed on 2026-12-06; see 
 ## Current source-accounting pointer — 2026-12-08
 
 The detailed source-retention ledger is authoritative through Chapter Thirty-Eight (1–38). The older Chapter 36 milestone above has been superseded by the Chapter 38 entry. Next: Chapter Thirty-Nine against revised Section Five. All integrated audit gates remain open; do not open Rowan’s book-level critique PR until they are complete.
+
+
+## 2026-12-08 — Chapter Thirty-Nine source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Thirty-Nine against revised Section Five; the detailed source ledger now covers Chapters 1–39.
+- Confirmed the Tuesday anchor, effective dispatch hold read-back, dispatch/depot authority boundary, plate-list match, later depot confirmation, and Betty’s independent timing of the depot call.
+- Restored the pencil string’s source-supported anchor to the kitchen table leg in Section Five. The passing-van exchange remains compressed local staging; no driver identity is inferred.
+- Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. PR #72 for Chapter Forty is also merged. No serial review was reopened; no Rowan-book changes were made.
+- Chapters 40–84 and all integrated audit gates remain open. Next: Chapter Forty against revised Section Five. No Rowan handoff is implied.
