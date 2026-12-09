@@ -480,3 +480,12 @@
 - Restored Betty’s request that the office note she confirmed the collection, while preserving her instruction not to alter the statement. The message number and visit number 6824 remain separate identifiers.
 - Rowan’s Chapter Fifty-Four critique was addressed and archived; PR #101 and publication PR #103 are merged. The two identical review submissions are retained once in the disposition. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 55–84 and all integrated gates remain open. Next: Chapter Fifty-Five against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-Five source accounting and measurement-boundary clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Five against revised Section Seven; the detailed source ledger now covers Chapters 1–55.
+- Restored Bill’s evidentiary limit: the signed clock test establishes what the clock did during that test, not what the monitor drew at Betty’s kitchen socket. The statement is kept grounded in what Bill says he can infer.
+- Confirmed the new empty-front test request for monitor 4173, the requested observation duration, and Betty’s instruction that it be a new test are already preserved. The chair turn away from the oven is consolidated without duplicate staging.
+- Rowan’s Chapter Fifty-Five critique was addressed and archived; PR #104 and publication PR #105 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 56–84 and all integrated gates remain open. Next: Chapter Fifty-Six against revised Section Seven. No Rowan handoff is implied.
