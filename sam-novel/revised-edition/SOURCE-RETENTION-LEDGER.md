@@ -1291,3 +1291,21 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Fifty-Three critique was addressed and archived at sam-novel/critiques/rowan-on-ch-53.md; serial PR #98 and publication PR #99 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - Chapters 54–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Four against revised Section Seven.
+
+
+### Chapter 54 source accounting
+
+| Original source detail | Revised-edition treatment | Disposition |
+|---|---|---|
+| The visits worker finds two records for the nineteenth; the superseded record’s creator is not visible, although the worker can see who closed it. | Section Seven now states the limit explicitly: the closer is visible, the creator and origin remain unknown. | Restored as an unresolved provenance boundary; no cause or creator invented. |
+| Betty authorizes a note that she confirmed the collection before asking for the visit number. | Section Seven now records her request for that note alongside the unchanged statement attachment. | Restored; the note is not conflated with alteration of her statement. |
+| The completed collection is Jo’s, equipment number 4173; the office attaches Betty’s statement and supplies visit number 6824 separately from the message number. | Section Seven retains the Jo/4173 confirmation and distinguishes visit number 6824 from the message number. | Retained; the two identifiers remain separate. |
+
+### Chapter 54 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Four against revised Section Seven; the detailed ledger now covers Chapters 1–54.
+- Preserved the explicit limit on the superseded record’s provenance: its closer is visible, but its creator is not. The reason for supersession remains unknown.
+- Restored Betty’s request that the office note her confirmation of the collection, while keeping her statement unchanged. The message number and visit number 6824 remain distinct.
+- Rowan’s Chapter Fifty-Four critique was addressed and archived at sam-novel/critiques/rowan-on-ch-54.md. The existing Chapter Fifty-Four PR #101 and publication PR #103 are merged; the duplicate identical review submissions are preserved once in the archive disposition. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- Chapters 55–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Five against revised Section Seven.
