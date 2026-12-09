@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–46; Chapters 47–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–47; Chapters 48–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -31,7 +31,7 @@ Do not mark the edition ready for Rowan's critique until all gates above are com
 
 ## Latest detailed source-accounting milestone
 
-- **Serial Chapter 46 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** the 6:13/6:14 row relationship, grey status strip, monitor-clock question, and three unresolved Startup causes (pulled plug, power failure, or restart with plug and power still present) are accounted for. Section Six preserves the uncertainty without selecting a cause. Anne’s envelope tick is grounded in Chapter 42; the later controlled battery comparison and signed depot sheet preserve the substantive test record. Rowan’s critique on serial PR #84 was addressed and archived; PR #84 and publication PR #85 are merged. Chapters 47–84 and integrated gates remain open. Next: Chapter Forty-Seven against revised Section Six. No Rowan handoff is implied.
+- **Serial Chapter 47 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** the dated two-line bench record keeps the 0 W grey-monitor observation separate from the 0.32 W bench-meter result for Bill’s timer. Section Six now preserves the one-minute unplugged timer test, unchanged pencil mark, and Anne’s observation that the mark alone cannot show elapsed time. The depot battery/clock explanation and the unavailable pre-set reading remain bounded. Rowan’s critique on serial PR #86 was addressed and archived; PR #86 and publication PR #87 are merged. Chapters 48–84 and integrated gates remain open. Next: Chapter Forty-Eight against revised Section Six. No Rowan handoff is implied.
 
 ## Source-to-revision pass
 
@@ -304,4 +304,4 @@ The detailed source-retention ledger is authoritative through Chapter Forty-Four
 
 ## Current source-accounting pointer — 2026-12-09 (corrected section mapping)
 
-The detailed source-retention ledger is authoritative through serial Chapter Forty-Six (1–46). Chapters 43–52 map to revised Section Six; Chapters 53–60 map to Section Seven. Section Six now retains the clock-only timer observation and the 6:13/6:14 Startup distinction, and explicitly keeps the three possible interruption causes unresolved. The Chapter Forty-Six critique is addressed and archived on merged PR #84; publication PR #85 is merged. Next: Chapter Forty-Seven against revised Section Six. Chapters 47–84 and all integrated audit gates remain open; do not open Rowan’s book-level critique PR until every gate is complete.
+The detailed source-retention ledger is authoritative through serial Chapter Forty-Seven (1–47). Chapters 43–52 map to revised Section Six; Chapters 53–60 map to Section Seven. Section Six retains the 6:13/6:14 Startup distinction and unresolved interruption alternatives, plus the one-minute unplugged timer test and its unchanged pencil mark. The Chapter Forty-Seven critique is addressed and archived on merged PR #86; publication PR #87 is merged. Next: Chapter Forty-Eight against revised Section Six. Chapters 48–84 and all integrated audit gates remain open; do not open Rowan’s book-level critique PR until every gate is complete.
