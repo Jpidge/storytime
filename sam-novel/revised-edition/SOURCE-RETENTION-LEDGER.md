@@ -1492,3 +1492,24 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Completed detailed source-to-revision accounting for serial Chapter Sixty-Three against revised Section Eight; the detailed source-retention ledger now covers Chapters 1–63.
 - Added the exact controlled-test readings and clarified the boundary between the monitor’s socket-side record and the wall meter’s measurement. The file cannot establish the empty-socket condition or record the monitor’s own wall-side draw.
 - Rowan’s critique was addressed and archived on PR #120; PR #120 and publication PR #121 are merged. The review’s timing, comparative readings, startup-row, stable-zero, and paper-evidence points are reflected in the serial disposition. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+
+
+## Block 27 — serial Chapter 64 → revised Section 8
+
+### Chapter 64 — equipment reply and record provenance
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The reply arrives at 10:20 while Betty is fixing the draught strip. | Section Eight retains the strip action and reply sequence; exact time was absent. | Time anchor restored. |
+| Ellis explains that the persistent wall-side 0.4 W is the monitor’s own draw, omitted by its settled display and saved readings. | Section Eight preserved both readings but did not name the own-draw conclusion. | Explicitly clarified. |
+| The phrase “no load was connected” is the visits clerk’s paraphrase, not Ellis’s wording. | The section rejected the phrase but did not identify its source. | Source attribution restored. |
+| The visit note reads “Equipment reply, copy to follow” until Sarah sends the reply. | The later routing was present, but the interim attachment state was implicit. | Explicitly clarified. |
+| The query reference is already written beneath the depot date on the envelope. | The reference and read-back are preserved. | Retained. |
+| Betty removes and reapplies the draught strip, removing old paint from the adhesive with her thumbnail. | The physical sequence is preserved. | Retained. |
+
+### Chapter 64 disposition
+
+- Detailed source-to-revision accounting completed; the ledger now covers Chapters 1–64.
+- Added the 10:20 anchor, named the monitor’s own 0.4 W draw, attributed the disputed wording to the clerk’s paraphrase, and made “copy to follow” explicit.
+- Rowan’s critique on PR #122 was addressed and archived; the serial chapter/publication cycle is already complete. No serial or Rowan-book file was changed.
+- Chapters 65–84 and all integrated gates remain open. No Rowan handoff is implied.
