@@ -388,3 +388,13 @@
 - Confirmed the empty-front control and repeated night-light observation are retained. The lag remains observed but unexplained. The timer’s clock-only test is carried into Section Seven; the monitor’s reading is not treated as proof of Jo’s instrument behavior.
 - Rowan’s critique on PR #80 was addressed and archived; PR #80 and publication PR #81 are merged. Chapter Forty-Five PR #82 is also merged. No serial or Rowan-book files were changed.
 - Chapters 45–84 and all integrated audit gates remain open. Next: Chapter Forty-Five against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Five source accounting and Section Six clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-Five against revised Section Six; the detailed ledger now covers Chapters 1–45.
+- Corrected the audit mapping: the locked architecture assigns Chapters 43–52 to Section Six and Chapters 53–60 to Section Seven. The prior status pointer incorrectly sent Chapter Forty-Five to Section Seven.
+- Restored the pencil mark at the timer’s arrow and Anne’s visible confirmation after three display changes. Sarah records the moving timer and zero monitor separately; the bench meter’s 0.32-watt result remains specific to this timer.
+- Confirmed the 6:13 preceding row, 6:14 Startup flag, blank export notes column, and absence of a recorded stop event. No cause is assigned to the interruption or the earlier household reading.
+- Rowan’s critique on PR #82 was addressed and archived; PR #82 and publication PR #83 are merged. Chapter Forty-Six PR #84 and publication PR #85 are also merged. No serial or Rowan-book files were changed in this full-book pass.
+- Chapters 46–84 and integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Forty-Six against revised Section Six. No Rowan handoff is implied.
