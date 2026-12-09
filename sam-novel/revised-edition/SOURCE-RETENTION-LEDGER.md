@@ -1269,3 +1269,25 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Fifty-Two critique was addressed and archived at sam-novel/critiques/rowan-on-ch-52.md; serial PR #96 and publication PR #97 are merged. Chapter Fifty-Three PR #98 is also merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - Chapters 53–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Three against revised Section Seven.
+
+
+## Block 19 — serial Chapter 53 → revised Section 7, “What the Log Can Say”
+
+### Chapter 53 — sending the account and the limits of the receipt
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty chooses the statement bearing her name; the first photograph loses the name, and the window retake makes it legible. | Section Seven now preserves the choice, failed first image, retake, and visible name. | Restored; attachment content is demonstrably readable before sending. |
+| Betty keeps the sideways sheet in its envelope while the statement is photographed, then brings it out to inspect the headings and the relevant row; the two attachments are sent together. | Section Seven now makes the sheet’s location and movement explicit before it is attached with the statement. | Restored to resolve the object-position ambiguity without moving the sheet invisibly. |
+| The subject is finalized as “Statement for visit to number 26, Thursday 19 November,” using the date in Mo’s depot-book photograph; the replacement reference is left out because it is in the dispatch email, not Jo’s sheet. | Section Seven now gives the subject exactly and grounds the date in Mo’s depot-book image; it records why the replacement reference is not added. | Restored; no source is invented for the date or reference. |
+| Betty asks for her name in the first line, reads the message, and presses Send herself. | Section Seven now records her authorship and direct act of submission. | Retained; agency and attribution remain with Betty. |
+| The receipt supplies a message number but no visit number; Betty asks whether it identifies the visit, sees that it does not, and asks Sarah to leave the message open. | Section Seven now explicitly keeps the filing question unresolved rather than treating receipt as closure. | Restored; message receipt is not confused with visit association. |
+
+### Chapter 53 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Three against revised Section Seven; the detailed source-retention ledger now covers Chapters 1–53.
+- Restored the legible-name result of the retaken statement photograph, exact subject line and its date source, the replacement-reference provenance, the two attachments’ physical handling, and Betty’s own Send action.
+- Preserved the distinction between a message number and a visit number. The receipt does not answer which visit the statement was attached to; Betty notices and leaves the message open. Later office association remains a separate event, not retroactively implied by receipt.
+- Rowan’s Chapter Fifty-Three critique was addressed and archived at sam-novel/critiques/rowan-on-ch-53.md; serial PR #98 and publication PR #99 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- Chapters 54–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Four against revised Section Seven.
