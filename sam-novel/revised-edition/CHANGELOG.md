@@ -453,3 +453,12 @@
 - Restored the blank reverse of Sarah’s question sheet and the direct answer that the other papers did not place Betty in the kitchen. Added the exact two-line signed statement so the reader can distinguish the remembered timer setting from the absence of a remembered clock or socket observation.
 - Kept Tuesday 1 December (the statement date), Wednesday the eighteenth (the remembered event), and the six-fourteen depot printout distinct. Betty’s physical timer demonstration remains compressed domestic staging, not a new measurement.
 - Verified Rowan’s critique disposition and merged PR #94/publication PR #95; PR #96 for Chapter Fifty-Two is also merged. No serial or Rowan-book files were changed; no full-book critique handoff was opened.
+
+
+## 2026-12-09 — Chapter Fifty-Two source accounting and Section Six routing clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Two against revised Section Six; the detailed ledger now covers Chapters 1–52.
+- Clarified the dispatch-versus-visits inbox distinction (different local parts, same domain), the caller-box attribution, and Betty’s explicit separation of the 6:14 printout reading from her remembered quarter-past-six timer setting.
+- Restored the old envelope’s “ring once” flap/wear and the new white envelope’s origin in the printer-paper drawer. No full email address or wider dispatch policy was invented.
+- Rowan’s critique on PR #96 was addressed and archived; PR #96 and publication PR #97 are merged. Chapter Fifty-Three PR #98 is merged. No serial or Rowan-book files were changed.
+- Next: Chapter Fifty-Three against revised Section Seven. No Rowan handoff is implied.
