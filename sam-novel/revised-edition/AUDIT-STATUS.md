@@ -305,3 +305,16 @@ The detailed source-retention ledger is authoritative through Chapter Forty-Four
 ## Current source-accounting pointer — 2026-12-09 (corrected section mapping)
 
 The detailed source-retention ledger is authoritative through serial Chapter Forty-Seven (1–47). Chapters 43–52 map to revised Section Six; Chapters 53–60 map to Section Seven. Section Six retains the 6:13/6:14 Startup distinction and unresolved interruption alternatives, plus the one-minute unplugged timer test and its unchanged pencil mark. The Chapter Forty-Seven critique is addressed and archived on merged PR #86; publication PR #87 is merged. Next: Chapter Forty-Eight against revised Section Six. Chapters 48–84 and all integrated audit gates remain open; do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## 2026-12-09 — Chapter Fifty-One source accounting and Section Six clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-One against revised Section Six; the detailed source-retention ledger now covers Chapters 1–51.
+- Restored the blank reverse of Sarah’s question sheet and her explicit answer that the other papers did not place Betty in the kitchen. Added Betty’s complete two-line read-back, including the quarter-past-six timer setting and her separate lack of memory of looking at the clock or socket.
+- Kept the statement date (Tuesday 1 December) distinct from the remembered event date (Wednesday the eighteenth), and the six-fourteen reading on the depot printout distinct from Betty’s own signed account. The physical timer demonstration is compressed staging, not a new measurement.
+- Rowan’s critique was addressed and archived; PR #94 and publication PR #95 are merged. Chapter Fifty-Two’s critique cycle and PR #96 are also merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 52–84 and all integrated gates remain open. Next: Chapter Fifty-Two against revised Section Six. No Rowan handoff is implied.
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 47)
+
+The detailed source-retention ledger is authoritative through serial Chapter Fifty-One (1–51). Chapters 43–52 map to revised Section Six. The Chapter Fifty-One comparison restored the blank reverse and Betty’s complete signed statement while preserving the distinction between her memory, the sideways depot printout, and the six-fourteen reading. Next: Chapter Fifty-Two against revised Section Six. Chapters 52–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
