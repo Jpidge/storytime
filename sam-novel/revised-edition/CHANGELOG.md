@@ -539,3 +539,9 @@
 - Compared serial Chapter Sixty-Three with revised Section Eight and recorded the controlled-test readings and evidence boundaries in the source-retention ledger.
 - Clarified the empty-socket wall/monitor readings, the lamp-connected 6 W / 6 W / 6.4 W comparison, the stable zero, and the distinction between the timed saved log and the fitter’s paper record.
 - Rowan’s critique on PR #120 was addressed and archived; PR #120 and publication PR #121 are merged. The serial remains unchanged.
+
+## 2026-12-09 — Chapter Sixty-Four source accounting
+
+- Completed detailed source-to-revision accounting against revised Section Eight; ledger coverage now reaches Chapters 1–64.
+- Clarified the 10:20 reply anchor, monitor own-draw reading, clerk paraphrase, and interim copy-to-follow state.
+- Rowan’s critique on PR #122 was addressed and archived; serial unchanged. Next: Chapter Sixty-Five. Integrated gates remain open; no Rowan handoff is implied.
