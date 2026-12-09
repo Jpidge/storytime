@@ -1076,3 +1076,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #80 was addressed and archived at sam-novel/critiques/rowan-on-ch-44.md; PR #80 and publication PR #81 are merged. Chapter Forty-Five PR #82 is also merged. No serial review was reopened; no Rowan-book files were changed.
 - Chapters 45–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Five against revised Section Seven.
+
+
+## Block 11 — serial Chapter 45 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 45 — clock-only timer observation and first depot-log interpretation
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Anne removes the night-light for the second time; Betty waits for the display to settle before Bill tests the timer. | Section 6 preserves the repeated night-light sequence and zero-settling discipline from the preceding source chapter. | Retained across the Section 6 sequence. |
+| Bill plugs in the timer with no load attached; its dial turns while the monitor remains at zero. He marks the dial at the arrow; after three display changes Anne can see the mark just clear the arrow, and Sarah records both observations. | Section 6 already separates the clock-only test from the night-light test and the bench-meter measurement. Restored the physical mark and Anne’s visible confirmation, with Sarah recording both the moving dial and zero display. | Restored; the visible movement is an observation, not an inference about the earlier household reading. |
+| Bill distinguishes his bench meter’s measurement of this timer from what it could establish about Jo’s collected monitor. | Section 6 keeps the 0.32-watt bench measurement on a separate line and explicitly limits it to this timer, Bill’s monitor, and the bench setup. | Retained; no substitution of one instrument’s result for another. |
+| Sarah retrieves the Wednesday printout; Mo opens the depot’s original download rather than relying on the export, whose notes column is blank. | Section 6 identifies the original download and distinguishes its status strip from the exported notes column. | Retained. |
+| The original identifies Jo’s monitor’s 6:14 Startup flag; the preceding row is 6:13. There is no recorded stop event or identified cause. | Section 6 names the 6:14 Startup flag, the 6:13 preceding row, and the absence of a stop row or cause. | Retained; the gap bounds the recorded sequence but does not establish why recording stopped. |
+| Betty recalls the oven running about then and asks whether the record identifies what stopped the monitor. | Section 6 preserves Betty’s limited oven-timer recollection and the explicit limit on what the records establish. | Retained as recollection, not as a causal finding. |
+| Sarah records Mo’s answer and requests a copy showing the flag with its heading. | Section 6 preserves the original/printout distinction, the status-flag explanation, and the record-preservation request. | Retained. |
+
+### Chapter 45 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Five against revised Section Six. The architecture maps serial Chapters 43–52 to Section Six; Section Seven maps Chapters 53–60. The previous status pointer incorrectly assigned Chapter 45 to Section Seven and is superseded by the corrected pointer below.
+- Restored the pencil-at-arrow observation and Anne’s confirmation after three display changes. Sarah records the timer’s movement separately from the zero shown by Bill’s monitor; the bench meter’s 0.32-watt result remains a separate measurement of this timer.
+- Confirmed the 6:13 preceding row, 6:14 Startup flag, original-download/blank-export distinction, and absence of a recorded stop event. No cause is inferred for the interruption or for the earlier household reading.
+- Rowan’s critique on PR #82 was addressed in the serial chapter and archived in the PR disposition; PR #82 and publication PR #83 are merged. PR #84 (Chapter Forty-Six) and PR #85 (publication) are also merged. No serial or Rowan-book files were changed in this full-book pass.
+- Chapters 46–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Six against revised Section Six.
