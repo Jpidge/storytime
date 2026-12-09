@@ -335,3 +335,13 @@
 - Preserved the distinction between message receipt, driver-list hold, depot record, supervisor authority, and eventual collection. Betty’s decision to keep her plans after receipt-only acknowledgement remains intact.
 - Recorded handset mechanics and the pencil’s precise resting place as minor staging/provenance checks, without inventing a cordless phone or an unseen actor.
 - Rowan’s Chapter Thirty-Eight critique was addressed and archived; PR #68 is merged. No serial or Rowan-book changes were made. Chapters 39–84 and integrated audit gates remain open. Next: Chapter Thirty-Nine against revised Section Five. No Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Thirty-Nine source accounting and Section Five staging correction
+
+- Completed detailed source-to-revision comparison for serial Chapter Thirty-Nine against revised Section Five. The detailed source-retention ledger now covers Chapters 1–39.
+- Confirmed the Tuesday anchor, dispatch read-back of the effective hold, separation of dispatch visibility from depot authority over the return-from record, and the plate-number match followed by later depot confirmation and physical collection.
+- Preserved Betty’s independent decision to make the depot call after returning and the envelope/plate-reading continuity. The source’s passing-van exchange is compressed as local staging; the driver is not identified or gendered in the revised edition.
+- Restored the source-supported pencil-string anchor in Section Five: the string remains tied to the kitchen table leg. This closes a physical-staging omission without changing the event.
+- Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. PR #72 for Chapter Forty is also merged. No serial review was reopened and no Rowan manuscript was changed.
+- Next: Chapter Forty against revised Section Five. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
