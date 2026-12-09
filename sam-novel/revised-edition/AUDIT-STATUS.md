@@ -344,3 +344,8 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 52)
 
 The detailed source-retention ledger is authoritative through serial Chapter Fifty-Three (1–53). Chapters 53–60 map to revised Section Seven. The Chapter Fifty-Three comparison restores the exact submitted subject, readable statement attachment, Betty’s own submission, and the distinction between a message receipt and a visit number. Next: Chapter Fifty-Four against revised Section Seven. Chapters 54–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 53)
+
+The detailed source-retention ledger is authoritative through serial Chapter Fifty-Four (1–54). Chapters 53–60 map to revised Section Seven. Chapter Fifty-Four preserves the distinction between the superseded record’s visible closer and unknown creator, Betty’s request to note her confirmation, and the separate message and visit identifiers. Next: Chapter Fifty-Five against revised Section Seven. Chapters 55–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
