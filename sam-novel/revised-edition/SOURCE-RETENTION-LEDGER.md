@@ -1245,3 +1245,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique was addressed and archived in the existing serial cycle; PR #94 and publication PR #95 are merged. Chapter Fifty-Two’s critique cycle and PR #96 are also merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 52–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Two against revised Section Six.
+
+
+## Block 18 — serial Chapter 52 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 52 — independent submission and the two routing addresses
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty reads Anne’s “ring once” instruction on the old envelope flap; the paper is worn beneath the tick. | Section Six already identifies the dispatch instruction; the revision now preserves the physical envelope, exact flap wording, and wear beneath the tick. | Restored as concise object continuity; no new meaning assigned to Anne’s tick. |
+| Betty distinguishes the 6:14 reading on the printout from the quarter-past-six setting she remembers, and refuses to have Helen submit the account under Helen’s name. | Section Six already keeps the printout and signed recollection separate; the revised passage now has Betty explicitly name both to Helen while retaining her choice to submit her own account. | Clarified; record and memory remain distinct sources, not corroboration. |
+| Dispatch offers to take details by phone; Helen asks whose name would appear in the caller field and is told hers would. | Section Six said Helen would be listed as caller; it now identifies the caller box explicitly. | Clarified to preserve the attribution question that motivates Betty’s independent submission. |
+| Helen reads the new address; the local part is “visits,” while the earlier replacement-reference message used “dispatch”; the domain is the same. | Section Six previously described the new address ambiguously as beginning with the same dispatch name but having a visits label. It now distinguishes the two local parts and states that the part after the at sign is the same. | Corrected for exact routing distinction; no full email address is invented. |
+| Sarah finds a white envelope in the drawer with the printer paper; Betty has the visits address and house address written on it, then places her statement and sideways sheet inside. | Section Six already had the address written on a white envelope and the two papers placed inside; the source of the envelope and the visits destination are now explicit. | Restored; the envelope’s provenance and destination are clear. |
+| Betty’s question about whether a second-hand account would be entered under Helen’s name is answered operationally when dispatch identifies the caller-box attribution; Betty chooses her own submission route. | Section Six now names the caller box and retains Betty’s decision to submit her own account. | Retained by action; no broader rule about all second-hand submissions is inferred. |
+
+### Chapter 52 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Two against revised Section Six; the detailed source-retention ledger now covers Chapters 1–52.
+- Corrected the ambiguous address description: the earlier message used the “dispatch” local part, the new destination used “visits,” and the domain was shared. No full address was invented.
+- Restored the old envelope’s “ring once” flap and wear, the white envelope’s drawer origin, the explicit 6:14/quarter-past-six source distinction in Betty’s explanation to Helen, and the caller-box attribution.
+- Preserved the central agency beat: Betty declines to have Helen’s account carry her statement and chooses a route for her own submission. The chapter’s question about the broader rule for second-hand tellings remains bounded; no policy is invented.
+- Rowan’s Chapter Fifty-Two critique was addressed and archived at sam-novel/critiques/rowan-on-ch-52.md; serial PR #96 and publication PR #97 are merged. Chapter Fifty-Three PR #98 is also merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- Chapters 53–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Three against revised Section Seven.
