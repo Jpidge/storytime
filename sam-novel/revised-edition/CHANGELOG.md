@@ -436,3 +436,12 @@
 - The envelope sum, Anne’s shoe/grit staging, and pencil handling are omitted as local domestic texture in this evidence-focused section; the relevant object distinction remains for later continuity review.
 - Rowan’s Chapter Forty-Nine critique was addressed and archived in sam-novel/critiques/rowan-on-ch-49.md; PR #90 and publication PR #91 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 50–84 and all integrated audit gates remain open. Next: Chapter Fifty against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty against revised Section Six; the detailed source-retention ledger now covers Chapters 1–50.
+- Confirmed Section Six already preserves the signed depot test and plate identity, both battery-specific clock pairs, the Thursday download record, and the Friday readings attachment as sent. Betty’s reason for preserving the copy she actually read remains explicit. No revised-manuscript edit was justified.
+- Recorded the printer misfeed/reprint, envelope arithmetic, and Anne’s use of the blank sheet as compressed or omitted domestic staging for the later character/agency/prose pass; no automatic restoration.
+- Verified Rowan’s Chapter Fifty critique disposition: PR #92 and publication PR #93 are merged. No serial manuscript or Rowan-book file was changed in this full-book pass.
+- Chapters 51–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Fifty-One against revised Section Six. No Rowan handoff is implied.
