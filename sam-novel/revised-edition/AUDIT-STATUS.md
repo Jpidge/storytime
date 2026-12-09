@@ -318,3 +318,16 @@ The detailed source-retention ledger is authoritative through serial Chapter For
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 47)
 
 The detailed source-retention ledger is authoritative through serial Chapter Fifty-One (1–51). Chapters 43–52 map to revised Section Six. The Chapter Fifty-One comparison restored the blank reverse and Betty’s complete signed statement while preserving the distinction between her memory, the sideways depot printout, and the six-fourteen reading. Next: Chapter Fifty-Two against revised Section Six. Chapters 52–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## 2026-12-09 — Chapter Fifty-Two source accounting and Section Six routing correction
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Two against revised Section Six; the detailed source-retention ledger now covers Chapters 1–52.
+- Clarified the two inboxes: the earlier replacement-reference message used the “dispatch” local part, the new destination used “visits,” and the domain was the same. Corrected the previous ambiguous description without inventing either full address.
+- Restored the old envelope’s exact “ring once” flap and wear beneath the tick, the white envelope’s origin in the printer-paper drawer, the explicit pairing of the 6:14 printout reading with Betty’s remembered quarter-past-six timer setting, and the caller-box attribution.
+- Betty’s independent submission choice remains clear; the broader policy for second-hand tellings is not invented. Rowan’s Chapter Fifty-Two critique is archived and PR #96/publication PR #97 are merged; Chapter Fifty-Three PR #98 is merged. No serial or Rowan-book files were changed.
+- Chapters 53–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 51)
+
+The detailed source-retention ledger is authoritative through serial Chapter Fifty-Two (1–52). Chapters 43–52 map to revised Section Six; Chapter Fifty-Two’s routing correction now distinguishes the dispatch and visits inboxes, clarifies caller attribution, and preserves the source of both the old and new envelopes. Next: Chapter Fifty-Three against revised Section Seven. Chapters 53–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
