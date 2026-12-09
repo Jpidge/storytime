@@ -1124,3 +1124,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #84 was addressed and its disposition is archived in the PR; PR #84 and publication PR #85 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 47–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Seven against revised Section Six.
+
+
+## Block 13 — serial Chapter 47 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 47 — independent bench record and the stopped timer interval
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Bill dates a fresh pad page and records the grey monitor at Betty’s as 0 W separately from the bench meter reading for the timer. | Section Six already keeps Bill’s monitor-at-Betty’s zero separate from the bench meter’s 0.32-watt reading. The dated pad and two-line record are now explicit. | Clarified; the readings remain distinct instruments and setups. |
+| Anne watches the timer dial until the pencil mark moves; the bench meter settles at 0.32 W, which she records with the leading zero and unit. | Section Six already records the 0.32-watt bench result separately. The settling interval and Anne’s recording of the value are now explicit. | Retained and clarified; the value remains specific to this timer on Bill’s bench. |
+| Bill unplugs the timer; Anne places her thumb beside the mark; they wait one minute by the independent bench clock; after reconnection the mark has not moved. Anne observes that a later look at the mark alone would not show that they had waited. | Section Six previously recorded the dial moving while connected but not this timed unplugged interval. The one-minute wait, unchanged mark, and Anne’s observation are now restored. | Restored; the stopped timer supplies no visible record of elapsed unplugged time. |
+| Mo’s reply says the depot bench computer sets Jo’s monitor time on download, a battery keeps time between readings, and the restart flag cannot show whether its clock kept running. | Section Six preserves the depot time-source and battery explanation and states that the flag cannot reconstruct the earlier interruption. | Retained. |
+| Betty asks whether the battery is flat now and requests the pre-set time, connection time, and battery-test record. | Section Six incorporates the depot-book connection time, the “clock slow” slip, and the later failed battery test; the exact pre-set reading remains unavailable. | Consolidated; the missing pre-set reading is not invented. |
+| Betty moves the chair beside Sarah to read and send the follow-up. | Section Six retains Betty’s control over the question and the records, while compressing routine staging. | Compressed local staging; agency retained. |
+
+### Chapter 47 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Seven against revised Section Six; the detailed ledger now covers Chapters 1–47.
+- Restored the dated two-line bench record and the one-minute unplugged timer test. The unchanged pencil mark and Anne’s observation preserve the distinction between elapsed time and a device that no longer records it.
+- Confirmed the 0 W grey-monitor observation and 0.32 W bench-meter result remain separate. The depot’s later battery comparison is preserved; the unavailable pre-set clock reading remains unavailable.
+- Rowan’s critique on serial PR #86 was addressed and archived in sam-novel/critiques/rowan-on-ch-47.md; PR #86 and publication PR #87 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 48–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Eight against revised Section Six.
