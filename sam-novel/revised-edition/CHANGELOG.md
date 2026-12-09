@@ -489,3 +489,12 @@
 - Confirmed the new empty-front test request for monitor 4173, the requested observation duration, and Betty’s instruction that it be a new test are already preserved. The chair turn away from the oven is consolidated without duplicate staging.
 - Rowan’s Chapter Fifty-Five critique was addressed and archived; PR #104 and publication PR #105 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 56–84 and all integrated gates remain open. Next: Chapter Fifty-Six against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-Six source accounting and log/display distinction
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Six against revised Section Seven; the detailed source ledger now covers Chapters 1–56.
+- Clarified that Mo’s two nine-second display observations are handwritten bench-clock notes, not monitor log samples; the thirty one-minute zero rows remain a separate record.
+- Restored Betty’s exact question about whether the monitor retained a row during the brief 0.4 W display, even if the row’s value was zero. Section Seven preserves the Startup row’s blank watts field and the next minute’s zero without inventing an intervening sample.
+- The bread/knife/plate exchange remains compressed staging for the integrated prose and agency pass. Rowan’s critique on PR #106 was addressed and archived; PR #106 and publication PR #107 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 57–84 and all integrated gates remain open. Next: Chapter Fifty-Seven against revised Section Seven. No Rowan handoff is implied.
