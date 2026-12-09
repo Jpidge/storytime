@@ -1473,3 +1473,22 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #118 was addressed and archived; PR #118 is merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 63–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next: Chapter Sixty-Three against revised Section Eight.
+
+
+## Block 25 — serial Chapter 63 → revised Section 8, “The Correction’s Destination”
+
+### Chapter 63 — separating the monitor’s socket reading from its own draw
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Ellis’s 8:40 message gives the plate number and confirms stores found a substitute monitor; the call arrives at 9:09 after a wait for the bench. | Section Eight retains the substitute-monitor arrangement and the controlled test; the delay is accounted for by the wait for a bench. | Retained in consolidated form; no unexplained test-time claim added. |
+| With the socket empty, the wall meter reads 0.4 W; the monitor briefly displays 0.4 W while starting, then settles to zero while the wall meter remains at 0.4 W. The fitter confirms the zero is stable and the repeat takes only a few seconds longer than the previous test. | Section Eight now records both readings, the persistence of the wall-side 0.4 W, and the repeat’s stable zero. | Restored explicitly; the monitor’s display is not treated as the wall measurement. |
+| With the lamp and its meter reconnected, the monitor and lamp-side meter each read 6 W while the wall meter reads 6.4 W. | Section Eight records the three readings together. | Restored explicitly; the 0.4 W difference is not generalized beyond this test. |
+| The saved file has a timed Startup row with a blank watts field and a following zero. Once running, it saves the socket reading, not the wall meter’s reading; the empty-socket fact is on the fitter’s paper. | Section Eight distinguishes the Startup marker, the following zero, the saved socket reading, and the paper-only wall/empty-socket observation. | Restored; no missing measurement or empty-socket state is inferred from the file. |
+| Ellis agrees to send the fitter’s paper with the complete file and the open query, and to put the empty-socket fact in the answer itself. | Section Eight preserves the paper/file/query bundle and the requirement that the answer state the empty-socket condition. | Retained explicitly. |
+
+### Chapter 63 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Three against revised Section Eight; the detailed source-retention ledger now covers Chapters 1–63.
+- Added the exact controlled-test readings and clarified the boundary between the monitor’s socket-side record and the wall meter’s measurement. The file cannot establish the empty-socket condition or record the monitor’s own wall-side draw.
+- Rowan’s critique was addressed and archived on PR #120; PR #120 and publication PR #121 are merged. The review’s timing, comparative readings, startup-row, stable-zero, and paper-evidence points are reflected in the serial disposition. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
