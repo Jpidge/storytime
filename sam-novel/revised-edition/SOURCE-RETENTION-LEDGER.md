@@ -1196,3 +1196,29 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Forty-Nine critique was addressed and archived in sam-novel/critiques/rowan-on-ch-49.md; PR #90 and publication PR #91 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 50–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty against revised Section Six.
+
+
+
+## Block 16 — serial Chapter 50 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 50 — copy provenance, paired clock records, and domestic working material
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The first printer pass takes two sheets and clips the fitter’s signature; Sarah reprints with more margin. | Section Six identifies the signed depot sheet, the fitter’s initials, the plate number, and both clock pairs, but does not reproduce the printer misfeed/reprint. | Compressed document-handling staging; identity and evidentiary content retained. |
+| Betty checks the plate number against the sheet Jo left and identifies the fitter’s initials as the bench-clock witness. | Section Six names plate 4173 and the signed test sheet with the fitter’s initials. | Retained in the Chapter 49 comparison; Chapter 50’s physical read-back is consolidated. |
+| Betty compares Sarah’s clock record against Mo’s two battery rows. | Section Six preserves the old-battery 9:10/9:11 pair and new-battery 9:20/9:21 pair, with separate one-minute tests. | Retained; no equality is implied between unlike clock readings. |
+| Betty separates Wednesday’s sideways printout from the Monday depot-test sheets and asks that the file be preserved as received. | Section Six states that the depot preserved the original readings attachment as sent and the Thursday download, and that Betty wanted the copy she first read kept exactly as it arrived. | Retained; date and record provenance remain separate. |
+| Sarah’s request identifies Thursday 19 November, 11:23 from the depot book, without calling it the “first” download, and separately identifies the Friday 20 November email attachment beside the collection receipt. | Section Six preserves the Thursday connection time, the original attachment as sent, and the Thursday download without assigning an unsupported ordinal. | Retained and consolidated; no new manuscript edit justified. |
+| Anne’s envelope arithmetic, the lifted flap, and the comparison of her answer with Betty’s earlier working. | Section Six omits the envelope sum and the physical reveal/comparison, while preserving Betty’s independently authored statement and the source distinctions. | Compressed domestic character/staging beat; carry forward for the integrated prose and agency pass, not an automatic restoration. |
+| The blank sheet from the printer misfeed becomes Anne’s working sheet for laying out the two answers. | Not carried into the evidence-focused revised section. | Omitted local domestic texture; assess whether its collaborative character beat is needed in the final prose pass. |
+
+### Chapter 50 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty against revised Section Six; the detailed source-retention ledger now covers Chapters 1–50.
+- Confirmed the revised section preserves the central evidence chain: the signed depot test and plate identity; the separate old-/new-battery clock pairs; the Thursday download record; and the Friday email attachment preserved as sent.
+- The preservation request’s two-record distinction is already explicit in Section Six. No manuscript edit was justified by this comparison.
+- The printer misfeed/reprint and Anne’s use of the blank sheet are compressed; the envelope arithmetic and answer reveal are omitted. Carry these domestic beats into the integrated character/agency/prose pass rather than restoring them automatically.
+- Rowan’s Chapter Fifty critique was addressed and archived; serial PR #92 and publication PR #93 are merged. No serial or Rowan-book file was changed in this full-book pass.
+- Chapters 51–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-One against revised Section Six.
