@@ -1053,3 +1053,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - No claim is made about the unsampled interval or the cause of the 0.4-watt reading. The serial remains unchanged.
 - Chapters 44–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Four against revised Section Six.
+
+
+## Block 10 — serial Chapter 44 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 44 — substitute-monitor control and repeat observation
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Bill brings a night-light and a timer; he explains the timer is set to stay on and its clock runs with nothing plugged into it. | Section 6 retains both objects and the separate timer test is carried into Section 7, where the clock is observed moving while the monitor remains at zero. | Retained across Sections 6–7; the timer’s evidentiary purpose is completed in the following section. |
+| The depot’s reply is dated Monday the twenty-third; it says the watts figure came from the block’s front socket, while the block’s own supply is taken before that socket. Sarah clips the reply to Friday’s printout. | Section 6 preserves the measurement-point distinction. The date, separate reply, and filing relationship are now explicit. | Restored in Section 6; source documents remain distinct and filed together. |
+| The photograph is of Jo’s collected monitor, taken by Jo before packing; Bill’s own monitor is a different model, with a dial where Jo’s had a light. | Section 6 now identifies the photograph’s subject and provenance, Bill’s ownership/use of his own monitor, the visible model difference, and the limit on transferring Bill’s readings to Jo’s instrument. | Restored; substitute testing is not treated as evidence of Jo’s actual readings. |
+| Bill’s monitor is tested with its front socket empty; two zero readings are observed before the night-light is inserted. | Section 6 retains the empty-front control and two zero observations. | Retained. |
+| The night-light comes on before Bill’s display changes; Anne observes the lag. Betty orders a repeat; the second reading appears sooner, but the settling time cannot be observed precisely. | Section 6 preserves both runs, Anne’s direct observation, and the unresolved difference in timing. | Retained; no cause is assigned to the lag or to the earlier 0.4-watt household sample. |
+| The bag is briefly placed on the chair and removed; Betty turns the chair for access, then returns it toward the socket. | Section 6 compresses the bag placement but preserves Betty’s chair adjustment for access and return to the socket. | Compressed local staging; chair function and final position retained. |
+
+### Chapter 44 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Four against revised Section Six, with the timer’s follow-on test accounted for in Section Seven. The detailed ledger now covers Chapters 1–44.
+- Restored the dated Monday-the-twenty-third depot reply and its filing beside Friday’s printout; clarified that the photograph is Jo’s own image of the collected monitor; identified Bill’s monitor as his own bench instrument and made the model-difference limitation explicit.
+- The substitute monitor’s control and repeated night-light observations remain limited to Bill’s instrument. The lag is observed but not explained; no claim is made about Jo’s unsampled household interval. The timer’s clock-only test belongs to the next source chapter and is preserved in Section Seven.
+- Rowan’s critique on PR #80 was addressed and archived at sam-novel/critiques/rowan-on-ch-44.md; PR #80 and publication PR #81 are merged. Chapter Forty-Five PR #82 is also merged. No serial review was reopened; no Rowan-book files were changed.
+- Chapters 45–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Five against revised Section Seven.
