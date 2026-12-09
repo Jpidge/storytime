@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–49; Chapters 50–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–50; Chapters 51–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -31,7 +31,7 @@ Do not mark the edition ready for Rowan's critique until all gates above are com
 
 ## Latest detailed source-accounting milestone
 
-- **Serial Chapter 49 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** the Monday 30 November depot test now explicitly identifies the old battery for the first run and the replacement for the second, with matching one-minute unplugged intervals. The signed sheet names plate 4173 and records both clock pairs and the fitter’s initials. The two tests remain separate from Wednesday’s household reading; the battery result is not projected backward. Rowan’s critique on serial PR #90 was addressed and archived; PR #90 and publication PR #91 are merged. Chapters 50–84 and integrated gates remain open. Next: Chapter Fifty against revised Section Six. No Rowan handoff is implied.
+- **Serial Chapter 50 against revised Section 6 — detailed source accounting completed 2026-12-09; source gate remains open:** Section Six already preserves the signed depot test and plate identity, the separate old-/new-battery clock pairs, the Thursday download record, and the Friday readings attachment as sent. Betty’s reason for preserving the copy she actually read remains explicit; no revised-manuscript edit was justified. The printer misfeed/reprint and Anne’s use of the blank sheet are compressed, while the envelope arithmetic and answer reveal are omitted; carry these domestic beats into the integrated character/agency/prose pass rather than restoring automatically. Rowan’s critique on serial PR #92 was addressed and archived; PR #92 and publication PR #93 are merged. Chapters 51–84 and all integrated gates remain open. Next: Chapter Fifty-One against revised Section Six. No Rowan handoff is implied.
 
 ## Source-to-revision pass
 
