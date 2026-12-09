@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–40; Chapters 41–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–42; Chapters 43–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -295,3 +295,8 @@ The detailed source-retention ledger is authoritative through Chapter Thirty-Eig
 - Confirmed the full collection scope (test unit and plug monitor), plate/address/time/entrance read-back, emailed work sheet, and Betty’s household chair reminder are preserved. No additional full-book manuscript edit was justified.
 - Rowan’s Chapter Forty-One critique was addressed and archived on PR #74; PR #74 and publication PR #75 are merged. No serial review was reopened and no Rowan-book files were changed.
 - Chapters 42–84 and all integrated audit gates remain open. Next: Chapter Forty-Two against revised Section Five. No Rowan handoff is implied.
+
+
+## Current source-accounting pointer — 2026-12-09
+
+The detailed source-retention ledger is authoritative through Chapter Forty-Two (1–42). This pointer supersedes earlier next-chapter references in the status history. Chapter Forty-Two’s 9:52 disconnection time/read-back and the sheet handoff into the kitchen are now explicit in revised Section Five. The monitor’s stored log remains requested, not inspected. Next: Chapter Forty-Three against revised Section Five. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
