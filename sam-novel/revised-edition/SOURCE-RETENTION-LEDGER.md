@@ -957,3 +957,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. Chapter Forty PR #72 is also merged. No serial review was reopened.
 - No Rowan manuscript or other book was changed. Chapters 40–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty against revised Section Five.
+
+
+## Block 7 — serial Chapter 40 → revised Section 5, “Correcting the Visit”
+
+### Chapter 40 — depot correction and supervisor handoff
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty returns from the shop on Tuesday with bread; the envelope’s fold has softened in her pocket. | Section Five preserves the Tuesday return from bread and the envelope/depot-number sequence. The glasses and loaf-as-paperweight details are omitted as domestic staging. | Retained; incidental staging compressed. |
+| Betty asks whether she can take the unit back herself. Martin asks whether it remains connected and tells her to leave it as it is. | The earlier revised section preserves her concern about whether collection means taking the unit, but not this direct offer or the instruction. Both are now explicit in the depot call. | Restored; preserves Betty’s agency and the safety/authority boundary. |
+| Martin reads back “return from sixty-two”; Betty asks him to leave the screen open, reads plate 4173 and gives the correct address, twenty-six. | Section Five retains the return-from address, the plate and corrected address. It now explicitly states that Martin confirms the plate matches the unit they are waiting for, while the return sheet still uses the generic word “equipment.” | Restored; closes the cross-chapter plate/list identification without implying the sheet’s wording changed. |
+| Martin saves the corrected address but keeps the collection on hold; only the supervisor can release it, after assigning someone able to disconnect the unit. Thursday is the usual lifting round, not a confirmed appointment. | Section Five preserves the standing hold and supervisor authority; it now states the prerequisite for release. The later Nita call makes a specific Thursday 9–11 appointment, distinct from the earlier usual round. | Retained and clarified; usual practice is not confused with an actual booking. |
+| Martin says the supervisor comes in at two; Betty asks him to give her number and the disconnection question to the supervisor. He reads both back and confirms they will be put on that afternoon’s list. | Section Five previously compressed this to a promise to pass the information along. It now preserves the two o’clock anchor, the full read-back and the afternoon handoff. | Restored; chronology and request acknowledgement explicit. |
+| Sarah records “comes in”; Betty writes “call me” in the space left for a date, drawing the envelope closer until the pencil string goes taut. | Section Five now retains Sarah’s time note, Betty’s “call me” reminder and the tethered-pencil movement. The later confirmed Thursday hours remain a separate, subsequently supplied date/time. | Restored; envelope continuity and physical staging preserved. |
+| Anne asks whether the chair can be put away; Betty keeps it beside the socket so she can see the number. | Section Five retains the chair beside the socket and Betty’s reason for keeping it until the copies are together. | Retained; compressed into the later fitter visit. |
+| Martin identifies himself by name; office roles remain otherwise unnamed. | Section Five names Martin, Helen, Sarah, Anne, Nita and Jo where the source does; the other office roles remain identified by function. | Retained; no unsupported staff identities invented. |
+
+### Chapter 40 disposition
+
+- Detailed source-to-revision accounting now covers serial Chapters 1–40. The Tuesday return, envelope continuity, Betty’s offer to return the connected unit, direct plate-to-unit confirmation, generic “equipment” label, continuing hold, supervisor’s release condition, two o’clock handoff, read-back of Betty’s number/question, and “call me” reminder are represented.
+- The earlier Thursday-round reference remains distinct from Nita’s later confirmed Thursday 9–11 appointment. The standing hold is not treated as lifted merely because an address was corrected.
+- Restored the source-supported plate confirmation and the supervisor handoff/read-back in Section Five; preserved the pencil’s table-leg tether and its movement when Betty writes the reminder.
+- Rowan’s critique on PR #72 was addressed and archived; Chapter Forty PR #72 is merged. Chapter Forty-One PR #74 and publication PR #75 are also merged. No serial review was reopened.
+- No Rowan manuscript or other book was changed. Chapters 41–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-One against revised Section Five.
