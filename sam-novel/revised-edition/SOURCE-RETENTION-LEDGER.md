@@ -1222,3 +1222,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Fifty critique was addressed and archived; serial PR #92 and publication PR #93 are merged. No serial or Rowan-book file was changed in this full-book pass.
 - Chapters 51–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-One against revised Section Six.
+
+
+## Block 17 — serial Chapter 51 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 51 — the limits of the existing papers and Betty’s dated statement
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Mo’s Tuesday 1 December reply confirms the two separate preservation requests: the Thursday download file and the Friday readings attachment kept as sent. | Section Six preserves the two records separately and identifies the signed statement’s date as Tuesday 1 December. | Retained; reply closes the Chapter 50 request without merging the records. |
+| Betty asks whether the other papers place her in the kitchen. Sarah checks the reverse of her question sheet; it is blank and contains no such account. | Section Six now states that the back is blank and gives Sarah’s direct answer. | Restored; the signed statement is not presented as a duplicate of an existing record. |
+| Betty demonstrates stopping the oven timer before it rings, remembers setting it for quarter past six on Wednesday the eighteenth, but cannot remember looking at the clock or socket. | Section Six retains the timer setting and stopping, and explicitly separates the remembered event from both absent visual recollections. The physical demonstration is compressed. | Retained with compressed domestic staging; no clock observation or socket observation is inferred. |
+| Sarah reads the statement back: presence in the kitchen, stopping the timer before it rang, the quarter-past-six setting, no memory of looking at the clock, and no memory of looking at the socket. Betty checks both entries herself and signs. | Section Six now gives the two lines verbatim and records Betty’s independent check and signature. | Restored; the record’s exact contents and authorship are explicit. |
+| Betty points to the sideways printout as the source of the 6:14 reading and corrects the event date to Wednesday the eighteenth while the statement date remains Tuesday 1 December. | Section Six keeps the six-fourteen reading on the depot printout and the household recollection in Betty’s separate dated statement. | Retained; the printout and memory do not corroborate one another. |
+
+### Chapter 51 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-One against revised Section Six; the detailed ledger now covers Chapters 1–51.
+- Restored the blank reverse and Sarah’s explicit answer to Betty’s question about whether the other papers place her in the kitchen.
+- Put Betty’s complete two-line read-back into the revised section, including the remembered timer setting and the separate limits on remembering a clock or socket observation. Kept Tuesday 1 December as the statement date and Wednesday the eighteenth as the remembered event date.
+- The physical timer demonstration is compressed domestic staging; its evidentiary distinction is preserved without treating it as a new measurement.
+- Rowan’s critique was addressed and archived in the existing serial cycle; PR #94 and publication PR #95 are merged. Chapter Fifty-Two’s critique cycle and PR #96 are also merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 52–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Two against revised Section Six.
