@@ -1372,3 +1372,61 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - The serial is unchanged. No Rowan-book file or shared mechanism specification was changed.
 - Chapters 58–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Eight against revised Section Seven.
+
+
+## Block 21 — serial Chapter 58 → revised Section 7, “What the Log Can Say”
+
+### Chapter 58 — clock-aligned repeat and timed display observations
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The fitter starts a stopwatch at switch-on, records both bench and monitor clocks, and notes that the monitor minute changes two seconds after the bench minute. | Section Seven preserves the two clocks and their two-second divergence. | Retained. |
+| Mo calls 0.4 W at one second and zero at ten seconds; the fitter writes the stopwatch readings beside the observations. | Section Seven identifies the stopwatch-timed observations, preserving the nine-second interval without relying on Betty’s peg-hold as a measure. | Retained and made explicit. |
+| The Startup row has no watts value; the first stored value is zero. | Section Seven distinguishes the blank Startup field from the first zero sample. | Retained; no missing sample is invented. |
+| Betty asks for the bench sheet first and leaves the phone sound on so the incoming material can be heard. | The revised section retains the sheet ordering and names the phone. | Retained. |
+
+### Chapter 58 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Eight against revised Section Seven; the ledger now covers Chapters 1–58.
+- Confirmed Rowan’s review on PR #110 was addressed and archived at sam-novel/critiques/rowan-on-ch-58.md; PR #110 and publication PR #111 are merged. The review’s stopwatch and phone-sound points are reflected in the source/revision comparison.
+- No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+
+
+## Block 22 — serial Chapter 59 → revised Section 7, “What the Log Can Say”
+
+### Chapter 59 — preserving the timed sheet and full log
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The bench sheet gives stopwatch readings 00:01 and 00:10 beside the two display observations. | Section Seven names the stopwatch readings and their nine-second separation. | Retained explicitly. |
+| The second run begins at 10:41; the Startup entry carries that time with a blank watts field, and the first zero sample is timestamped 10:42. | Section Seven now identifies the 10:41 Startup boundary and the 10:42 first stored zero. | Restored; human observations remain distinct from stored samples. |
+| The fitter needs the bench at noon and the monitor’s log may be cleared before its next use. Betty asks for the complete file while it remains available. | Section Seven now records the noon deadline, the clearance risk, and Betty’s request to obtain the full log before the bench is released. | Restored; no unrecorded rows are inferred. |
+| Betty asks whether the sheets can go to the visits worker who attached her statement; Sarah agrees, subject to securing the full log first. | Section Seven records the question, the affirmative answer, and the reason for waiting. | Restored. |
+| Betty writes “Depot test, Tuesday the eighth of December” beneath the collection number. | Section Seven preserves the explicit date on the envelope. | Restored; distinguishes this Tuesday from the earlier collection date. |
+
+### Chapter 59 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Nine against revised Section Seven; the ledger now covers Chapters 1–59.
+- Restored the exact timed-log boundary, noon preservation urgency, request/answer sequence, and dated envelope notation. No location or measurement is inferred from the continuous file beyond the identified Startup entry.
+- Rowan’s review on PR #112 was addressed and archived at sam-novel/critiques/rowan-on-ch-59.md; PR #112 and publication PR #113 are merged.
+- No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+
+
+## Block 23 — serial Chapter 60 → revised Section 7, “What the Log Can Say”
+
+### Chapter 60 — routing the preserved file
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Mo identifies the fitter as the person who saved the file and calls at 11:43 while the monitor remains on the bench. | Section Seven now names the fitter and records the 11:43 call and before-noon preservation. | Restored. |
+| The 10:41 Startup entry, matched to the bench sheet, identifies where the morning run begins in the continuous file. | Section Seven uses the dated Startup entry as the boundary marker, not an unexplained assertion by Mo. | Restored; historical location assignments remain limited to the visits record. |
+| Mo sends the complete file to visits; her message to Betty reports that it has gone. | Section Seven distinguishes the visits transmission from the later confirmation received by Betty. | Clarified; send and receipt order remain distinct. |
+| The visits address comes from the reply dated Wednesday 2 December; the collection number is read back and both relevant dates are supplied. | Section Seven identifies the dated address source, collection number, and two dates. | Retained and made explicit. |
+| Betty asks visits to look at the bench sheet and the log. | Section Seven identifies those two records as the objects of the request. | Retained explicitly. |
+
+### Chapter 60 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty against revised Section Seven; the ledger now covers Chapters 1–60.
+- Restored the named fitter, 11:43/before-noon timing, 10:41 file boundary, dated visits-address source, and clear send-versus-receipt order. The closing request explicitly concerns the bench sheet and the log.
+- Rowan’s review on PR #114 was addressed and archived at sam-novel/critiques/rowan-on-ch-60.md; PR #114 is merged. The separate publication status was checked; no additional publication edit was needed for this audit.
+- No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
