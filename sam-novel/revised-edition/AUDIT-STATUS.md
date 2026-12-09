@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–60; Chapters 61–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–61; Chapters 62–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -372,3 +372,11 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 - Clarified the stopwatch readings, the 10:41 Startup boundary and 10:42 first stored zero, the noon deadline to preserve the continuous log, Betty’s dated envelope notation, the 11:43 confirmation that the fitter saved the file before noon, and the distinct visits transmission/receipt sequence.
 - Verified Rowan’s critiques on PRs #110, #112, and #114 are addressed and archived; the chapter PRs are merged. Chapter 58 publication PR #111 and Chapter 59 publication PR #113 are merged. No duplicate reviews, serial edits, Rowan-book edits, or shared-specification changes were made in this audit.
 - Next: Chapter Sixty-One against revised Section Eight. The wider integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-One source accounting and Section Eight clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-One against revised Section Eight; the detailed ledger now covers Chapters 1–61.
+- Restored the visits-record interface, the distinction between the collection outcome and the attached signed question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
+- Verified Rowan’s critique on PR #116 was addressed and archived; PR #116 and publication PR #117 are merged. PR #118 for Chapter Sixty-Two is also merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Next: Chapter Sixty-Two against revised Section Eight. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
