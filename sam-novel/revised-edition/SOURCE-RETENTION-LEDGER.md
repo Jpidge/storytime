@@ -1327,3 +1327,25 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s Chapter Fifty-Five critique was addressed and archived at sam-novel/critiques/rowan-on-ch-55.md; serial PR #104 and publication PR #105 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - Chapters 56–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Fifty-Six against revised Section Seven.
+
+
+## Block 20 — serial Chapter 56 → revised Section 7, “What the Log Can Say”
+
+### Chapter 56 — the brief display observation and the start of the log
+
+| Original source detail | Revised-edition treatment | Disposition |
+|---|---|---|
+| Mo’s two-line table records her bench-clock observations of 0.4 W and then zero nine seconds later; the thirty one-minute rows are a separate extract from the monitor’s log. | Section Seven explicitly says the 0.4 display observation is in Mo’s note, not among the logged rows, and preserves the half-hour’s thirty zero readings. | Retained; the nine-second observations are not misrepresented as samples under the sixty-second logging interval. |
+| The front socket was empty before switch-on, and the computer was disconnected; the display briefly showed 0.4 W before settling to zero. | Section Seven retains the empty-front condition, disconnected computer, brief display value, and subsequent zero. | Retained; this establishes a display behavior, not the cause of the earlier household reading. |
+| Betty asks whether the monitor retained a row for the seconds in which Mo saw 0.4 W, even if the row itself says zero. | Section Seven now states this question explicitly before giving the Startup line’s blank watts field and the next minute’s zero value. | Restored; the question remains distinct from Mo’s handwritten observation and does not presume that a matching row exists. |
+| Betty’s bread, knife, plate, and shared-slice exchange frame the conversation; the first slice catches and the later thinner slice does not. | These domestic actions are not reproduced in the consolidated evidence sequence. | Compressed/omitted staging; retain as a candidate for the integrated character and prose pass, not as measurement evidence. |
+
+### Chapter 56 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Six against revised Section Seven; the detailed ledger now covers Chapters 1–56.
+- Clarified the distinction between Mo’s handwritten nine-second display observations and the monitor’s one-minute log rows. The brief 0.4 W observation is not presented as a logged sample.
+- Restored Betty’s precise question about whether a row exists for the seconds when Mo saw 0.4 W, even if the logged value is zero. Section Seven then preserves the Startup row’s blank watts field and the next minute’s zero without inventing an intervening sample.
+- The bread/knife/plate exchange remains compressed domestic staging for the later integrated prose and agency pass. No measurement or causal claim is inferred from it.
+- Rowan’s critique on serial PR #106 was addressed and archived; PR #106 and publication PR #107 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 57–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Fifty-Seven against revised Section Seven.
