@@ -532,3 +532,10 @@
 - Kept the proposed check separate from the later controlled wall-meter comparison. The test result remains bounded and does not establish the earlier household connection.
 - Verified Rowan’s critique on PR #118 was addressed and archived; PR #118 is merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Next: Chapter Sixty-Three against revised Section Eight. Integrated whole-book gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Three source comparison
+
+- Compared serial Chapter Sixty-Three with revised Section Eight and recorded the controlled-test readings and evidence boundaries in the source-retention ledger.
+- Clarified the empty-socket wall/monitor readings, the lamp-connected 6 W / 6 W / 6.4 W comparison, the stable zero, and the distinction between the timed saved log and the fitter’s paper record.
+- Rowan’s critique on PR #120 was addressed and archived; PR #120 and publication PR #121 are merged. The serial remains unchanged.
