@@ -426,3 +426,13 @@
 - Confirmed the one-minute unplugged timer observation and unchanged pencil mark are preserved. The small handoff of the short bench pencil to Anne is compressed; retain the distinction from the string-tethered kitchen pencil for the later object-continuity pass.
 - Rowan’s Chapter Forty-Eight critique was addressed and archived in sam-novel/critiques/rowan-on-ch-48.md; PR #88 and publication PR #89 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 49–84 and all integrated audit gates remain open. Next: Chapter Forty-Nine against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Nine source accounting and Section Six test clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Nine against revised Section Six; the detailed source ledger now covers Chapters 1–49.
+- Made the old-battery and new-battery tests parallel and unambiguous, preserving the two one-minute unplugged intervals and their separate clock readings. The first run loses a minute; the replacement-battery run does not.
+- Named plate 4173 on the signed test sheet and retained Monday 30 November as the test date, distinct from Wednesday’s household reading.
+- The envelope sum, Anne’s shoe/grit staging, and pencil handling are omitted as local domestic texture in this evidence-focused section; the relevant object distinction remains for later continuity review.
+- Rowan’s Chapter Forty-Nine critique was addressed and archived in sam-novel/critiques/rowan-on-ch-49.md; PR #90 and publication PR #91 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 50–84 and all integrated audit gates remain open. Next: Chapter Fifty against revised Section Six. No Rowan handoff is implied.
