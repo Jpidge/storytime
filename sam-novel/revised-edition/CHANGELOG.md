@@ -471,3 +471,12 @@
 - Kept the message receipt distinct from a visit number; Betty notices that the filing question remains unanswered and leaves the message open.
 - Rowan’s critique on PR #98 was addressed and archived; PR #98 and publication PR #99 are merged. No serial or Rowan-book files were changed.
 - Next: Chapter Fifty-Four against revised Section Seven. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-Four source accounting and Section Seven provenance clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Four against revised Section Seven; the detailed source ledger now covers Chapters 1–54.
+- Clarified that the visits worker could see who closed the superseded record but not who created it. Its origin remains unknown; no reason or creator is invented.
+- Restored Betty’s request that the office note she confirmed the collection, while preserving her instruction not to alter the statement. The message number and visit number 6824 remain separate identifiers.
+- Rowan’s Chapter Fifty-Four critique was addressed and archived; PR #101 and publication PR #103 are merged. The two identical review submissions are retained once in the disposition. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 55–84 and all integrated gates remain open. Next: Chapter Fifty-Five against revised Section Seven. No Rowan handoff is implied.
