@@ -932,3 +932,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #68 was addressed and archived in the merged chapter cycle. No duplicate review or serial edit was made in this full-book comparison.
 - No revised-manuscript correction was justified by this focused comparison. Chapters 39–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Thirty-Nine against revised Section Five.
+
+
+## Block 6 — serial Chapter 39 → revised Section 5, “Correcting the Visit”
+
+### Chapter 39 — Tuesday collection hold and depot handoff
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Betty prepares to leave at a quarter to ten on Tuesday; Anne watches for the van, and Betty asks whether Anne would recognise it. | Section Five consolidates the waiting/collection sequence into the explicit Tuesday driver-list and depot sequence; the passing-van exchange is omitted as local staging. | Compressed; day and collection context retained. |
+| Helen reports that the collection is still open and initially has no driver; Sarah asks specifically about the hold. Dispatch reads back “Hold until the depot confirms the address. Nobody’s coming this morning.” | Section Five distinguishes the first receipt acknowledgement from an effective hold, then states that dispatch read the hold back and removed the collection from the driver’s list. | Retained and clarified; the operational state transition is explicit. |
+| The woman can see the original visit at 26 and the return-from address at 62, but cannot edit the depot-owned return sheet. | Section Five states that the return sheet belongs to the depot: dispatch can read it but cannot alter it. The depot later corrects its own record. | Retained; authority boundary made explicit. |
+| Dispatch reads plate 4173 from the out-on-test list; Helen asks for the line, and Betty confirms that 4173 is the number on her unit. The generic collection description still says “equipment.” | Section Five records dispatch matching the plate to its list of items out on test; Martin later saves the corrected address and plate number, and Nita independently confirms both before arranging collection of the identified unit and plug monitor. | Retained and resolved across the section; the list match is not confused with a physical inspection, which occurs later. |
+| Betty asks who must change the return-from address; Helen explains that the depot owns the return sheet and provides its number. | Section Five preserves the ownership explanation and the separate depot call, where Martin edits the depot record while keeping the collection on hold pending supervisor authority. | Retained and expanded; actor and authority are clear. |
+| Anne brings the envelope and pencil only as far as the pencil’s string, tied to the kitchen table leg, permits. Betty writes the depot number, repeats its middle group, folds the envelope once and carries it with her keys. | Section Five preserves the envelope/depot-number handling and Betty’s later use of the envelope; it did not explicitly identify the pencil string’s anchor. The anchor is now restored as the kitchen table leg. | Restored in revised Section Five; physical staging is continuous. |
+| Betty postpones the depot call until she returns and leaves room to pull up a chair to read the plate. | Section Five preserves Betty’s independent decision-making and later gives her a chair beside the socket so she can see the plate during the fitter’s visit. | Retained and consolidated across the collection sequence. |
+| Betty refers to the absent driver as “he,” although no driver has been identified to her. | The revised section does not assign a gender or identity to the driver. | Correctly not carried forward; no unsupported identification. |
+
+### Chapter 39 disposition
+
+- Detailed source-to-revision accounting now covers serial Chapters 1–39. The Tuesday anchor, effective hold read-back, dispatch/depot authority boundary, plate-list match, generic-description follow-up, depot handoff, Betty’s independent timing, and envelope/plate-reading continuity are preserved.
+- The source’s passing-van exchange is compressed as local staging. The driver is not identified or gendered in the revision.
+- Restored the source-supported pencil-string anchor in Section Five: the string remains tied to the kitchen table leg. This is a physical-continuity clarification, not a new event.
+- Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. Chapter Forty PR #72 is also merged. No serial review was reopened.
+- No Rowan manuscript or other book was changed. Chapters 40–84 and all integrated audit gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty against revised Section Five.
