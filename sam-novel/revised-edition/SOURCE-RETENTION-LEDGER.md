@@ -1430,3 +1430,23 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Restored the named fitter, 11:43/before-noon timing, 10:41 file boundary, dated visits-address source, and clear send-versus-receipt order. The closing request explicitly concerns the bench sheet and the log.
 - Rowan’s review on PR #114 was addressed and archived at sam-novel/critiques/rowan-on-ch-60.md; PR #114 is merged. The separate publication status was checked; no additional publication edit was needed for this audit.
 - No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+
+
+## Block 24 — serial Chapter 61 → revised Section 8, “The Correction’s Destination”
+
+### Chapter 61 — attaching the evidence and routing an answerable query
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The visits worker reads back the collection number and confirms receipt of the photograph and full file. | Section Eight now opens with the worker’s read-back and the two received items. | Restored. |
+| The collection outcome says “Equipment collected”; Betty asks what happened to the question on her signed sheet. | The revised opening distinguishes the collection outcome from the question carried on the photograph. | Restored; the original statement is not rewritten. |
+| The worker can read the November question on the photograph but returns to the collection record when the image closes; an attachment left on the visit remains visible to later lookups. | Section Eight explains the record/attachment boundary and Betty’s concern about who can see the question later. | Restored. |
+| Betty asks that the question be sent to someone required to answer; she requests an equipment query carrying her signed sheet, the fitter’s bench sheet, and the complete log. | Section Eight now names the requested query, recipient, and all three evidence items. | Restored; no fault diagnosis is presumed. |
+| The worker reads back the callback number and supplies a new query reference, which Betty writes beneath the depot date. | Section Eight preserves the read-back and the fourth envelope identifier. | Retained explicitly. |
+
+### Chapter 61 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-One against revised Section Eight; the ledger now covers Chapters 1–61.
+- Restored the visits-record interface, the distinction between collection outcome and attached question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
+- Rowan’s critique on PR #116 was addressed and archived at sam-novel/critiques/rowan-on-ch-61.md; PR #116 and publication PR #117 are merged. Chapter #118 is also merged.
+- No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
