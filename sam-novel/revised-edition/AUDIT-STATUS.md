@@ -354,3 +354,8 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 54)
 
 The detailed source-retention ledger is authoritative through serial Chapter Fifty-Five (1–55). Chapters 53–60 map to revised Section Seven. Chapter Fifty-Five’s comparison preserves Bill’s boundary between a clock test and a monitor wattage measurement, while retaining the new empty-front test request and its duration requirement. Next: Chapter Fifty-Six against revised Section Seven. Chapters 56–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 55)
+
+The detailed source-retention ledger is authoritative through serial Chapter Fifty-Six (1–56). Chapters 53–60 map to revised Section Seven. Chapter Fifty-Six now explicitly distinguishes Mo’s handwritten 0.4 W display observation from the monitor’s one-minute log rows and preserves Betty’s question about a possible row during that brief interval. The Startup row’s blank watts field and the next minute’s zero remain distinct; no intervening sample is invented. Next: Chapter Fifty-Seven against revised Section Seven. Chapters 57–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
