@@ -331,3 +331,16 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 51)
 
 The detailed source-retention ledger is authoritative through serial Chapter Fifty-Two (1–52). Chapters 43–52 map to revised Section Six; Chapter Fifty-Two’s routing correction now distinguishes the dispatch and visits inboxes, clarifies caller attribution, and preserves the source of both the old and new envelopes. Next: Chapter Fifty-Three against revised Section Seven. Chapters 53–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## 2026-12-09 — Chapter Fifty-Three source accounting and Section Seven submission clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Fifty-Three against revised Section Seven; the detailed source-retention ledger now covers Chapters 1–53.
+- Restored the legible-name result of the retaken statement photograph, exact subject line and its depot-book date source, replacement-reference provenance, physical handling of the two attachments, and Betty’s own Send action.
+- Clarified that the receipt provides a message number but no visit number. Betty notices the unanswered filing question and leaves the message open; receipt is not treated as completed visit association.
+- Rowan’s Chapter Fifty-Three critique was addressed and archived; PR #98 and publication PR #99 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 54–84 and all integrated gates remain open. No Rowan handoff is implied.
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 52)
+
+The detailed source-retention ledger is authoritative through serial Chapter Fifty-Three (1–53). Chapters 53–60 map to revised Section Seven. The Chapter Fifty-Three comparison restores the exact submitted subject, readable statement attachment, Betty’s own submission, and the distinction between a message receipt and a visit number. Next: Chapter Fifty-Four against revised Section Seven. Chapters 54–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
