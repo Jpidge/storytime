@@ -445,3 +445,11 @@
 - Recorded the printer misfeed/reprint, envelope arithmetic, and Anne’s use of the blank sheet as compressed or omitted domestic staging for the later character/agency/prose pass; no automatic restoration.
 - Verified Rowan’s Chapter Fifty critique disposition: PR #92 and publication PR #93 are merged. No serial manuscript or Rowan-book file was changed in this full-book pass.
 - Chapters 51–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Fifty-One against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Fifty-One source accounting and Section Six clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Fifty-One against revised Section Six; the detailed source-retention ledger now covers Chapters 1–51.
+- Restored the blank reverse of Sarah’s question sheet and the direct answer that the other papers did not place Betty in the kitchen. Added the exact two-line signed statement so the reader can distinguish the remembered timer setting from the absence of a remembered clock or socket observation.
+- Kept Tuesday 1 December (the statement date), Wednesday the eighteenth (the remembered event), and the six-fourteen depot printout distinct. Betty’s physical timer demonstration remains compressed domestic staging, not a new measurement.
+- Verified Rowan’s critique disposition and merged PR #94/publication PR #95; PR #96 for Chapter Fifty-Two is also merged. No serial or Rowan-book files were changed; no full-book critique handoff was opened.
