@@ -407,3 +407,12 @@
 - Confirmed the 6:13/6:14 row relationship, original status-strip provenance, Chapter 42 origin of Anne’s envelope tick, and the controlled old-/new-battery comparison. The signed depot sheet preserves the substantive test record; local bench-pad and timer handoff staging is consolidated.
 - Rowan’s critique on PR #84 was addressed and archived in the PR disposition; PR #84 and publication PR #85 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 47–84 and all integrated gates remain open. Next: Chapter Forty-Seven against revised Section Six. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Forty-Seven source accounting and Section Six clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Seven against revised Section Six; the detailed source ledger now covers Chapters 1–47.
+- Restored the dated two-line bench record and the one-minute unplugged timer test. The unchanged pencil mark and Anne’s observation preserve the distinction between elapsed time and a device that no longer records it.
+- Kept the 0 W grey-monitor observation and 0.32 W bench-meter result separate. The depot’s later battery comparison is preserved; the unavailable pre-set clock reading remains unavailable.
+- Rowan’s critique on serial PR #86 was addressed and archived in sam-novel/critiques/rowan-on-ch-47.md; PR #86 and publication PR #87 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 48–84 and all integrated gates remain open. Next: Chapter Forty-Eight against revised Section Six. No Rowan handoff is implied.
