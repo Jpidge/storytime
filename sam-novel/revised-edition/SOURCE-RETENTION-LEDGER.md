@@ -982,3 +982,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #72 was addressed and archived; Chapter Forty PR #72 is merged. Chapter Forty-One PR #74 and publication PR #75 are also merged. No serial review was reopened.
 - No Rowan manuscript or other book was changed. Chapters 41–84 and all integrated audit gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-One against revised Section Five.
+
+## Block 7 — serial Chapter 41 → revised Section 5, “Correcting the Visit”
+
+### Chapter 41 — depot confirmation, monitor identification, and booked collection
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Tuesday opening and the domestic arrangement of the chair by the socket establish the day and Betty’s viewing position. | Section Five anchors the depot/collection sequence on Tuesday and retains the chair beside the socket for Betty to see the plate. | Retained; chronology and agency preserved |
+| Nita reads back plate 4173 and the house address beginning with 26 before offering Thursday, nine to eleven. | Section Five retains the plate/address confirmation and the later Thursday 9–11 appointment, with the address correction kept separate from depot authority to release the hold. | Retained; consolidated across Chapters 38–41 |
+| The cable runs through a small white plug monitor with a red light and tape dated 12 November; Betty reads the date and Sarah repeats it. | Section Five explicitly records the white monitor, red light, tape date (12 November), and Nita’s match to the fitter’s note from the earlier test. | Retained; identification basis made explicit |
+| Nita says the fitter will disconnect and collect both the test unit and plug monitor, leaving the socket free. | Section Five states both items in the collection instruction and later shows Jo identifying the plug monitor on the sheet before disconnection. | Retained; item identity and scope explicit |
+| Nita reads the full job back: Thursday 9–11, number 26, front door, ring once and wait; the same sheet will be sent. | Section Five preserves the full read-back and the emailed copy, distinguishing the email destination from the physical house address. | Retained; no address ambiguity |
+| Betty checks the emailed sheet, including the plate, address, time window, and entrance instruction; she records Thursday and leaves the chair by the socket. | Section Five retains the check and the household note to leave the chair where Betty can see the plate. Jo later points to the plug monitor named on the sheet. | Retained; the reminder is Betty’s household instruction, not an addition to the fitter’s sheet |
+| The uneven loaf and Anne’s pencil/envelope placement carry domestic continuity from Chapter 40. | Section Five retains the domestic texture and the pencil tethered to the kitchen table leg. | Retained |
+
+### Chapter 41 disposition
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-One against revised Section Five; the detailed ledger now covers Chapters 1–41.
+- The date 12 November is explicit in the revised section and is matched to the fitter’s earlier note; the Tuesday sequence precedes the Thursday 9–11 appointment. Nita’s knowledge of the monitor is therefore grounded in the matching date/note, not inferred from its appearance alone.
+- The revised section preserves the full collection scope (test unit and plug monitor), read-back, emailed sheet, corrected house address, and Betty’s chair reminder. No additional full-book manuscript edit was justified.
+- Rowan’s critique on serial PR #74 was addressed and archived in sam-novel/critiques/rowan-on-ch-41.md; PR #74 and publication PR #75 are merged. The review’s date, sheet-check, day anchor, email-address distinction, monitor-identification basis, and chair-reminder questions are resolved in the serial disposition and the revised section.
+- Chapters 42–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No serial or Rowan-book files were changed. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Two against revised Section Five.
