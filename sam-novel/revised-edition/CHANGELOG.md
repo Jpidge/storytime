@@ -345,3 +345,13 @@
 - Restored the source-supported pencil-string anchor in Section Five: the string remains tied to the kitchen table leg. This closes a physical-staging omission without changing the event.
 - Rowan’s critique on PR #70 was addressed and archived; PR #70 and publication PR #71 are merged. PR #72 for Chapter Forty is also merged. No serial review was reopened and no Rowan manuscript was changed.
 - Next: Chapter Forty against revised Section Five. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-08 — Chapter Forty source accounting and Section Five clarification
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty against revised Section Five. The detailed source-retention ledger now covers Chapters 1–40.
+- Restored Betty’s direct question about returning the connected unit herself and Martin’s instruction to leave it connected; made the plate-to-unit confirmation explicit while retaining the generic “equipment” wording on the return sheet.
+- Restored the supervisor’s two o’clock arrival, the condition for lifting the hold, Martin’s read-back of Betty’s number and disconnection question, and Betty’s “call me” reminder with the pencil tethered to the kitchen table leg.
+- Kept Thursday’s usual lifting round distinct from Nita’s later confirmed Thursday 9–11 appointment. The corrected address alone does not lift the hold.
+- Rowan’s critique on PR #72 was addressed and archived; PR #72 is merged. PR #74 and publication PR #75 for Chapter Forty-One are also merged. No serial review was reopened and no Rowan manuscript was changed.
+- Next: Chapter Forty-One against revised Section Five. Whole-book chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book and prose gates remain open; no Rowan handoff is implied.
