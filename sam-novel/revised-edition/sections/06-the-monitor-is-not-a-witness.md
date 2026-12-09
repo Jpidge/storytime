@@ -1,6 +1,6 @@
 # Section Six — The Monitor Is Not a Witness
 
-The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file on the laptop while Betty fetched Jo’s sheet. The plate number matched. The last entry was the zero recorded at disconnection on Thursday morning. Farther up the page, among the zeroes, a single figure interrupted the column.
+The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file on the laptop while Betty fetched Jo’s sheet. The plate number matched. The scan of the depot’s copy carried a *received* stamp. The last entry was the zero recorded at disconnection on Thursday morning. Farther up the page, among the zeroes, a single figure interrupted the column.
 
 “Six fourteen on Wednesday,” Sarah said. “Zero point four watts.”
 
@@ -26,6 +26,6 @@ The paperwork did not contain her presence in the kitchen. Sarah asked what Bett
 
 Helen had kept the dispatch message that told the visitor to ring once and use the front door. Betty did not want Helen to pass on her account under Helen’s name. She asked where she could send it herself and who would receive it. Dispatch first offered to take the details by phone, with Helen listed as caller. Helen asked for an address where Betty could submit her own account. The address began with the same dispatch name as the earlier message, but the mailbox was labelled for visits.
 
-Betty had Sarah write the address on a white envelope, then put her signed statement and the sideways printout inside without sealing it. She could take either page out and show where each came from. The envelope stayed within reach of her chair.
+Anne tapped the tick she had made after Jo left. Betty said they had watched Jo take the equipment, and left the tick where it was. It recorded the collection they had seen, not a reading from the monitor. Betty had Sarah write the address on a white envelope, then put her signed statement and the sideways printout inside without sealing it. She could take either page out and show where each came from. The envelope stayed within reach of her chair.
 
 The monitor had supplied a sample, a restart flag, and a clock that had failed a later test. The depot had supplied a controlled comparison and preserved copies of its records. Betty had supplied what she remembered, with the limits of that memory left visible. The papers now sat together, but they did not become one witness.
