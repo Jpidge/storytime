@@ -1147,3 +1147,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on serial PR #86 was addressed and archived in sam-novel/critiques/rowan-on-ch-47.md; PR #86 and publication PR #87 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 48–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Eight against revised Section Six.
+
+
+## Block 14 — serial Chapter 48 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 48 — depot clock note and requested comparison
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Mo’s two pictures arrive Saturday the twenty-eighth: the depot-book entry records the monitor’s Thursday-the-nineteenth, 11:23 download, and a clipped fitter’s slip says “clock slow.” | Section Six now dates Mo’s pictured follow-up to Saturday the twenty-eighth and preserves the Thursday 11:23 entry and clipped note. | Retained; image presentation consolidated into the depot-record sequence. |
+| Mo identifies the slip as the fitter’s note about the monitor, made at Thursday’s download before the computer set its time; no amount is recorded. | Section Six now identifies the note’s monitor referent and its timing relative to the computer setting the clock, while retaining the absence of a numerical offset. | Clarified; the note does not establish how slow the clock was or its behavior on Wednesday. |
+| The battery test failed Friday the twentieth; Mo cannot say what the battery would have done on Wednesday. | Section Six preserves the dated Friday test and explicitly limits it to that test; it does not project the result backward to Wednesday. | Retained; historical battery condition remains unknown. |
+| Anne’s pad records a one-minute unplugged timer interval measured by Bill’s wall clock; the pencil mark stayed still. | Section Six preserves the one-minute wait, the unchanged mark, and Anne’s observation that the mark alone cannot show elapsed time. | Retained and consolidated with Chapter 47’s controlled timer observation. |
+| Betty asks the depot to record both the monitor time and an independent clock time after the unplugged interval and before reconnecting the computer. | Section Six preserves the paired-clock comparison; the test is now explicitly dated Monday the thirtieth, matching Chapter 49. | Retained; chronology clarified. |
+| Anne takes the short bench pencil back while the kitchen pencil’s string remains on the table. | Section Six retains the evidentiary pencil mark and Anne’s timed observation, but not the small physical handoff between the two pencils. | Compressed local staging; retain the pencil-ownership distinction for the later character/object-continuity pass. |
+
+### Chapter 48 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Eight against revised Section Six; the detailed ledger now covers Chapters 1–48.
+- Added the Saturday-the-twenty-eighth date and the fitter’s note attribution to the monitor, preserving that it was made at the Thursday download before the computer set the time. The amount remains unspecified.
+- Dated the controlled old-/new-battery clock comparison Monday the thirtieth, matching Chapter Forty-Nine and keeping those test results separate from Wednesday’s household readings.
+- Confirmed the one-minute unplugged timer observation is retained. The short-bench-pencil/kitchen-pencil handoff is compressed and remains a small continuity check, not a measurement.
+- Rowan’s critique on serial PR #88 was addressed and archived in sam-novel/critiques/rowan-on-ch-48.md; PR #88 and publication PR #89 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 49–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Nine against revised Section Six.
