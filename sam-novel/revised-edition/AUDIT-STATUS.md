@@ -380,3 +380,8 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 - Restored the visits-record interface, the distinction between the collection outcome and the attached signed question, Betty’s request for an answerable equipment query, the complete evidence bundle, and the new reference/read-back sequence.
 - Verified Rowan’s critique on PR #116 was addressed and archived; PR #116 and publication PR #117 are merged. PR #118 for Chapter Sixty-Two is also merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Next: Chapter Sixty-Two against revised Section Eight. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 61)
+
+The detailed source-retention ledger is authoritative through serial Chapter Sixty-Two (1–62). Chapters 61–69 map to revised Section Eight. Chapter Sixty-Two now preserves the 19 November signed-sheet date, the complete log’s availability, the stores booking and threatened log-clearing deadline for monitor 4173, the substitute-monitor arrangement, and Betty’s verification of Ellis’s name. The proposed check is kept distinct from the subsequent controlled test. Next: Chapter Sixty-Three against revised Section Eight. Chapters 63–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
