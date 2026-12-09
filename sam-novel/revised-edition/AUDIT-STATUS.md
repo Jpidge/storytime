@@ -385,3 +385,11 @@ The detailed source-retention ledger is authoritative through serial Chapter Fif
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 61)
 
 The detailed source-retention ledger is authoritative through serial Chapter Sixty-Two (1–62). Chapters 61–69 map to revised Section Eight. Chapter Sixty-Two now preserves the 19 November signed-sheet date, the complete log’s availability, the stores booking and threatened log-clearing deadline for monitor 4173, the substitute-monitor arrangement, and Betty’s verification of Ellis’s name. The proposed check is kept distinct from the subsequent controlled test. Next: Chapter Sixty-Three against revised Section Eight. Chapters 63–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Three source accounting and Section Eight measurement clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Three against revised Section Eight; the detailed ledger now covers Chapters 1–63.
+- Made the controlled comparison explicit in Section Eight: empty-socket wall reading 0.4 W; monitor display 0.4 W before settling to zero while the wall meter remains at 0.4 W; with the lamp connected, monitor and lamp-side meter 6 W and wall meter 6.4 W. The saved file’s Startup row has a blank watts field and the next row is zero; the fitter’s paper, not the log, records the empty-socket condition and wall-side measurement.
+- Rowan’s Chapter Sixty-Three critique was addressed and archived; PR #120 and publication PR #121 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Next: Chapter Sixty-Four against revised Section Eight. Chapters 64–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
