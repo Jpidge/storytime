@@ -1100,3 +1100,27 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #82 was addressed in the serial chapter and archived in the PR disposition; PR #82 and publication PR #83 are merged. PR #84 (Chapter Forty-Six) and PR #85 (publication) are also merged. No serial or Rowan-book files were changed in this full-book pass.
 - Chapters 46–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next detailed source comparison: Chapter Forty-Six against revised Section Six.
+
+
+## Block 12 — serial Chapter 46 → revised Section 6, “The Monitor Is Not a Witness”
+
+### Chapter 46 — interpreting the Startup flag and separating possible interruption causes
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Mo’s image shows the grey status strip, the word *status*, and both the 6:13 preceding row and 6:14 Startup row; Betty asks to see the preceding row. | Section Six identifies the grey status strip, the 6:14 Startup sample, and the 6:13 preceding row. The preceding row and the flag are described as separate entries. | Retained; the flag is not mistaken for a watts value or a stop event. |
+| Anne says ten missing one-minute lines would follow a ten-minute interruption if the monitor’s clock kept time; Bill clarifies that the relevant clock is Jo’s monitor and asks Mo what happens on restart. | Section Six preserves the monitor’s clock uncertainty and the depot’s later controlled comparison of the old and replacement batteries. | Retained and consolidated; the timer’s separate clock-only test is not substituted for Jo’s monitor clock. |
+| Betty asks whether a Startup event can follow a pulled plug, a power failure, or a restart while the plug remains in and power remains on. | Section Six previously stated only that the records could not establish whether the monitor had lost power. It now preserves all three distinct possibilities as unresolved alternatives. | Clarified; no cause is selected or inferred. |
+| Betty circles the specific row; Sarah puts 6:13 and 6:14 at the top of the message so Mo can identify the two entries before opening the image. | Section Six retains the request to Mo, original-download review, and distinction between the export’s blank notes column and the original status strip. | Retained in the consolidated depot inquiry; the row identity and record provenance remain explicit. |
+| The envelope flap is worn beneath the tick Anne made after Jo shut the gate; Betty examines the mark from both sides. | Section Six already identifies Anne’s tick as the household record of the collection Betty and Anne watched. | Retained; the mark’s origin is grounded in the earlier collection scene, not treated as a measurement. |
+| Bill says he has a pad by the meter and can put both readings on one page; Anne asks to see where he writes it. Anne has the timer at the end of Chapter 45 and returns it to Bill before he puts it on the folded bag. | Section Six preserves the later signed depot sheet with plate number, both clock readings, and fitter’s initials. | Consolidated; the bench record’s substantive provenance is retained without adding a separate domestic notebook. |
+| Anne takes the timer into the hall and places it by her shoes while Bill carries the bag; Betty asks Sarah to leave Mo’s image open. | Section Six retains the image/printout comparison and Betty’s control over preserving the original records. | Compressed local staging; no causal or evidentiary beat is lost. |
+
+### Chapter 46 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Forty-Six against revised Section Six; the detailed ledger now covers Chapters 1–46.
+- Clarified the three distinct possible causes of a Startup event — pulled plug, power failure, or restart with plug and power still present — as unanswered alternatives. The revised section does not choose among them or claim that any occurred.
+- Confirmed the 6:13/6:14 row relationship, status-strip provenance, envelope tick’s Chapter 42 origin, and the later controlled old-/new-battery comparison. The domestic bench-pad and timer handoff details are consolidated; the signed depot sheet retains the substantive test record.
+- Rowan’s critique on serial PR #84 was addressed and its disposition is archived in the PR; PR #84 and publication PR #85 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 47–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next detailed source comparison: Chapter Forty-Seven against revised Section Six.
