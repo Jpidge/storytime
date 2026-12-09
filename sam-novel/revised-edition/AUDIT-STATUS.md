@@ -287,3 +287,11 @@ The detailed source-retention ledger is authoritative through Chapter Thirty-Eig
 - Preserved the distinction between Thursday’s usual lifting round and Nita’s later confirmed Thursday 9–11 appointment. The pencil remains tethered to the kitchen table leg.
 - Rowan’s critique on PR #72 was addressed and archived; PR #72 is merged. PR #74 and publication PR #75 for Chapter Forty-One are also merged. No serial review was reopened; no Rowan-book changes were made.
 - Chapters 41–84 and all integrated audit gates remain open. Next: Chapter Forty-One against revised Section Five. No Rowan handoff is implied.
+
+## 2026-12-08 — Chapter Forty-One source accounting
+
+- Completed detailed source-to-revision comparison for serial Chapter Forty-One against revised Section Five; the detailed ledger now covers Chapters 1–41.
+- Confirmed the 12 November tape date is explicit and matched to the fitter’s note, anchoring Nita’s identification of the plug monitor; Tuesday precedes the Thursday 9–11 collection.
+- Confirmed the full collection scope (test unit and plug monitor), plate/address/time/entrance read-back, emailed work sheet, and Betty’s household chair reminder are preserved. No additional full-book manuscript edit was justified.
+- Rowan’s Chapter Forty-One critique was addressed and archived on PR #74; PR #74 and publication PR #75 are merged. No serial review was reopened and no Rowan-book files were changed.
+- Chapters 42–84 and all integrated audit gates remain open. Next: Chapter Forty-Two against revised Section Five. No Rowan handoff is implied.
