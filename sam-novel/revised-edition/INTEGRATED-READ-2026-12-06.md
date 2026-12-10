@@ -24,3 +24,8 @@ The continuous read is complete. No manuscript edit was justified solely by this
 4. Record any justified corrections and rerun affected checks before the single Rowan critique handoff.
 
 No serial content, Rowan manuscript, shared constitutional decision, or publication state was changed.
+
+
+## 2026-12-10 — Section 1–2 chronology checkpoint
+
+Rechecked revised Sections One and Two against serial Chapters Seven and Eight. The earlier continuous-read note describing a backward step from a 6:42 Section One endpoint was incorrect: Section One ends at the four o'clock custody handover and Sarah's departure; Section Two opens at 4:07 with Joan's contemporaneous inspector handover question, then continues the transport/assessment sequence through the 6:41 decision. The source chapters confirm the same ordering: Chapter Seven carries the 3:37–4:00 events; Chapter Eight opens at 4:07. No chronology reversal exists at this boundary, and no manuscript edit is warranted. The prior note is superseded. This closes only this opening-boundary check; full-book dated-event, elapsed-time, and character-knowledge reconciliation remains open.
