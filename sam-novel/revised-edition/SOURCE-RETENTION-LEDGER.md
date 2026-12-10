@@ -1537,3 +1537,23 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Chapters 66–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next: Chapter Sixty-Six against revised Section Eight.
+
+
+## Block 29 — serial Chapter 66 → revised Section Eight, “The Correction’s Destination”
+
+### Chapter 66 — preserving the corrected visit record
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Jo’s copy arrives at 3:46 that Wednesday afternoon, dated 9 December; the final sentence falls onto a second page. | Section Eight summarizes the dated correction and its attachment to the earlier visit, but does not retain the print-layout scene or exact arrival time. | Compressed; date/time and legibility staging retained for integrated chronology/prose pass. |
+| Betty rejects smaller type, prints both pages, and keeps the signed original separate from Jo’s new note. | Section Eight preserves the original signed sheet unchanged and Jo’s dated note as a separate attachment. | Retained in substance; domestic handling compressed. |
+| Betty numbers the two pages by hand, tests the clip, and asks Sarah to leave the copy until Jo’s Thursday visit. | Not separately dramatized in Section Eight. | Compressed as domestic staging; preserve for later agency/prose pass. |
+| Betty puts the signed sheet back into the envelope before the sideways printout and clipped note, then leaves the envelope safely on the table rather than folding it into the shopping bag. | Section Eight preserves separate original and correction records but not this complete physical return sequence. | Compressed; exact custody sequence flagged for integrated evidence-provenance pass. |
+| The draught strip is still holding; Betty chooses to go to the shop by the longer route. | Section Eight retains the earlier strip work but not this closing domestic movement. | Omitted as local staging; no evidence or plot consequence lost. |
+
+### Chapter 66 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Six against revised Section Eight; the ledger now covers Chapters 1–66.
+- The serial critique on PR #126 was addressed and archived at sam-novel/critiques/rowan-on-ch-66.md; the arrival-day anchor, signed-sheet return sequence, and footwear continuity were resolved in the serial. The chapter review cycle is complete; no duplicate review or serial edit was made in this audit.
+- Section Eight retains the substantive record distinction but compresses the paper-handling scene. Carry the exact return order and legibility choice into the later integrated evidence-provenance/agency/prose pass rather than expanding the section prematurely.
+- No Rowan manuscript, revised edition, or shared mechanism specification was changed.
