@@ -680,3 +680,8 @@
 - Verified preservation of the spent transfer authorization versus continuing Authority-channel restriction, local clinical responsibility, Sarah's independent consent and public-release boundaries, receiving-service delivery-room location, conditional prepared-service diversion, and continued care without restoring the developmental target.
 - Rowan's critique on serial PR #159 was checked and its disposition is archived; PR #159 and publication PR #162 are merged. No serial manuscript, Rowan-book file, shared specification, or publication post was changed in this full-book pass.
 - Chapters 82–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-Two against revised Section Twenty. No Rowan book-level critique handoff is implied.
+
+
+## 2026-12-10 — detailed source accounting
+
+- **Chapter 82 / Section 20 — delivery:** completed the detailed source-to-revision ledger. The prepared-room transfer, independent supply verification, Authority-channel boundary, stale display versus verified local output, timestamp correction, equipment stop/recheck, sensor fault, manual confirmation, measured support, delivery, and receiving-service responsibility are retained. The Authority's acknowledgement is not endorsement; the child's clinical record remains separate from the public research record. No manuscript edit was justified. Chapter 83's distinct post-delivery aftermath remains to be accounted separately. The serial is unchanged.
