@@ -569,3 +569,11 @@
 - Clarified that Sarah wrote Betty’s separate 1 December account, read it back, and Betty signed it; it is distinct from the 19 November instruction sheet. Section Eight already preserves the evidentiary limit that Betty’s account places Betty near the clock and socket without saying she looked at either.
 - Rowan’s critique on PR #128 was addressed and archived; PR #128 is merged. The serial chapter and critique archive remain unchanged in this full-book pass.
 - Chapters 68–84 and all integrated gates remain open. Next: Chapter Sixty-Eight against revised Section Eight. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Eight source accounting and routing-consent clarification
+
+- Completed focused source-to-revision accounting for serial Chapter Sixty-Eight against revised Section Eight.
+- Restored the three-page printing transition, the onward-address check without assuming automatic forwarding, and Jo’s consent gate before identifying Betty to the caller. Preserved Betty’s decision to leave the new pages loose while comparing their dates and did not invent the old note’s unstated date.
+- The serial critique on Chapter Sixty-Eight was already addressed and archived; no duplicate review or serial change was made. No Rowan-book or shared-specification files were changed.
+- Chapters 69–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Sixty-Nine against revised Section Eight. No Rowan handoff is implied.
