@@ -1985,3 +1985,26 @@ Chapter 68’s routing and consent sequence is now represented in revised Sectio
 - The comparison confirms retention of the post-delivery care timetable, privacy boundary, unauthorized quotation and limited correction, unresolved access tracing, Sarah/David agency, Saye's distinction between channel restriction and local care, the inspector's independent future, and Betty and Anne's voluntary practical support.
 - The revised section consolidates the inspector's extended conversation into a shorter account while retaining the implemented accommodation, departure from certification work, no immediate new assignment, and the inspector's ownership of its next choice. No manuscript edit was justified by this focused comparison.
 - Chapter 84 remains for detailed accounting against Section Twenty-One. Integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-Four against revised Section Twenty-One. Do not open Rowan's book-level critique PR until every gate is complete.
+
+
+## Chapter 84 — serial source to revised Section 21
+
+| Serial source beat | Revised-edition treatment | Disposition |
+|---|---|---|
+| Twenty months after delivery, the low shelf and chair in the pantry establish the family's changed ordinary home. | Section 21 opens at the same explicit twenty-month interval and retains the shelf, chair, and domestic setting. | Retained; setup compressed |
+| The child makes a road from blocks and a cloth; Sarah asks before moving it, and the child names it a bridge. | Section 21 retains the road/cloth bridge and Sarah's question before disturbing the child's construction. | Retained; play staging compressed |
+| David offers help; the child refuses. Sarah asks before fixing the folded corner; the child says “I do it,” turns the cloth, and solves the problem herself. | Section 21 retains David's offer/refusal, Sarah's pause and permission question, the child's independent solution, and the successful bridge. | Retained; action compressed |
+| The cup tips, is retrieved, and crosses the bridge; the child's repeated attempt is part of the ordinary problem-solving scene. | Section 21 retains the cup crossing and successful final attempt; the retrieval and some repeated handling are compressed. | Retained; compressed |
+| The child leaves a stone in the wooden cup on the windowsill; David asks before moving it and leaves it where she wants it. | Section 21 retains the cup, ordinary stone, window preference, and David's compliance. | Retained |
+| Sarah distinguishes observation from conclusion; the child's preference is not converted into a theory about inherited identity. | Section 21 retains the explicit observation/conclusion boundary. | Retained; reflection compressed |
+| The parents have chosen a name but keep it within the family, outside the record. | Section 21 retains the name's private status and exclusion from the record. | Retained |
+| At bedtime the child asks for the door open; “a little” is clarified as a little-open door, not a request for a little light. Sarah leaves it a hand's width. | Section 21 preserves the clarification and hand-width opening; the exchange is shortened while retaining the intended object of the preference. | Retained; ambiguity resolved |
+| The child settles; David notes she may change her mind and Sarah says she will tell them. The parents leave the door as it is. | Section 21 retains the parents' willingness to let the child revise her preference and the door left open. | Retained; compressed |
+| In the morning, the child has slept with the door open without requiring the hall light; she directs the cup back to the sill, and Sarah leaves it slightly crooked. | Section 21 retains the morning distinction between light and door, the child's direction, and Sarah's choice not to perfect the cup's placement. | Retained |
+
+**Chapter 84 disposition**
+
+- Completed detailed source-to-revision accounting for serial Chapter Eighty-Four against revised Section Twenty-One, “The Ordinary Answer.” The detailed ledger now covers all 84 serial chapters.
+- The comparison preserves the explicit twenty-month time shift, the child's independent problem-solving and preferences, the parents' practice of asking rather than assuming, the family name kept outside the record, the clarified little-open door, and the ordinary domestic close. Compression removes repeated physical staging without changing the child's agency or turning her behavior into proof of inherited memory.
+- Rowan's Chapter 84 critique and its disposition were already archived and merged in serial PR #165; publication PR #167 is merged. The name-thread and door-response clarification are reflected in Section Twenty-One. No serial manuscript, Rowan manuscript, or shared specification was changed.
+- Detailed source accounting now covers Chapters 1–84. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan's book-level critique PR until every gate is complete.
