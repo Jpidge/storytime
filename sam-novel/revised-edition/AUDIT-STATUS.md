@@ -398,3 +398,8 @@ The detailed source-retention ledger is authoritative through serial Chapter Six
 
 
 - **Serial Chapter 65 against revised Section 8 — detailed source accounting completed 2026-12-09:** the full-book edition preserves the bounded instruction for monitor 4173, its end on collection, and the dated note attached to the visit without changing the original signed sheet. The equipment test remains distinct from the earlier household question. Rowan’s critique on PR #124 was addressed and archived; PR #124 and publication PR #125 are merged. Chapters 66–84 and all integrated gates remain open. Next: Chapter Sixty-Six against revised Section Eight. No Rowan handoff is implied.
+
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 65)
+
+The detailed source-retention ledger is authoritative through serial Chapter Sixty-Six (1–66). Chapters 61–69 map to revised Section Eight. Chapter Sixty-Six’s corrected visit record preserves the separation between the original signed sheet and Jo’s dated note; the exact print arrival and envelope-return sequence are flagged for the integrated chronology, evidence-provenance, agency, and prose pass. Next: Chapter Sixty-Seven against revised Section Eight. Chapters 67–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
