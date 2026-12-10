@@ -118,7 +118,11 @@ By the first week of January Sarah had taken the laboratory’s smaller room for
 
 The contractor’s calibration record established an adjustment, not who had made it or what had survived installation. Sarah added the narrower result to their work. Neither of them spent the holiday trying to turn it into a parent.
 
-She prepared a better set of tests. Most of the distinctions they had thought they could draw disappeared under a change of input; two survived. At the laboratory’s Friday discussion, one person asked why she had bothered if the original carrier could no longer be reconstructed. Sarah felt herself preparing to defend a larger claim. Instead she showed the failed timing test.
+She prepared a better set of tests. Most of the distinctions they had thought they could draw disappeared under a change of input; two survived. 
+
+At David’s door she used the key he had given her three days earlier. It had not answered his question by the water; they had agreed it was not an answer.
+
+At the laboratory’s Friday discussion, one person asked why she had bothered if the original carrier could no longer be reconstructed. Sarah felt herself preparing to defend a larger claim. Instead she showed the failed timing test.
 
 “Because I was going to call this inheritance,” she said. “Now I can show you a reason not to.”
 
