@@ -38,7 +38,7 @@ Sarah heard what Saye was and was not saying. She did not call the measurements 
 
 “A validated profile for this condition, or an operating arrangement whose safety responsibilities the Authority can define and accept.”
 
-Collins glanced at the authorization clock. “We have hours, not days.”
+At seven, roughly eight hours remained on the temporary authorization. Collins glanced at the clock. “We have hours, not days.”
 
 “I know,” Saye said. “We cannot validate a new arrangement before the temporary authorization expires.”
 
@@ -80,7 +80,7 @@ He put the equipment list down. Sarah touched his wrist. She could see the old i
 
 The containment notice reached municipal services with enrolled interfaces. It restricted shared reporting and instructions; it did not control local operation. Three systems responded, and none responded in the same way.
 
-The first withdrew its routine status feed. Its local service continued.
+The first was a municipal pump controller. It withdrew its routine status feed; its local operation continued.
 
 The second retained a narrow report the Authority could verify, but declined the automatic profile update.
 
@@ -106,7 +106,7 @@ The third system's request remained unanswered while its operator was found.
 
 “Yes.”
 
-By noon, the receiving service had confirmed that it could accept the pregnancy under the local plan. The Authority's automatic coordination would be absent. The hospital would keep the full measurements locally and make clinical decisions under its own responsibility. The route remained tested, but the receiving system had less reserve at the upper end of demand. The stop threshold and diversion plan remained in force.
+By noon, roughly three hours remained on the temporary authorization. The receiving service had confirmed that it could accept the pregnancy under the local plan. The Authority's automatic coordination would be absent. The hospital would keep the full measurements locally and make clinical decisions under its own responsibility. The route remained tested, but the receiving system had less reserve at the upper end of demand. The stop threshold and diversion plan remained in force.
 
 The revised conditions did not erase the transfer consent Sarah and David had already given. They changed the terms under which the receiving team would take responsibility.
 
