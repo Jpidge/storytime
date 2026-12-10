@@ -16,7 +16,7 @@ No one called it a recovery. It was a correction to one measured condition, made
 
 At the receiving service, the team connected the unit to local supply and copied the full trace into the clinical record. The receiving clinician checked the original measurements against the transport team’s manual log before accepting the handover. The child remained supported. The margin was narrow, and the local system had less reserve than the chamber.
 
-The clinician placed the receiving service’s care plan beside the Authority’s containment notice.
+The clinician placed the receiving service’s care plan beside the Authority’s containment notice as it stood at the first review.
 
 “The care plan is ours,” she said. “The notice governs what Authority-connected systems will exchange. It does not replace our measurements or our responsibility for treatment.”
 
