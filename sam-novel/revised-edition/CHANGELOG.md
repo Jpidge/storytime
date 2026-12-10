@@ -662,3 +662,12 @@
 - Clarified the concrete municipal pump-controller response and the elapsed authorization clock: roughly eight hours remained at seven and roughly three hours by noon. The section preserves the overnight hold, the refusal of the Authority exception, bounded containment, local clinical responsibility, three distinct independent-system responses, and confirmation of the existing transfer consent under revised local-only conditions.
 - Rowan's review on PR #155 was addressed and archived at sam-novel/critiques/rowan-on-ch-79.md; PR #155 and publication PR #158 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Chapters 80–84 and all integrated gates remain open. Next: Chapter Eighty against revised Section Eighteen. No Rowan book-level critique handoff is implied.
+
+
+## 2026-12-10 — Chapter Eighty source accounting and Section Eighteen continuity clarifications
+
+- Completed detailed source-to-revision accounting for serial Chapter Eighty against revised Section Eighteen, “The Manual Route”; the detailed source-retention ledger now covers Chapters 1–80.
+- Explicitly linked the second limited-report enrolled interface to the receiving route's transport-monitor/resource-schedule reconciliation function, and restored the elapsed transport interval: thirty-five minutes for the move and first changeover, leaving roughly two hours and twenty-five minutes on the temporary authorization.
+- Verified that the new manual-arrangement handover sheet does not replace the previously signed transfer consent, and that the local monitor's measured demand remains distinct from the shared classifier's withheld instruction. The bounded result remains specific to the observed load; disclosure is carried into Section Nineteen.
+- Rowan's critique on serial PR #157 was checked and its disposition is archived; PR #157 and publication PR #160 are merged. No serial manuscript, Rowan-book file, shared specification, or publication post was changed in this full-book pass.
+- Chapters 81–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-One against revised Section Nineteen. No Rowan book-level critique handoff is implied.
