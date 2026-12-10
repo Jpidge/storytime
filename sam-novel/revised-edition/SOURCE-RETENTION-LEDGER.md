@@ -1937,3 +1937,28 @@ Chapter 68’s routing and consent sequence is now represented in revised Sectio
 - Verified Rowan's review on serial PR #159 and its archived disposition at sam-novel/critiques/rowan-on-ch-81.md. PR #159 and publication PR #162 are merged. No serial manuscript or publication post was changed in this full-book pass.
 - The receiving service's local care responsibility remains distinct from Authority certification; the spent transfer authorization remains distinct from the continuing containment notice; the prepared-service diversion remains a contingency; and Sarah's public release remains separate from the child's future medical record.
 - Chapters 82–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-Two against revised Section Twenty. Do not open Rowan's book-level critique PR until every gate is complete.
+
+
+## Chapter 82 — serial source to revised Section 20
+
+| Serial source beat | Revised-edition treatment | Disposition |
+|---|---|---|
+| The second independent reading confirms a further rise; the clinician retains current support and prepares the already-tested receiving-service delivery room. | Section 20 opens with the same measured deterioration, independent confirmation, and contingency-based route change. | Retained |
+| The care team distinguishes a stop threshold from a prediction; it confirms the destination supply twice before moving. | Section 20 retains the threshold's limited meaning and the repeated destination checks. | Retained |
+| The temporary transfer authorization ends at acceptance of the handover; the Authority containment notice remains applicable to connected systems but does not govern local treatment. | Section 20 preserves the spent authorization and continuing channel restriction as separate facts. | Retained |
+| Saye disputes certification of the prepared service; the clinician sends readings and limits to the review record without delaying care or seeking Authority endorsement. | Section 20 retains the exchange and explicitly avoids treating receipt as certification. | Retained; dialogue compressed |
+| During transfer, the receiving display fails to refresh although the unit output and independent monitor agree; a second sample confirms the supply. | Section 20 retains the stale display, direct unit reading, independent comparison, and repeated sample. | Retained |
+| The move narrows the margin but does not establish safety; support and responsibility are checked at the destination. | Section 20 retains the longer transfer, narrowing then holding margin, and bounded clinical language. | Retained; staging compressed |
+| Both parents consent to measured support and relief of harm, not a target developmental profile; the team explains limits before signatures. | Section 20 retains the explicit consent boundary, explanation, and signatures. | Retained |
+| Delivery begins from current measurements; a secondary display loses its update, and the local/independent records remain usable. | Section 20 retains the display failure and manual/independent measurement route. | Retained |
+| The child's condition changes during delivery; the team repeats readings, catches a timestamp error, preserves both entries, and does not act on the disputed value. | Section 20 retains the sequence of changing measurements, second-person timestamp check, correction, and preservation of the original. | Retained; repeated procedural beats consolidated |
+| A support mount resists; the nurse stops rather than forcing it, a checked spare fitting is used, and the independent monitor remains visible. | Section 20 retains the equipment resistance, stop, spare fitting, recheck, and successful seating. | Retained |
+| The child is delivered alive but needs continuing support; conflicting readings trigger a sensor check and manual measurement before adjustment. | Section 20 retains incomplete first assessment, sensor-contact fault, independent/manual confirmation, gradual response, and support continuing. | Retained |
+| The receiving service records its responsibility, equipment limits, and fallback; the Authority acknowledges receipt without endorsing the arrangement. | Section 20 retains the local responsibility statement and explicit non-endorsement. | Retained |
+
+**Chapter 82 disposition**
+
+- Completed detailed source-to-revision accounting for serial Chapter Eighty-Two against revised Section Twenty, “Delivery and the Cost of the Record.” The detailed ledger now covers Chapters 1–82.
+- The comparison confirms that the prepared-room route, independent supply checks, display/measurement distinction, manual timestamp correction, sensor fault, measured delivery support, delivery, and continuing clinical responsibility are represented. The Authority's acknowledgement is not converted into endorsement, and the child's care remains distinct from the public research record.
+- No revised-manuscript edit was justified by this focused comparison. The post-delivery privacy, quotation, Saye, inspector, and supporting-character material in the same consolidated section is retained for Chapter 83's separate source accounting; it is not counted as Chapter 82 coverage.
+- Chapters 83–84 and the integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-Three against revised Section Twenty. Do not open Rowan's book-level critique PR until every gate is complete.
