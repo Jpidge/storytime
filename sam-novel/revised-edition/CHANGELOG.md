@@ -609,3 +609,11 @@
 - Section Ten already preserves the separate assessment/research/preparation/conception permissions, the bounded projection and evidence limits, invalidated timing-leak run and repeat, June compatibility failure, August independent confirmation, external-system loaded failure and corrective retest, independent receiving-care route, and October decision to take the unsigned conception permission home. No revised-manuscript edit was justified; compressed domestic and procedural staging is carried into the later integrated agency/prose pass.
 - Rowan’s critique on PR #139 was addressed and archived; PR #139 and publication PR #142 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
 - Chapters 73–84 and integrated gates remain open. Next: Chapter Seventy-Three against revised Section Eleven. No Rowan handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-Three source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Three against revised Section Eleven, “Choosing Without Selection”; the detailed source-retention ledger now covers Chapters 1–73.
+- Section Eleven preserves the uncertainty/selection conflict, the distinct supporting-tissue culture failure and its provenance, the independent repeat/investigation, the relationship and agency beats, the bounded coupling assessment, the physical interface and stop condition, and the separate preparation/use permissions. No revised-manuscript edit was justified; compressed café and domestic staging is carried into the later integrated agency/prose pass.
+- Rowan’s critique on PR #143 was addressed and archived; PR #143 and publication PR #144 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- The Chapter 73 ending-plan checkpoint is met. Chapter 74’s conception checkpoint remains to be verified against revised Section Twelve. Chapters 74–84 and all integrated gates remain open. Next: Chapter Seventy-Four. No Rowan handoff is implied.
