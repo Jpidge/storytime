@@ -17,7 +17,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–67; Chapters 68–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–72; Chapters 73–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
@@ -417,3 +417,11 @@ The detailed source-retention ledger is authoritative through serial Chapter Sev
 ## Current source-accounting pointer — 2026-12-10 (supersedes prior pointer through Chapter 70)
 
 The detailed source-retention ledger is authoritative through serial Chapter Seventy-One (1–71). Chapter 71 maps to revised Section Nine, “A Different Inheritance Question.” The source comparison is complete. Section Nine now explicitly retains Sarah’s use of the key David gave her three days earlier without treating access as a move-in decision; the January 15 belongings visit remains not a move, and she retains the independent laboratory room. The independent clinical consultation source, room-cost treatment, and Betty’s kettle are also explicit. Rowan’s critique on PR #137 was addressed and archived; PR #137 is merged. Chapters 72–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Seventy-Two against revised Section Ten. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## 2026-12-10 — Chapter Seventy-Two source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Two against revised Section Ten, “The Capability Is New”; the detailed source ledger now covers Chapters 1–72.
+- Section Ten already preserves the separate clinical consent stages, fixed bounded projection and provenance limits, invalidated and repeated tests, June compatibility failure and August independent confirmation, loaded reserve failure and corrective retest, independent receiving-care rehearsal, and the October decision not to authorize conception. No revised-manuscript edit was justified; compressed domestic/procedural staging is recorded for the later integrated agency and prose pass.
+- Rowan’s critique on PR #139 was addressed and archived; PR #139 and publication PR #142 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 73–84 and all integrated gates remain open. Next: Chapter Seventy-Three against revised Section Eleven. No Rowan handoff is implied.
