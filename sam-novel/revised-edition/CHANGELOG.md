@@ -632,3 +632,11 @@
 - Confirmed preservation of the chapter's ordinary family disclosure, paired growth images, Sarah's independence and room, David's care/work boundary, pre-alarm support response, bounded membrane assay, causal restraint, maternal-model limits, shared cost decision, and blanket ending. Route material is consolidated across later sections rather than omitted: receiving-service capacity, staffing, loaded testing, and transfer remain distinct from delivery.
 - Rowan's critique on PR #147 was addressed and archived at sam-novel/critiques/rowan-on-ch-75.md; PR #147 and publication PR #148 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed in this full-book pass.
 - Chapters 76–84 and all integrated gates remain open. Next: Chapter Seventy-Six against revised Section Thirteen, checking cross-section continuity. No Rowan book-level critique handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-Six source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Six against revised Section Fourteen, “A Model Misses Its Target”; the detailed source-retention ledger now covers Chapters 1–76.
+- Confirmed preservation of the January–April sequence, the bounded classifier timing demonstration, the inspector’s independent preference, the current receiving-route limits, and the controlled membrane-culture mismatch with independent reproduction. The unrelated pump-controller result remains separate from pregnancy evidence and does not establish shared ancestry or a shared mind.
+- Verified Rowan’s two actionable points on PR #149 are already incorporated in Section Fourteen: the changed input is identified as the variable moving the estimate outside the classifier window under a fixed adjustment, and the March result consistently uses “maternal regulatory locus.” PR #149 and its publication cycle are complete. No duplicate review, serial manuscript change, Rowan-book change, or shared-specification change was made.
+- Chapters 77–84 and the integrated whole-book gates remain open. Next: Chapter Seventy-Seven against revised Section Fifteen. No Rowan book-level critique handoff is implied.
