@@ -585,3 +585,11 @@
 - Added the Thursday 10 December anchor for the correction call and one-o’clock Ellen call, and clarified that Pat opens and reads the correction on her own screen. The revised section preserves the noon acknowledgement, the retained earlier message, Betty’s evidentiary boundary, the Monday 14 December laboratory return, Joan’s employer-lock explanation and conditional yard authorization, and the bounded bench agreement.
 - Rowan’s critique on PR #133 was addressed and archived at sam-novel/critiques/rowan-on-ch-69.md; PR #133 is merged. The serial manuscript and critique archive were not changed in this full-book pass.
 - Chapters 70–84 and all integrated whole-book gates remain open. Next: Chapter Seventy against revised Section Eight. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Seventy source accounting
+
+- Completed detailed retained/consolidated/compressed/omitted scene accounting for serial Chapter Seventy against revised Section Nine, “A Different Inheritance Question.” The source-retention ledger now covers Chapters 1–70.
+- Section Nine preserves the bounded calibration comparison, its lasting-parameter versus temporary-correction confound, the negative findings, the contractor-record request, the developmental-controls question and falsifier, Sarah's boundary, and the renewed relationship choice. The fitter's socket-handling recollection/observation correction is not staged in Section Nine and remains a candidate for the integrated evidence-provenance/character-knowledge pass.
+- Rowan's Chapter 70 critique was addressed and archived on the existing PR #135; PR #135 and publication PR #136 are merged. No serial or Rowan-book changes were made in this full-book pass.
+- Chapters 71–84 and all integrated gates remain open. Next: Chapter Seventy-One against revised Section Nine. No Rowan handoff is implied.
