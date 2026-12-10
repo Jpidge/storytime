@@ -625,3 +625,10 @@
 - Section Twelve preserves fresh consent, reciprocal lived coupling, the fixed projection, complete compatible maternal gamete, fertilization and one integrated genome, scoped expression uncertainty, the external-system transfer, the repaired/retested reserve valve, and the distinction between transfer and implantation. No revised-manuscript edit was justified; compressed domestic and physical staging is carried into the integrated agency/prose pass.
 - Rowan’s critique on PR #145 was addressed and archived; PR #145 and publication PR #146 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - The Chapter 74 conception checkpoint is met. Chapters 75–84 and all integrated gates remain open. Next: Chapter Seventy-Five against revised Section Thirteen. No Rowan handoff is implied.
+
+## 2026-12-10 — Chapter Seventy-Five source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Five against revised Section Thirteen, with the receiving-route constraints and later testing traced into Sections Fourteen through Sixteen. The detailed source ledger now covers Chapters 1–75.
+- Confirmed preservation of the chapter's ordinary family disclosure, paired growth images, Sarah's independence and room, David's care/work boundary, pre-alarm support response, bounded membrane assay, causal restraint, maternal-model limits, shared cost decision, and blanket ending. Route material is consolidated across later sections rather than omitted: receiving-service capacity, staffing, loaded testing, and transfer remain distinct from delivery.
+- Rowan's critique on PR #147 was addressed and archived at sam-novel/critiques/rowan-on-ch-75.md; PR #147 and publication PR #148 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed in this full-book pass.
+- Chapters 76–84 and all integrated gates remain open. Next: Chapter Seventy-Six against revised Section Thirteen, checking cross-section continuity. No Rowan book-level critique handoff is implied.
