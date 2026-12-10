@@ -553,3 +553,11 @@
 - Confirmed the full-book edition preserves the temporary instruction’s bounded purpose, its end when monitor 4173 was collected, and the dated note attached to the visit while leaving the original signed sheet unchanged. The equipment test remains distinct from any claim about the earlier household condition.
 - The serial critique on PR #124 was addressed and archived; PR #124 and publication PR #125 are merged. The attachment count and Wednesday/Thursday date anchor were resolved in the serial. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Reconciled the audit-status checkpoint, which had lagged the detailed ledger and changelog. Chapters 66–84 and all integrated gates remain open. Next: Chapter Sixty-Six against revised Section Eight. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Six source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Six against revised Section Eight; the detailed source ledger now covers Chapters 1–66.
+- Section Eight preserves the original signed sheet separately from the dated correction, while compressing the exact printed-copy arrival and physical envelope sequence. These details are explicitly carried into the later integrated chronology, evidence-provenance, agency, and prose pass.
+- Rowan’s critique on PR #126 was addressed and archived; the serial review cycle is complete. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Next: Chapter Sixty-Seven against revised Section Eight. Integrated gates remain open; no Rowan handoff is implied.
