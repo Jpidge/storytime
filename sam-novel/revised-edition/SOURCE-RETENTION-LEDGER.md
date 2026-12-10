@@ -1557,3 +1557,26 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - The serial critique on PR #126 was addressed and archived at sam-novel/critiques/rowan-on-ch-66.md; the arrival-day anchor, signed-sheet return sequence, and footwear continuity were resolved in the serial. The chapter review cycle is complete; no duplicate review or serial edit was made in this audit.
 - Section Eight retains the substantive record distinction but compresses the paper-handling scene. Carry the exact return order and legibility choice into the later integrated evidence-provenance/agency/prose pass rather than expanding the section prematurely.
 - No Rowan manuscript, revised edition, or shared mechanism specification was changed.
+
+
+## Block 30 — serial Chapter 67 → revised Section Eight, “The Correction’s Destination”
+
+### Chapter 67 — separating the remembered place from the recorded minute
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| Jo visits at 10:30 on Thursday 10 December, following the Wednesday 9 December copy delivery and the Thursday appointment set in Chapter 65. | Section Eight places Jo’s later visit after the equipment reply and preserves the correction sequence, but does not state this exact appointment time. | Chronology anchor retained for the integrated elapsed-time pass; no new scene timing inserted. |
+| Betty removes the clipped two-page copy from the envelope and places it on the table; Jo’s screen shows the last sentence continuously rather than across the print break. | Section Eight retains the substantive correction and separate records, not the complete paper/screen handling. | Compressed domestic and interface staging; retain for later continuity/prose pass. |
+| Sarah’s separate account, written on 1 December and signed by Betty after Sarah read it back, is brought from its drawer. It is not the earlier 19 November signed instruction sheet. | Section Eight already distinguishes the later account from the original monitor instruction, but the account’s authoring/signature provenance and exact date were implicit. | Clarified in Section Eight. |
+| The account says Betty was in the kitchen near the clock and socket; it does not say she looked at either. | Section Eight already preserves that the account states location without claiming a clock or socket observation. | Retained; exact substance remains explicit. |
+| Jo reads the earlier entry, which had placed Betty in the kitchen at the monitor’s recorded minute. Betty identifies that she did not supply the minute; Jo identifies the monitor reading as its source. | Section Eight preserves the monitor as the source of 6:14 and Betty’s later account as a separate source. | Retained; source attribution and chronology remain distinct. |
+| Jo adds that Betty did not recall looking at the clock or socket, photographs the account, reads the full amendment back, and lets Betty inspect it before saving. | Section Eight preserves the corrected source/date distinction and Betty’s review before saving. | Retained in consolidated form; read-back and photograph staging compressed. |
+| The tea bag/tag, window glare, cups, and clip removed from the earlier pages are staged around the correction. | Not individually dramatized in Section Eight. | Compressed domestic texture; carry into later character/agency/prose pass, not automatic restoration. |
+
+### Chapter 67 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Seven against revised Section Eight; the detailed source ledger now covers Chapters 1–67.
+- Clarified that Sarah wrote Betty’s separate 1 December account, read it back, and Betty signed it; it is not the 19 November instruction sheet. Section Eight already preserves the key evidentiary limit: the account places Betty near the clock and socket but does not establish that she looked at either.
+- Rowan’s critique on PR #128 was addressed and archived at sam-novel/critiques/rowan-on-ch-67.md; PR #128 is merged. The serial chapter and Rowan’s critique archive were not changed in this full-book pass.
+- Chapters 68–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next: Chapter Sixty-Eight against revised Section Eight.
