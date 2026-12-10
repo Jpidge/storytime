@@ -403,3 +403,8 @@ The detailed source-retention ledger is authoritative through serial Chapter Six
 ## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 65)
 
 The detailed source-retention ledger is authoritative through serial Chapter Sixty-Six (1–66). Chapters 61–69 map to revised Section Eight. Chapter Sixty-Six’s corrected visit record preserves the separation between the original signed sheet and Jo’s dated note; the exact print arrival and envelope-return sequence are flagged for the integrated chronology, evidence-provenance, agency, and prose pass. Next: Chapter Sixty-Seven against revised Section Eight. Chapters 67–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
+
+
+## Current source-accounting pointer — 2026-12-09 (supersedes prior pointer through Chapter 67)
+
+The detailed source-retention ledger is authoritative through serial Chapter Sixty-Eight (1–68). Chapters 61–69 map to revised Section Eight. Chapter Sixty-Eight now preserves the printer/page sequence, the onward-address check without assuming automatic forwarding, and Betty’s consent gate before Jo identifies her to the caller; the new copy remains loose while Betty compares dates, and the old note’s unstated date remains unknown. Next: Chapter Sixty-Nine against revised Section Eight. Chapters 69–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan’s book-level critique PR until every gate is complete.
