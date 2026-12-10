@@ -1597,3 +1597,28 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 | The old note’s exact date is visible to Betty but not stated in the source passage. | No date has been invented; the revised section leaves it unspecified. | Preserved as unknown |
 
 Chapter 68’s routing and consent sequence is now represented in revised Section Eight. The serial and Rowan’s critique archive are unchanged. Chapters 69–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Sixty-Nine against revised Section Eight. No Rowan handoff is implied.
+
+
+## Block 32 — serial Chapter 69 → revised Section Eight, “The Correction’s Destination”
+
+### Chapter 69 — closing the correction route and bounding the return to work
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The service-planning call continues on Thursday 10 December, after the 9 December account correction and the 10 December Jo visit. Pat Wilson is identified as the follow-up-visit allocator. | Section Eight preserves Pat’s role and the onward-message route, but the first half’s weekday/date was implicit. | Add Thursday 10 December as the chronology anchor; retain Monday 14 December for the laboratory return. |
+| Betty asks Pat to compare the earlier entry with the later correction in the copy her office received. Pat initially sees the old entry; the correction appears only after Jo sends it during the call. | Section Eight preserves that Pat’s office had the old entry but not the correction, and that Jo sends it while they remain on the call. | Retained in substance; clarify Pat opens and reads the correction on her own screen, not Jo’s. |
+| Pat reads the correction aloud; Betty asks that the equipment reply travel with it. Pat reads the destination back, Jo checks it against the onward message, and the allocating officer acknowledges the correction by noon. | Section Eight preserves the attachment to the retained earlier message, the destination check, and noon acknowledgement. | Retained; the correction does not replace the earlier record. |
+| Betty refuses wording that would turn the depot test into proof of what was connected at home, and directs that future visit arrangements be discussed with her. | Section Eight preserves the evidentiary limit and Betty’s direct agency over the next contact. | Retained in substance; the telephone exchange is compressed. |
+| The 19 November instruction is confirmed closed; no equipment needs to remain connected for that test. | Section Eight preserves the dated closure and unchanged original signed sheet. | Retained. |
+| Betty stores the papers, cuts the string, reclaims the table, and chooses to ring Bill herself about the gate marker. | Section Eight preserves Betty’s independent choice to contact Bill and the unresolved gate task, but compresses the physical domestic sequence. | Compressed; retain table/string and receipt continuity for the integrated agency/prose pass. |
+| At one on Thursday 10 December Sarah calls Ellen; the Monday decision is 14 December. The Authority restriction is removed, while the employer restriction and Saye referral remain separate. | Section Eight preserves the one o’clock call, Monday the fourteenth, unresolved referral, and distinct Authority/employer restrictions. | Add the Thursday 10 December anchor to remove the otherwise unbounded gap before Monday. |
+| Joan explicitly identifies the employer-side restriction as the bolt’s cause and authorizes one loading-yard trip only after the loading desk confirms vehicles are held. | Section Eight already distinguishes the employer restriction and records Joan’s authorization of one trip. | Retained; no further expansion needed. |
+| The one-month room agreement, independent-equipment cost, no connected examination/no architecture capture, and separate consent for later research remain bounded. | Section Eight preserves these terms and Sarah’s decision to bear the cost rather than transfer it to David. | Retained in substance; scene dialogue and yard staging compressed. |
+
+### Chapter 69 disposition
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Nine against revised Section Eight; the detailed source ledger now covers Chapters 1–69.
+- Added the missing Thursday 10 December chronology anchor to the correction/one-o’clock call sequence and clarified that Pat opens and reads the correction on her own screen. The revised section already preserves the corrected record’s attachment, the noon acknowledgement, Betty’s evidentiary boundary, the Monday 14 December return, Joan’s employer-lock explanation and conditional yard authorization, and the bounded bench agreement.
+- Rowan’s critique on PR #133 was accepted, addressed and archived at sam-novel/critiques/rowan-on-ch-69.md; the review cycle is complete. The serial manuscript and critique archive were not changed in this full-book pass.
+- Chapters 70–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
+- Next: Chapter Seventy against revised Section Eight.
