@@ -10,6 +10,11 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 - The finite ending remains Chapter 84. The serial on `main` is not to be rewritten.
 - The locked shared mechanism and separate-book boundary remain governing constraints.
 
+
+## Current source-accounting checkpoint — 2026-12-10 (supersedes earlier pointers)
+
+The detailed source-retention ledger is authoritative through serial Chapter Eighty (1–80). Chapter 80 maps to revised Section Eighteen, “The Manual Route.” The detailed comparison is complete. Section Eighteen now explicitly connects the limited-report second enrolled interface to the receiving route's transport-monitor/resource-schedule reconciliation and carries the thirty-five-minute move/first-changeover, leaving roughly two hours and twenty-five minutes on the temporary authorization. The new manual-arrangement handover sheet remains distinct from the previously signed transfer consent; the local measurement and classifier's withheld instruction remain distinct. Rowan's critique on serial PR #157 is addressed and archived; PR #157 and publication PR #160 are merged. Chapters 81–84 remain in the detailed source queue. Next: Chapter Eighty-One against revised Section Nineteen. The integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Do not open Rowan's book-level critique PR until every gate is complete.
+
 ## Integrated-read observations
 
 - **Section 9 → Section 10, domestic chronology — addressed:** Section 9 now explicitly distinguishes Sarah leaving a few belongings at David's flat while staying over from their later decision to move in together in March. The original Chapter 71 supports the interim arrangement: she has a key, stays at the flat, and retains her independent laboratory room. Section 10's March move remains the actual move-in. See the revision changelog.
@@ -17,7 +22,7 @@ Status: in progress. This file tracks the author-side whole-book audit of the se
 ## Audit gates still open
 
 1. Continuous read of all 21 revised sections — completed 2026-12-06. Detailed reconciliation of elapsed time, scene transitions, and character location/knowledge remains open; see [INTEGRATED-READ-2026-12-06.md](INTEGRATED-READ-2026-12-06.md).
-2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–72; Chapters 73–84 remain.
+2. Compare every retained or consolidated scene against its mapped serial source; verify omissions, causal order, and the 74/78/82 structural checkpoints. Detailed source accounting now covers serial Chapters 1–80; Chapters 81–84 remain.
 3. Audit evidence provenance: distinguish original household observations, controlled bench/culture tests, model predictions, independent replication, and clinical measurements.
 4. Verify the locked mechanism: fixed coarse projection; regulatory developmental controls rather than contents; complete compatible maternal chromosome complement; stochastic sampling; reciprocal lived coupling; one integrated genome; bounded physiological gestational interface; no checkpoint substitute.
 5. Audit consent boundaries, viability care versus trait selection, clinical responsibility, Authority-channel limits, and public-release exclusions.
