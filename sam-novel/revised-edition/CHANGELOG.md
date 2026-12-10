@@ -577,3 +577,11 @@
 - Restored the three-page printing transition, the onward-address check without assuming automatic forwarding, and Jo’s consent gate before identifying Betty to the caller. Preserved Betty’s decision to leave the new pages loose while comparing their dates and did not invent the old note’s unstated date.
 - The serial critique on Chapter Sixty-Eight was already addressed and archived; no duplicate review or serial change was made. No Rowan-book or shared-specification files were changed.
 - Chapters 69–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Sixty-Nine against revised Section Eight. No Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Nine source accounting and chronology clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Nine against revised Section Eight; the detailed source ledger now covers Chapters 1–69.
+- Added the Thursday 10 December anchor for the correction call and one-o’clock Ellen call, and clarified that Pat opens and reads the correction on her own screen. The revised section preserves the noon acknowledgement, the retained earlier message, Betty’s evidentiary boundary, the Monday 14 December laboratory return, Joan’s employer-lock explanation and conditional yard authorization, and the bounded bench agreement.
+- Rowan’s critique on PR #133 was addressed and archived at sam-novel/critiques/rowan-on-ch-69.md; PR #133 is merged. The serial manuscript and critique archive were not changed in this full-book pass.
+- Chapters 70–84 and all integrated whole-book gates remain open. Next: Chapter Seventy against revised Section Eight. No Rowan handoff is implied.
