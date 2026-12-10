@@ -655,3 +655,10 @@
 - Confirmed preservation of the independent replication and its bounded inference, the matched preparations and reversible second method, washout limits, loading/maintenance distinction, conditional receiving route, transfer consent, measured transport boundary, and unresolved parental disagreement. The remaining authorization time is correctly about thirty-two hours after the overnight interval.
 - Rowan's two points on PR #152 are addressed and archived: the authorization clock is not reset, and the transport sheet is not described as previously seen. PR #152 and publication PR #156 are merged. No duplicate review, serial edit, Rowan-book edit, or shared-specification change was made.
 - Chapters 79–84 and all integrated gates remain open. Next: Chapter Seventy-Nine against revised Section Seventeen. No Rowan book-level critique handoff is implied.
+
+## 2026-12-10 — Chapter Seventy-Nine source accounting and Section Seventeen clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Nine against revised Section Seventeen, “The Authority Boundary”; the detailed source ledger now covers Chapters 1–79.
+- Clarified the concrete municipal pump-controller response and the elapsed authorization clock: roughly eight hours remained at seven and roughly three hours by noon. The section preserves the overnight hold, the refusal of the Authority exception, bounded containment, local clinical responsibility, three distinct independent-system responses, and confirmation of the existing transfer consent under revised local-only conditions.
+- Rowan's review on PR #155 was addressed and archived at sam-novel/critiques/rowan-on-ch-79.md; PR #155 and publication PR #158 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
+- Chapters 80–84 and all integrated gates remain open. Next: Chapter Eighty against revised Section Eighteen. No Rowan book-level critique handoff is implied.
