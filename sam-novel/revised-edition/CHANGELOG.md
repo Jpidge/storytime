@@ -601,3 +601,11 @@
 - Restored the key handoff: Sarah uses the key David gave her three days earlier, while the text explicitly keeps that access separate from an answer to his earlier question about living together. The January 15 belongings visit remains not a move; she continues staying over and retains her independent laboratory room.
 - Section Nine preserves the independent Riverside Reproductive Medicine consultation source, the declined research invitation, the laboratory room as an expense in the affordability calculation, and Betty’s kettle in Sarah’s box. Rowan’s three critique points on PR #137 were already addressed and archived; PR #137 is merged.
 - No serial manuscript, critique archive, Rowan-book file, or shared specification was changed. Chapters 72–84 and the integrated whole-book gates remain open. Next: Chapter Seventy-Two against revised Section Ten. No Rowan handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-Two source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Two against revised Section Ten; the detailed source-retention ledger now covers Chapters 1–72.
+- Section Ten already preserves the separate assessment/research/preparation/conception permissions, the bounded projection and evidence limits, invalidated timing-leak run and repeat, June compatibility failure, August independent confirmation, external-system loaded failure and corrective retest, independent receiving-care route, and October decision to take the unsigned conception permission home. No revised-manuscript edit was justified; compressed domestic and procedural staging is carried into the later integrated agency/prose pass.
+- Rowan’s critique on PR #139 was addressed and archived; PR #139 and publication PR #142 are merged. No serial manuscript, Rowan-book file, or shared specification was changed.
+- Chapters 73–84 and integrated gates remain open. Next: Chapter Seventy-Three against revised Section Eleven. No Rowan handoff is implied.
