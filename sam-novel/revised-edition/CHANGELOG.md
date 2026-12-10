@@ -593,3 +593,11 @@
 - Section Nine preserves the bounded calibration comparison, its lasting-parameter versus temporary-correction confound, the negative findings, the contractor-record request, the developmental-controls question and falsifier, Sarah's boundary, and the renewed relationship choice. The fitter's socket-handling recollection/observation correction is not staged in Section Nine and remains a candidate for the integrated evidence-provenance/character-knowledge pass.
 - Rowan's Chapter 70 critique was addressed and archived on the existing PR #135; PR #135 and publication PR #136 are merged. No serial or Rowan-book changes were made in this full-book pass.
 - Chapters 71–84 and all integrated gates remain open. Next: Chapter Seventy-One against revised Section Nine. No Rowan handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-One source accounting and Section Nine continuity clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-One against revised Section Nine; the detailed source ledger now covers Chapters 1–71.
+- Restored the key handoff: Sarah uses the key David gave her three days earlier, while the text explicitly keeps that access separate from an answer to his earlier question about living together. The January 15 belongings visit remains not a move; she continues staying over and retains her independent laboratory room.
+- Section Nine preserves the independent Riverside Reproductive Medicine consultation source, the declined research invitation, the laboratory room as an expense in the affordability calculation, and Betty’s kettle in Sarah’s box. Rowan’s three critique points on PR #137 were already addressed and archived; PR #137 is merged.
+- No serial manuscript, critique archive, Rowan-book file, or shared specification was changed. Chapters 72–84 and the integrated whole-book gates remain open. Next: Chapter Seventy-Two against revised Section Ten. No Rowan handoff is implied.
