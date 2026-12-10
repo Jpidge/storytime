@@ -561,3 +561,11 @@
 - Section Eight preserves the original signed sheet separately from the dated correction, while compressing the exact printed-copy arrival and physical envelope sequence. These details are explicitly carried into the later integrated chronology, evidence-provenance, agency, and prose pass.
 - Rowan’s critique on PR #126 was addressed and archived; the serial review cycle is complete. No serial manuscript, Rowan-book file, or shared mechanism specification was changed.
 - Next: Chapter Sixty-Seven against revised Section Eight. Integrated gates remain open; no Rowan handoff is implied.
+
+
+## 2026-12-09 — Chapter Sixty-Seven source accounting and account-provenance clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Sixty-Seven against revised Section Eight; the detailed source ledger now covers Chapters 1–67.
+- Clarified that Sarah wrote Betty’s separate 1 December account, read it back, and Betty signed it; it is distinct from the 19 November instruction sheet. Section Eight already preserves the evidentiary limit that Betty’s account places Betty near the clock and socket without saying she looked at either.
+- Rowan’s critique on PR #128 was addressed and archived; PR #128 is merged. The serial chapter and critique archive remain unchanged in this full-book pass.
+- Chapters 68–84 and all integrated gates remain open. Next: Chapter Sixty-Eight against revised Section Eight. No Rowan handoff is implied.
