@@ -1580,3 +1580,20 @@ Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 
 - Rowan’s critique on PR #128 was addressed and archived at sam-novel/critiques/rowan-on-ch-67.md; PR #128 is merged. The serial chapter and Rowan’s critique archive were not changed in this full-book pass.
 - Chapters 68–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. No Rowan handoff is implied.
 - Next: Chapter Sixty-Eight against revised Section Eight.
+
+
+## Block 9 — serial Chapter 68 → revised Section 8, “The Correction’s Destination”
+
+### Chapter 68 — focused source accounting
+
+| Source beat | Revised treatment | Disposition |
+|---|---|---|
+| The printer begins while Jo is putting on her coat; Sarah catches the first page and the new note prints across three pages. | Restored the low-stand printer placement, the three-page output, and the page caught before it falls. | Retained; compressed |
+| Betty asks which entry the office has; the earlier entry remains and the new note is attached to the visit only when someone opens it. | Section Eight already distinguishes the earlier entry from the new correction and the need for the receiving office to open the visit; the transition is now explicit. | Retained |
+| Betty asks where the first correction was sent and whether a later correction follows automatically; Jo checks the record and finds an onward address without assuming automatic routing. | Added the address check as a separate routing question before the subsequent call to the allocating office. | Restored |
+| Jo asks permission before identifying Betty to the caller; Betty requires the caller’s name and department first. | Restored the consent gate: Jo initially gives only her own name and does not identify Betty before the caller is established. | Retained |
+| Betty tests the small clip on three pages; the bottom slips; she returns it to yesterday’s two pages and leaves the new copy loose while comparing dates. | Restored the physical sequence and Betty’s explicit decision to leave the new pages loose for comparison. | Retained; compressed |
+| The printer’s grey edge mark, Jo’s cup with the tea bag removed, Sarah’s clean sheet beneath Betty’s pencil, and the chair moved near the socket. | Printer mark and the placement needed for the page sequence are retained; cup and chair continuity are already represented elsewhere in Section Eight; the clean sheet/pencil staging is compressed. | Retained; compressed |
+| The old note’s exact date is visible to Betty but not stated in the source passage. | No date has been invented; the revised section leaves it unspecified. | Preserved as unknown |
+
+Chapter 68’s routing and consent sequence is now represented in revised Section Eight. The serial and Rowan’s critique archive are unchanged. Chapters 69–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Sixty-Nine against revised Section Eight. No Rowan handoff is implied.
