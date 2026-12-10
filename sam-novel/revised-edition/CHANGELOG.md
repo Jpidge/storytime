@@ -617,3 +617,11 @@
 - Section Eleven preserves the uncertainty/selection conflict, the distinct supporting-tissue culture failure and its provenance, the independent repeat/investigation, the relationship and agency beats, the bounded coupling assessment, the physical interface and stop condition, and the separate preparation/use permissions. No revised-manuscript edit was justified; compressed café and domestic staging is carried into the later integrated agency/prose pass.
 - Rowan’s critique on PR #143 was addressed and archived; PR #143 and publication PR #144 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
 - The Chapter 73 ending-plan checkpoint is met. Chapter 74’s conception checkpoint remains to be verified against revised Section Twelve. Chapters 74–84 and all integrated gates remain open. Next: Chapter Seventy-Four. No Rowan handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-Four source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Four against revised Section Twelve, “Conception”; the detailed source-retention ledger now covers Chapters 1–74.
+- Section Twelve preserves fresh consent, reciprocal lived coupling, the fixed projection, complete compatible maternal gamete, fertilization and one integrated genome, scoped expression uncertainty, the external-system transfer, the repaired/retested reserve valve, and the distinction between transfer and implantation. No revised-manuscript edit was justified; compressed domestic and physical staging is carried into the integrated agency/prose pass.
+- Rowan’s critique on PR #145 was addressed and archived; PR #145 and publication PR #146 are merged. No serial manuscript, Rowan-book file, or shared specification was changed in this full-book pass.
+- The Chapter 74 conception checkpoint is met. Chapters 75–84 and all integrated gates remain open. Next: Chapter Seventy-Five against revised Section Thirteen. No Rowan handoff is implied.
