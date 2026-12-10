@@ -647,3 +647,11 @@
 - Confirmed preservation of the intervention's real acute benefit and its continuing adaptive cost, matched pregnancy-derived cultures, independent input measurement, washout recovery, inactive-vehicle control, pre-agreed stop signal, continued support, bounded Authority authorization, conditional receiving assessment, and unresolved Sarah/David disagreement. The revised section does not turn the culture result into a complete pregnancy diagnosis or the treatment stop into a refusal of care.
 - Rowan's March/April chronology and clearance/consent-duplication points on PR #151 are addressed and archived at sam-novel/critiques/rowan-on-ch-77.md; PR #151 and repair PR #154 are merged. No serial manuscript, Rowan-book file, or shared mechanism specification was changed in this full-book pass.
 - Chapters 78–84 and the integrated whole-book gates remain open. Next: Chapter Seventy-Eight against revised Section Sixteen. No Rowan book-level critique handoff is implied.
+
+
+## 2026-12-10 — Chapter Seventy-Eight source accounting
+
+- Completed detailed source-to-revision accounting for serial Chapter Seventy-Eight against revised Section Sixteen, “Confirmation and Transfer”; the detailed source ledger now covers Chapters 1–78.
+- Confirmed preservation of the independent replication and its bounded inference, the matched preparations and reversible second method, washout limits, loading/maintenance distinction, conditional receiving route, transfer consent, measured transport boundary, and unresolved parental disagreement. The remaining authorization time is correctly about thirty-two hours after the overnight interval.
+- Rowan's two points on PR #152 are addressed and archived: the authorization clock is not reset, and the transport sheet is not described as previously seen. PR #152 and publication PR #156 are merged. No duplicate review, serial edit, Rowan-book edit, or shared-specification change was made.
+- Chapters 79–84 and all integrated gates remain open. Next: Chapter Seventy-Nine against revised Section Seventeen. No Rowan book-level critique handoff is implied.
