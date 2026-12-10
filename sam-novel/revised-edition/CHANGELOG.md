@@ -671,3 +671,12 @@
 - Verified that the new manual-arrangement handover sheet does not replace the previously signed transfer consent, and that the local monitor's measured demand remains distinct from the shared classifier's withheld instruction. The bounded result remains specific to the observed load; disclosure is carried into Section Nineteen.
 - Rowan's critique on serial PR #157 was checked and its disposition is archived; PR #157 and publication PR #160 are merged. No serial manuscript, Rowan-book file, shared specification, or publication post was changed in this full-book pass.
 - Chapters 81–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-One against revised Section Nineteen. No Rowan book-level critique handoff is implied.
+
+
+## 2026-12-10 — Chapter Eighty-One source accounting and Section Nineteen notice-sequence clarification
+
+- Completed detailed source-to-revision accounting for serial Chapter Eighty-One against revised Section Nineteen, “Receiving Care”; the detailed source-retention ledger now covers Chapters 1–81.
+- Clarified that the Authority containment notice placed beside the care plan is the version in force at the first review, distinct from the later public-record update containing the receiving clinician's signed responsibility statement.
+- Verified preservation of the spent transfer authorization versus continuing Authority-channel restriction, local clinical responsibility, Sarah's independent consent and public-release boundaries, receiving-service delivery-room location, conditional prepared-service diversion, and continued care without restoring the developmental target.
+- Rowan's critique on serial PR #159 was checked and its disposition is archived; PR #159 and publication PR #162 are merged. No serial manuscript, Rowan-book file, shared specification, or publication post was changed in this full-book pass.
+- Chapters 82–84 and all integrated chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain open. Next: Chapter Eighty-Two against revised Section Twenty. No Rowan book-level critique handoff is implied.
