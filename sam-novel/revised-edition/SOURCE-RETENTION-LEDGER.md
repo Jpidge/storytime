@@ -1,6 +1,6 @@
 # The Inheritance Problem — source-retention ledger
 
-Status: in progress. This is the detailed source-to-revision ledger, not a critique handoff. It records only source chapters whose complete text and mapped revised section have been compared in this pass. A chapter marked complete here has a focused scene-level accounting; it does not close the wider chronology, evidence, mechanism, or prose gates.
+Status: detailed source accounting complete (84/84 serial chapters mapped to 21 revised sections). This is the source-to-revision ledger, not a critique handoff. Each chapter has a focused scene-level retained/consolidated/omitted disposition. Completion of this ledger does not close the wider chronology, character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, or prose gates.
 
 ## Block 1 — serial Chapters 1–2 → revised Section 1, “The First Record”
 
@@ -57,11 +57,11 @@ Status: in progress. This is the detailed source-to-revision ledger, not a criti
 - The haulier/manifest, Helen’s ticket hold, rack status, and factory-board fact remain causally legible.
 - Chapter 3’s consequential consent correction and unresolved rack exposure remain in the revised section; several yard logistics and local access details are compressed or omitted.
 - No Chapter 3 omission identified in this focused pass changes the central evidence/custody chain, but the green-reader/bolt mismatch is a candidate to recheck in the later exact continuity pass because access mismatch recurs as a motif.
-- This block does not close Section 1’s source gate: Chapters 6–7 still require the same detailed accounting. It also does not close elapsed-time or character-knowledge verification.
+- Historical checkpoint note: when this block was first entered, Chapters 6–7 remained outstanding. Their later detailed dispositions appear below; this earlier local checkpoint is superseded. Elapsed-time and character-knowledge verification remain separate integrated-review gates.
 
-## Remaining coverage
+## Coverage status
 
-Serial Chapters 6–84: not yet entered in this detailed ledger. Chapters 1–5 now have focused accounting. Earlier focused comparisons in `AUDIT-STATUS.md` are useful orientation but are not substitutes for this exact retained/consolidated/omitted accounting.
+The detailed ledger now contains source-to-revision dispositions for all serial Chapters 1–84 across revised Sections 1–21. The later Chapter 6–84 entries supersede the original early-block coverage note above. No further chapter-by-chapter source accounting is required absent a newly identified discrepancy. The remaining work belongs to the integrated chronology, character-knowledge/scene-transition, evidence-provenance, mechanism, consent/clinical-boundary, agency, separate-book, and prose audits.
 
 
 ## Block 2 — serial Chapter 4 → revised Section 1, “The First Record”
