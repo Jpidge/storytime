@@ -24,6 +24,8 @@ When Collins asked what they thought they were asking her to do, David began wit
 
 “We need both.”
 
+It was late January.
+
 The distinction mattered. For six weeks Sarah and David had been testing small circuits built from a service drawing and permitted bench traces from the corridor inspector. The circuits could be made to disagree; the tests could not establish which changes in that inspector’s calibration history might persist in another machine. None of it demonstrated that Sarah could produce a living germline. She had brought the negative results with her, and Collins did not call them promising.
 
 “The calibration network isn’t a reproductive translator,” she said.
