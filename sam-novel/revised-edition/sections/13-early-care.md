@@ -38,6 +38,18 @@ David thought they might wait until something. He could not finish the sentence.
 
 Six weeks after fertilization, Collins called before the scheduled appointment. The pregnancy was continuing, but one expression result needed checking. The chamber measurements also showed that the developing tissue was taking up oxygen less efficiently than at the previous visit. Support had been adjusted within the treatment range; the nurse had responded to a sustained change before it crossed the alarm limit.
 
+The old inspector waited outside the laboratory door until Sarah had put the phone away.
+
+“Are you going?”
+
+“Yes.”
+
+“Before four?”
+
+“Yes.”
+
+It moved back to let her pass. Sarah had meant to ask whether it wanted the room left open. Joan was at reception and could settle that. Sarah went downstairs without making it another task before she could leave.
+
 Sarah asked whether one point had made the decision. The nurse showed her the trend: the point had helped them notice, but the response rested on the sustained change and the other readings. The observed cardiac activity remained within the range they were following. The improved uptake did not explain why it had changed.
 
 The expression assay used cells shed from the supporting membrane during routine care. It did not sample the developing brain. Collins made them keep that distinction in view before discussing the result.
