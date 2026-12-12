@@ -723,3 +723,8 @@ Rechecked revised Section Thirteen against serial Chapter Seventy-Five and the a
 ## 2026-12-11 — evidence-provenance audit map
 
 Added `EVIDENCE-PROVENANCE.md` as a working cross-section map of the evidence classes used in the 21-section revised edition, their bounded probative scope, and the inferences they do not support. The map distinguishes original records, household observations, monitor logs, controlled tests, model outputs, tissue assays, clinical measurements, institutional notices, public-release/correction trails, and present domestic choices. It is an audit instrument, not a manuscript revision or a completed provenance gate. Claim-by-claim validation against source chapters and revised passages remains required. No manuscript or serial text was changed.
+
+
+## 2026-12-11 — Section 7 evidence-provenance validation
+
+Compared revised Section Seven with serial Chapters 53–60 and the corresponding source-retention dispositions. Confirmed the separate message/visit identifiers, bounded visit attachment, retained monitor-file limits, blank Startup watts field, timed bench observations versus minute-spaced log samples, clock-test scope, and later empty-socket display behavior. The full-file preservation and two-date routing remain explicit. The later controlled test is not used to reconstruct the earlier household event. No manuscript edit was justified. Recorded the bounded validation in EVIDENCE-PROVENANCE.md; the full provenance gate remains open. Serial unchanged.
