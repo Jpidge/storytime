@@ -728,3 +728,8 @@ Added `EVIDENCE-PROVENANCE.md` as a working cross-section map of the evidence cl
 ## 2026-12-11 — Section 7 evidence-provenance validation
 
 Compared revised Section Seven with serial Chapters 53–60 and the corresponding source-retention dispositions. Confirmed the separate message/visit identifiers, bounded visit attachment, retained monitor-file limits, blank Startup watts field, timed bench observations versus minute-spaced log samples, clock-test scope, and later empty-socket display behavior. The full-file preservation and two-date routing remain explicit. The later controlled test is not used to reconstruct the earlier household event. No manuscript edit was justified. Recorded the bounded validation in EVIDENCE-PROVENANCE.md; the full provenance gate remains open. Serial unchanged.
+
+
+## 2026-12-11 — Section 8 evidence-provenance validation
+
+Compared revised Section Eight with serial Chapters 61–69 and their source-retention dispositions. Confirmed distinct identifiers and custody stages for the equipment query, collection/visit record, signed instruction, depot test, dated instruction closure, later household account, monitor-derived time, onward correction, and allocating-office acknowledgement. Preserved the controlled test's limited scope and did not infer the earlier household condition from it. Confirmed that the original entry remains visible with its source corrected and that Betty's and Sarah's subsequent choices are not attributed to the equipment correction. No manuscript edit was justified. Recorded the bounded validation in EVIDENCE-PROVENANCE.md; the full provenance gate remains open. Serial unchanged.
