@@ -615,3 +615,11 @@ Validated revised Section Seventeen against serial Chapter Seventy-Nine, its det
 Validated revised Section Eighteen against serial Chapter Eighty and the completed source-retention/source-comparison records. Confirmed the distinction between local monitoring and Authority coordination, the three different system responses, direct clinical measurements and manual checks, the tested-load limit, the transfer-time/authorization arithmetic, and the fact that the manual handover sheet does not replace existing transfer consent. The disclosure decision is intentionally deferred to Section Nineteen, where the public release and its consent/exclusion/receipt sequence is represented. No manuscript correction was justified.
 
 **Disposition:** Section 18 / Chapter 80 passes its bounded evidence-provenance review only. The full provenance gate remains open for Sections 5–6 and 19–21. All other integrated gates remain independently open. No Rowan critique handoff is implied. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+
+## 2026-12-12 — Section 19 evidence-provenance checkpoint
+
+Validated revised Section Nineteen, “Receiving Care,” against serial Chapter Eighty-One, the archived Rowan critique/disposition on PR #159, the completed source-retention ledger, and locked mechanism v2. Confirmed the local-care/Authority-channel boundary; the spent transfer authorization versus continuing containment notice; the receiving team's measured acceptance; Sarah's separate care and public-release consent; David's independent analysis; public-copy exclusions and the limits of the docket receipt; the first-review notice versus its later updated version; and the receiving-service delivery room versus the prepared-service diversion contingency. No manuscript correction was justified.
+
+**Disposition:** Section 19 / Chapter 81 is closed for the bounded evidence-provenance subsection only. The full provenance gate remains open for Sections 5–6 and 20–21. All other integrated gates remain independently open. Rowan's Chapter 81 critique is addressed and archived; no new review or handoff is implied. No serial, Rowan-owned material, shared specification, or publication state changed.
