@@ -770,3 +770,8 @@ Validated revised Section Fourteen against serial Chapter Seventy-Six, its sourc
 ## 2026-12-12 — Section 15 evidence-provenance validation
 
 Compared revised Section Fifteen with serial Chapter Seventy-Seven and its detailed source-retention disposition. Confirmed the distinction between acute treatment and the separately tested continuing profile; the bounded culture evidence and its controls; the independent in-vivo measurement and pre-agreed stop; continued support; scoped disclosure; capacity-range and temporary-authorization limits; and the conditional receiving route. The section preserves the parents' unresolved disagreement. No manuscript edit was justified. Recorded the bounded disposition in EVIDENCE-PROVENANCE.md and AUDIT-STATUS.md. The full provenance gate remains open for Sections 5–6 and 16–21. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-12 — Section 16 evidence-provenance validation
+
+Compared revised Section Sixteen with serial Chapter Seventy-Eight and its detailed source-retention disposition. Confirmed the bounded transport-test result and conditional receiving-service acceptance; the blinded/matched culture comparisons and limits on causal and in-vivo inference; the rejection of the continuing treatment course; support by measured need; and the scope of transfer consent and receiving-team responsibility. No manuscript edit was justified. Recorded the bounded disposition in EVIDENCE-PROVENANCE.md and AUDIT-STATUS.md. The full provenance gate remains open for Sections 5–6 and 17–21. No serial, Rowan-owned material, shared specification, or publication state changed.
