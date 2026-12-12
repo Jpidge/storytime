@@ -775,3 +775,8 @@ Compared revised Section Fifteen with serial Chapter Seventy-Seven and its detai
 ## 2026-12-12 — Section 16 evidence-provenance validation
 
 Compared revised Section Sixteen with serial Chapter Seventy-Eight and its detailed source-retention disposition. Confirmed the bounded transport-test result and conditional receiving-service acceptance; the blinded/matched culture comparisons and limits on causal and in-vivo inference; the rejection of the continuing treatment course; support by measured need; and the scope of transfer consent and receiving-team responsibility. No manuscript edit was justified. Recorded the bounded disposition in EVIDENCE-PROVENANCE.md and AUDIT-STATUS.md. The full provenance gate remains open for Sections 5–6 and 17–21. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-12 — Section 17 evidence-provenance validation
+
+Compared revised Section Seventeen with serial Chapter Seventy-Nine, the source-retention ledger, the archived Rowan critique disposition, and the locked shared mechanism. Confirmed the overnight hold, limited exception request and refusal, exact Authority-channel containment scope, continued local operation and clinical responsibility, three distinct municipal responses, authorization-clock checkpoints, and existing transfer consent under revised local-only conditions. No manuscript edit was justified. Recorded the bounded validation in EVIDENCE-PROVENANCE.md and AUDIT-STATUS.md. The full provenance gate remains open for Sections 5–6 and 18–21. No serial, Rowan-owned material, shared specification, or publication state changed.
