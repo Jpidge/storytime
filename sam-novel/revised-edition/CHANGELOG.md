@@ -753,3 +753,10 @@ Validated revised Section Ten against serial Chapter Seventy-Two and its detaile
 
 
 - **Section 12 — conception / Chapter 74:** validated the revised section against the complete serial source and locked mechanism specification v2. Preserved separate contemporaneous consent, bounded non-steering translator operation, complete maternal complement and ordinary paternal germline, and the distinctions among gamete, fertilization, embryo, continued development, transfer, implantation, and pregnancy. Clinical uncertainty, scoped silence, image consent, and tested chamber-support boundaries remain intact. No manuscript correction was justified; the serial and shared specification are unchanged.
+
+
+## 2026-12-12 — Section 13 evidence-provenance validation
+
+- Validated revised Section Thirteen against serial Chapter Seventy-Five and its source-retention disposition. Kept the late-November household visit, December home/Riverside care arrangement, and six-weeks-after-fertilization clinical call distinct.
+- Confirmed the clinical boundaries: the oxygen-uptake response relies on a sustained trend and other readings, not one point; improvement and observed cardiac activity do not establish cause; the expression assay samples supporting-membrane cells, not brain tissue; differing expression at one locus is not two genomes; and collection, local conditions, and handling remain possible explanations pending repeat. The sampled finding is not generalized to all tissues or made causal for the exchange change.
+- No manuscript correction was justified. Recorded the bounded disposition in EVIDENCE-PROVENANCE.md and AUDIT-STATUS.md. The full provenance gate remains open for Sections 5–6 and 14–21; the separate integrated character-knowledge, scene-transition, and agency gates remain open. Serial and Rowan-owned material remain unchanged.
