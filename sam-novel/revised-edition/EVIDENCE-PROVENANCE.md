@@ -42,3 +42,10 @@ A record is evidence of what its source recorded under its own conditions. It is
 - Record any justified manuscript correction in CHANGELOG.md and rerun the relevant continuity check. If no correction is justified, record the bounded disposition without promoting this map to a completed gate.
 
 The separate-book boundary remains in force: this is Sam's edition only. The serial, Rowan's manuscripts/revisions, and the shared specification are not changed by this map.
+
+
+## 2026-12-11 — Section 7 provenance validation (serial Chapters 53–60)
+
+Validated revised Section Seven against the complete serial source chapters 53–60 and their existing retained/consolidated/omitted ledger entries. The section preserves the source and custody chain for Betty's signed statement and its attachment to the completed collection (message number 6824 remains distinct from the message receipt number); the monitor file's inability to assign every retained row to a place; the Startup row's blank watts field versus the first sampled zero; the fitter's timed bench observations versus the monitor's one-minute samples; the old-battery clock comparison's limited scope; and the full-file preservation and onward receipt. The empty-socket test is correctly described as a later controlled display behavior, not a reconstruction of the earlier household event. No provenance class silently supplies another's missing location, time, or authority. The revised section and source chapters agree on the material evidence boundaries; no manuscript correction is justified.
+
+**Disposition:** Section 7 / Chapters 53–60 is validated for the evidence-provenance gate. This is a bounded subsection only; the full claim-by-claim provenance gate remains open for the other mapped sections, especially Sections 5–6, 8–9, 10–16, and 17–20. No serial, Rowan-owned material, shared specification, or publication state changed.
