@@ -811,3 +811,8 @@ Reconciled AUDIT-STATUS.md with the dated evidence-provenance dispositions. Boun
 ## 2026-12-14 — audit work-order reconciliation
 
 Reconciled AUDIT-STATUS.md with the dated provenance dispositions. Sections 5–21 have bounded provenance validations recorded; Sections 1–4 are the next bounded provenance task, followed by residual claim-level traceability. The 84/84 source-retention ledger was not repeated. Whole-book chronology/character-knowledge, mechanism, consent/clinical-boundary, agency, separate-book, and prose gates remain independent and open. Audit documentation only; no manuscript, serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-14 — Section 1 evidence-provenance validation
+
+- Compared revised Section One against serial Chapters 1–7 and their existing scene-retention dispositions. Confirmed the bounded provenance of the anticipatory-attention evidence, installation-parent inference, carrier/custody records, source-versus-vehicle power, stair-lift test limits, original versus amended test-sheet wording, and Sarah’s separate custody and continued-power decisions. No manuscript correction was justified. The bounded result is recorded in EVIDENCE-PROVENANCE.md; Sections 2–4 remain next. The 84/84 source-retention ledger was not repeated, and the independent whole-book gates remain open.
