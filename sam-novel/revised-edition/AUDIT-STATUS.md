@@ -653,3 +653,8 @@ The next bounded provenance work is Sections 1–4 against their mapped serial s
 Rechecked the dated dispositions in EVIDENCE-PROVENANCE.md against this status file and the integrated-read record. The bounded provenance validations for Sections 5–21 were already recorded. The December 14 entries now also close the bounded provenance subsections for Section 1 (serial Chapters 1–7) and Section 2 (serial Chapters 8–12). Sections 3–4 are the next bounded provenance task; after those checks, complete residual claim-level traceability across all 21 sections. Do not repeat completed bounded validations or rebuild the 84/84 source-retention ledger.
 
 The integrated chronology/elapsed-time/scene-transition/character-knowledge gate remains independently open: the December 10–11 checkpoints cover specific boundaries and the dated-event pass, but do not certify every character-knowledge transition across the whole book. The locked-mechanism, consent/clinical-boundary, complete agency, separate-book, and prose gates also remain open. No manuscript correction or critique handoff is implied by this reconciliation. The shared mechanism specification and Rowan-owned material remain untouched.
+
+
+## 2026-12-14 — bounded provenance work-order reconciliation
+
+Recorded the bounded provenance validations for Sections 3–4 against serial Chapters 14–21 and 22–32, respectively, alongside the existing Section 1–2 and 5–21 dispositions. All 21 sections now have bounded provenance entries. This does not close residual claim-level traceability or the independent integrated gates. The completed 84/84 source-retention ledger was not repeated. No manuscript, serial, Rowan-owned material, shared specification, or publication state changed.
