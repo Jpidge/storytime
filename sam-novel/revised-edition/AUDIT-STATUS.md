@@ -658,3 +658,10 @@ The integrated chronology/elapsed-time/scene-transition/character-knowledge gate
 ## 2026-12-14 — bounded provenance work-order reconciliation
 
 Recorded the bounded provenance validations for Sections 3–4 against serial Chapters 14–21 and 22–32, respectively, alongside the existing Section 1–2 and 5–21 dispositions. All 21 sections now have bounded provenance entries. This does not close residual claim-level traceability or the independent integrated gates. The completed 84/84 source-retention ledger was not repeated. No manuscript, serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-14 — integrated-audit work-order reconciliation
+
+Reconciled the work order against the dated entries in EVIDENCE-PROVENANCE.md and CHANGELOG.md. Bounded evidence-provenance validations are now recorded for all 21 revised sections, including Sections 1–4 (December 14) and Sections 5–6 (December 12). The 84/84 source-retention ledger remains complete and was not rebuilt. This closes the bounded section-level provenance work order only; residual claim-level traceability across the full 21-section manuscript remains open and must be tracked separately from the completed bounded checks.
+
+The next active phase is the integrated dated-event, elapsed-time, scene-transition, and character-knowledge reconciliation across all 21 sections, using INTEGRATED-READ-2026-12-06.md as the baseline and incorporating its December 10–11 checkpoints. Reconcile the remaining boundaries and the recorded compressed/omitted beats without restoring source material automatically. The locked-mechanism, consent/clinical-boundary, complete-agency, separate-book-integrity, and final-prose gates remain independently open. The edition is not ready for Rowan's book-level critique; do not open a partial PR. No serial, Rowan-owned manuscript, shared specification, or publication state is changed by this status correction.
