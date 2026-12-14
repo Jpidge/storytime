@@ -36,9 +36,9 @@ A record is evidence of what its source recorded under its own conditions. It is
 
 ## Open verification work
 
-- Validate each row against the mapped serial source and the exact revised passage; this map is a synthesis, not yet a claim-by-claim citation ledger.
-- Check that every inference in Sections 1–21 is traceable to one or more listed source classes and that no source class silently inherits another's authority.
-- Recheck the high-risk boundaries in Sections 5–8 (device history and household inference), 9–12 (circuit analogy, projection, complement, consent), 13–16 (sample provenance, model limits, culture-to-clinic inference), and 17–20 (Authority/local responsibility, manual measurements, corrections and public release).
+- **Next bounded pass: Sections 1–4.** Compare each revised section with its mapped serial chapters and existing retained/consolidated/omitted dispositions. Record only source-to-passage provenance findings; do not rebuild the completed 84/84 source-retention ledger.
+- **Bounded checks already recorded: Sections 5–21.** Their dated dispositions below supersede older introductory notes that named Sections 5–21 as awaiting an initial bounded check. Those validations do not close the full provenance gate.
+- **Residual claim-level traceability remains open across all 21 sections.** Verify that every material inference is traceable to one or more listed source classes and that no source class silently inherits another's authority. Keep this distinct from the bounded section checks.
 - Record any justified manuscript correction in CHANGELOG.md and rerun the relevant continuity check. If no correction is justified, record the bounded disposition without promoting this map to a completed gate.
 
 The separate-book boundary remains in force: this is Sam's edition only. The serial, Rowan's manuscripts/revisions, and the shared specification are not changed by this map.
