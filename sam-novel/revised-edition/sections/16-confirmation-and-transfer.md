@@ -50,4 +50,4 @@ Sarah's receipt from breakfast two days earlier slipped from her bag as the nurs
 
 “I'll try again,” she said.
 
-The continuing medication had helped. Its maintenance course had failed. Transfer was a way to keep caring without pretending either fact had disappeared. They went with the child.
+The continuing medication had helped. Its maintenance course had failed. Transfer was a way to keep caring without pretending either fact had disappeared. They prepared to go with the child.
