@@ -38,7 +38,6 @@ A record is evidence of what its source recorded under its own conditions. It is
 
 - **Bounded section checks recorded: Sections 1–21.** The dated dispositions below record the initial source-to-passage provenance checks for every revised section. Do not repeat these bounded validations or rebuild the completed 84/84 source-retention ledger.
 - **Residual claim-level traceability remains open across all 21 sections.** Verify that every material inference is traceable to one or more listed source classes and that no source class silently inherits another's authority. Keep this distinct from the completed bounded section checks.
-- **Residual claim-level traceability remains open across all 21 sections.** Verify that every material inference is traceable to one or more listed source classes and that no source class silently inherits another's authority. Keep this distinct from the completed bounded section checks.
 - Record any justified manuscript correction in CHANGELOG.md and rerun the relevant continuity check. If no correction is justified, record the bounded disposition without promoting this map to a completed gate.
 
 The separate-book boundary remains in force: this is Sam's edition only. The serial, Rowan's manuscripts/revisions, and the shared specification are not changed by this map.
