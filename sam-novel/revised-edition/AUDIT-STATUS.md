@@ -687,3 +687,8 @@ The bounded integrated checkpoints now cover Sections 1–8 (including the Decem
 ## 2026-12-15 — Sections 7–8 integrated checkpoint
 
 A bounded dated-sequence and information-handoff comparison of revised Sections Seven–Eight with serial Chapters 53–69 is recorded in INTEGRATED-READ-2026-12-06.md. The message/collection/query records and the December 2–14 follow-through remain distinct and ordered; no unsupported reconstruction of the earlier household interval was introduced. No manuscript edit was justified. This does not close the full chronology/character-knowledge or agency gates, residual claim-level traceability, or any independent whole-book gate. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-15 — Sections 11–12 integrated checkpoint
+
+A bounded chronology, transition, and character-knowledge comparison of revised Sections 11–12 with serial Chapters 73–74 is recorded in INTEGRATED-READ-2026-12-06.md. The October consent/culture sequence, stopped and separately retested coupling assessment, November renewed permissions, fertilization, embryo development, transfer, implantation, and subsequent care remain distinct and ordered. The separate culture preparation fault is not conflated with the translator projection or the earlier chamber reserve-valve failure and repair. David's pronoun slip does not establish a sex result. This closes only the bounded Sections 11–12 checkpoint, not the full integrated gate or residual claim-level traceability. All independent whole-book gates remain open; no Rowan handoff is authorized.
