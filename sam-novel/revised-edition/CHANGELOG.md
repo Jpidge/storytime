@@ -831,3 +831,8 @@ Compared revised Section Three with serial Chapters 14–21 and revised Section 
 ## 2026-12-14 — integrated-audit work-order reconciliation
 
 Updated AUDIT-STATUS.md to reflect that bounded evidence-provenance validations are recorded for all 21 revised sections. The bounded section checks are complete; residual claim-level traceability remains open. The next active phase is integrated dated-event, elapsed-time, scene-transition, and character-knowledge reconciliation across the full revision, using INTEGRATED-READ-2026-12-06.md and its December 10–11 checkpoints. Locked-mechanism, consent/clinical-boundary, complete-agency, separate-book-integrity, and final-prose gates remain independent and open. No manuscript correction, serial change, Rowan-owned change, shared-specification change, or publication action is implied.
+
+
+## 2026-12-15 — Sections 3–4 integrated chronology and knowledge checkpoint
+
+Compared revised Sections Three and Four with serial Chapters 22–32 and the existing source-retention dispositions. Confirmed the phone-contact/visit transition, the access question's deliberate carry-forward, and the limits of Sarah's, Bill's, the installer's, Betty's, Anne's, and David's knowledge and agency. The system's “complete” status remains distinct from witnessed physical completion; the visit, equipment, box, and site references remain separate. No manuscript correction was justified. Recorded the bounded checkpoint in INTEGRATED-READ-2026-12-06.md and AUDIT-STATUS.md. The full integrated chronology/character-knowledge gate and residual claim-level traceability remain open; independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
