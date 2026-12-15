@@ -841,3 +841,8 @@ Compared revised Sections Three and Four with serial Chapters 22–32 and the ex
 ## 2026-12-15 — Sections 5–6 integrated chronology and knowledge check
 
 - Compared revised Sections Five and Six with serial Chapters 33–52 and the existing source-retention dispositions. The visit/collection sequence and dated depot follow-up through the December 1 signed household account remain consistent; no unsupported year was inferred. Betty's memory, the 6:14 monitor sample, Bill's different-model tests, the Startup flag, battery test, and later controlled clock comparison remain separate evidence with explicit limits. The narrative compression/reordering does not establish a dated-event contradiction. The source-ledger omissions/compressions (printer misfeed/reprint, blank sheet, envelope arithmetic, and small domestic handling beats) remain candidates for the later agency/prose pass, not automatic restoration. No revised-manuscript correction was justified. Bounded checkpoint recorded in INTEGRATED-READ-2026-12-06.md; full integrated gate and residual claim-level traceability remain open. Serial and Rowan-owned material unchanged.
+
+
+## 2026-12-15 — Sections 7–8 integrated checkpoint
+
+Recorded a bounded dated-sequence and information-handoff check against serial Chapters 53–69. No revised-manuscript correction was justified. The full integrated chronology/character-knowledge gate, residual claim-level traceability, and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
