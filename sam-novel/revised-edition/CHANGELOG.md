@@ -856,3 +856,8 @@ Compared revised Sections Eleven and Twelve with serial Chapters Seventy-Three a
 ## 2026-12-15 — Section 16 transfer-transition clarification
 
 Compared revised Section 16 with serial Chapter 78 and the opening of Chapter 79. The source sequence records a transfer decision and prepared transport unit, followed by a hold on departure while the Authority exception is reviewed. Clarified the revised section's final sentence to make preparation explicit and avoid implying that physical departure preceded the Chapter 79 hold. No other change was justified. This is a bounded chronology/knowledge correction, not closure of the full integrated audit or any independent whole-book gate. Serial and Rowan-owned material remain untouched.
+
+
+## 2026-12-15 — Sections 11–12 locked-mechanism conformity check
+
+Compared the conception and immediately preceding consent/coupling material against the locked shared specification. The bounded mechanism, germline, reciprocal-history, genome, uncertainty, and consent-stage distinctions remain intact; no manuscript correction was justified. Recorded the result in the integrated-read and audit-status files. The whole-book mechanism and consent/clinical-boundary gates remain open; no Rowan handoff or manuscript/publication change was made.
