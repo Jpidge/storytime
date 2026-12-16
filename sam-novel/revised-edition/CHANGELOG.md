@@ -861,3 +861,8 @@ Compared revised Section 16 with serial Chapter 78 and the opening of Chapter 79
 ## 2026-12-15 — Sections 11–12 locked-mechanism conformity check
 
 Compared the conception and immediately preceding consent/coupling material against the locked shared specification. The bounded mechanism, germline, reciprocal-history, genome, uncertainty, and consent-stage distinctions remain intact; no manuscript correction was justified. Recorded the result in the integrated-read and audit-status files. The whole-book mechanism and consent/clinical-boundary gates remain open; no Rowan handoff or manuscript/publication change was made.
+
+
+## 2026-12-15 — Sections 8–9 integrated transition checkpoint
+
+Compared revised Sections Eight–Nine with serial Chapters 69–70 and their source-retention dispositions. The December 10 correction follow-through, December 14 laboratory-return decision, and December 16 bench session remain sequential. The installation evidence, deliberately limited circuit test, inspector's voluntary participation, and Sarah's separate research-consent boundary remain distinct. No chronology/knowledge contradiction or manuscript correction was justified. Recorded this bounded checkpoint in the integrated-read and audit-status files; the full chronology, residual claim-level traceability, and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
