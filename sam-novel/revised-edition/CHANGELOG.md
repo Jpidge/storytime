@@ -889,3 +889,8 @@ Compared revised Section Twenty with serial Chapters Eighty-Two and Eighty-Three
 ## 2026-12-16 — Section 4–5 opening transition checkpoint
 
 Compared the revised Section Four ending and Section Five opening with the serial Chapter 32–33 handoff and the revised architecture. The site/reference discrepancy remains unresolved at the transition; Betty's access needs and choices remain active, and the new replacement reference is not treated as an answer. The domestic bag/keys scene does not replace or resolve the access investigation. No chronology/knowledge contradiction or manuscript correction was justified. Recorded this bounded transition only; the full integrated chronology and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-16 — Sections 6–7 integrated handoff checkpoint
+
+Compared revised Sections Six–Seven with serial Chapters Fifty-One–Sixty. Confirmed the dated account/visit/equipment-query sequence, the December 4–8 controlled-test progression, the distinction between blank Startup fields and logged zeroes, and Betty's continued authorship and control of the record. No manuscript correction was justified. Recorded the bounded result in the integrated-read and audit-status files; full-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
