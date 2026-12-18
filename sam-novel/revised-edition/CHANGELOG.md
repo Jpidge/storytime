@@ -110,3 +110,8 @@ Recorded the bounded residual claim-level comparison of revised Section Nineteen
 ## 2026-12-18 — Sections 20–21 residual audit checkpoints
 
 Recorded the bounded residual claim-level comparisons for revised Section Twenty against serial Chapters 82–83 and Section Twenty-One against serial Chapter 84, including the archived Rowan critique/dispositions and locked mechanism v2, in AUDIT-STATUS.md, EVIDENCE-PROVENANCE.md, and INTEGRATED-READ-2026-12-06.md. The checks preserve the local-care/delivery sequence, consent and record boundaries, public-release/access incident, independent supporting characters, and the finite domestic ending. The Chapter 84 critique's name, door-ambiguity, and repeated-thesis points are addressed in the revised section. No manuscript correction was justified. Residual claim-level comparisons now cover 21/21 sections; whole-book reconciliation and independent mechanism, consent/clinical-boundary, complete-agency, separate-book, and final-prose gates remain open. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated.
+
+
+## 2026-12-18 — Whole-book chronology spine correction
+
+Restored Section Fifteen's source-supported late-May / nearly-seven-months-since-the-November-conception anchor, which was explicit in serial Chapter 77 but had been compressed out of the revised opening. Recorded the targeted cross-section weekday, reproductive, and temporary-authorization clock reconciliation in AUDIT-STATUS.md, EVIDENCE-PROVENANCE.md, and INTEGRATED-READ-2026-12-06.md. The full chronology/character-knowledge gate remains open; no serial or Rowan-owned material changed.
