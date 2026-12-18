@@ -88,3 +88,8 @@ Compared the complete revised Section Fourteen, “A Model Misses Its Target,”
 The revised section compresses repeated procedural explanation while retaining the material evidence sequence, clinical boundary, and domestic/agency beats specified for this section. Its January–April progression and fourth-month care status are compatible with the source sequence. No unsupported cross-system transfer, causal conclusion, safety guarantee, consent substitution, or manuscript correction was justified in this bounded checkpoint.
 
 This closes only the bounded Section Fourteen claim cluster. Residual traceability in Sections 15–21, integrated 21-section chronology/elapsed-time/character-knowledge reconciliation, and independent mechanism, consent/clinical-boundary, complete-agency, separate-book, and final-prose gates remain open. The 84/84 source-retention dispositions and 21 bounded provenance validations remain complete and were not repeated. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## Section 15 — The Cost of Correction
+
+Complete revised section; bounded residual claim-level comparison against serial Chapter 77 and locked mechanism v2 recorded 2026-12-18. Acute benefit and continuing adaptive harm remain distinct; matched culture findings are bounded by independent input, viability, cell-count, imaging, washout, vehicle, and replication limits. The pregnancy stop condition follows measured exchange loss with independent confirmation; support continues. Consent, Authority clearance, capacity estimate, temporary extension, and receiving assessment remain separate. No manuscript correction was justified. Next: Section 16. Whole-book reconciliation and independent gates remain open.
