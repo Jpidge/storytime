@@ -97,3 +97,7 @@ Recorded the bounded residual claim-level comparison of revised Section Sixteen 
 ## 2026-12-18 — Section 17 audit checkpoint
 
 Recorded the bounded residual claim-level comparison of revised Section Seventeen against serial Chapter 79, revised architecture v1, the archived Rowan critique/disposition, and locked mechanism v2 in EVIDENCE-PROVENANCE.md, INTEGRATED-READ-2026-12-06.md, and AUDIT-STATUS.md. The review covers the existing transfer consent under revised local-only conditions, the Authority certification/containment boundary, distinct municipal-system responses, the authorization clock, local clinical responsibility, and the separate transfer decisions. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 18 — The Manual Route.
+
+## 2026-12-18 — Section 18 audit checkpoint
+
+Recorded the bounded residual claim-level comparison of revised Section Eighteen against serial Chapter 80, revised architecture v1, the archived Rowan critique/disposition, and locked mechanism v2 in EVIDENCE-PROVENANCE.md, INTEGRATED-READ-2026-12-06.md, and AUDIT-STATUS.md. The review covers the limited-report support interface, classifier/measurement distinction, manual handovers, chronology, existing-consent boundary, and the disclosure handoff. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 19 — Receiving Care.
