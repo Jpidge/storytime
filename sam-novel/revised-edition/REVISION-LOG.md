@@ -100,3 +100,9 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 - In “The Site and the People at It,” clarified the distinction between Bill’s 2:00 test start and the tablet photograph’s 2:03 timestamp; identified the separate dash image as Helen’s screen and stated that neither photograph records Bill’s spoken account.
 - Restored the name/job-number read-back and Bill’s after-two availability in the visit-sheet request. Kept South Gate and Pier Six named but unresolved, and did not treat availability as a confirmed appointment.
 - This is a source-supported clarification in the separate full-book edition only. The serial and Rowan’s books remain untouched. Detailed source accounting is in SOURCE-RETENTION-LEDGER.md.
+
+
+## 2026-12-18 — Section Fifteen chronology clarification
+
+- Restored the source-supported late-May anchor and “nearly seven months since the morning David burnt the toast” elapsed-time context at the opening of revised Section Fifteen. Serial Chapter 77 supplies this date/interval; revised Section Twelve places the toast/conception decision in the first week of November.
+- This is a continuity clarification only. It does not alter the treatment evidence, clinical decision, transfer clock, or delivery outcome. The serial remains unchanged.
