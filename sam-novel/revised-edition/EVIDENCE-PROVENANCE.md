@@ -212,3 +212,8 @@ Compared revised Section Twenty, “Delivery and the Cost of the Record,” with
 - Section Twenty-One's twenty-month interval agrees with the source's finite later scene. The revised scene closes Rowan's Chapter 84 critique points: the parents have chosen a name but keep it outside the record; the child clarifies that she wants the door a little open; the morning sentence names the door rather than leaving an ambiguous pronoun; and the second explicit thesis statement is removed while the concrete morning image remains. The cup, stone, bridge, and door remain ordinary objects/preferences, not evidence of a specified inherited trait.
 
 The comparison supports the retained source sequence and the locked mechanism's no-memory/no-specification/no-steering boundaries. No manuscript correction was justified. This closes the residual claim-level checks for Sections 20 and 21 only; the whole-book reconciliation and independent gates remain open. The source-retention ledger and 21 bounded provenance validations were not repeated.
+
+
+## 2026-12-18 — Section 15 chronology anchor correction
+
+Serial Chapter 77 explicitly places the acute-care sequence in late May, nearly seven months after the morning David burnt the toast; revised Section Twelve places that conception decision in the first week of November. The revised Section Fifteen had retained the March comparison and April reproduction but omitted the late-May temporal anchor. Restored the source-supported sentence at the opening of Section Fifteen. This repairs elapsed-time context without changing the clinical sequence, treatment decision, or outcome. The serial remains untouched.
