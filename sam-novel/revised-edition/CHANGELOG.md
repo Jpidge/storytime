@@ -84,3 +84,8 @@ Compared the complete revised Section Fourteen, “A Model Misses Its Target,”
 The revised section compresses repeated procedural explanation while retaining the material evidence sequence, clinical boundary, and domestic/agency beats specified for this section. Its January–April progression and fourth-month care status are compatible with the source sequence. No unsupported cross-system transfer, causal conclusion, safety guarantee, consent substitution, or manuscript correction was justified in this bounded checkpoint.
 
 This closes only the bounded Section Fourteen claim cluster. Residual traceability in Sections 15–21, integrated 21-section chronology/elapsed-time/character-knowledge reconciliation, and independent mechanism, consent/clinical-boundary, complete-agency, separate-book, and final-prose gates remain open. The 84/84 source-retention dispositions and 21 bounded provenance validations remain complete and were not repeated. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-18 — Section 15 audit checkpoint
+
+Recorded the bounded claim-level audit of the complete Section Fifteen against serial Chapter 77, revised architecture v1, and locked mechanism v2. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 16 — Confirmation and Transfer.
