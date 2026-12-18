@@ -1,5 +1,7 @@
 # Section 15 — The Cost of Correction
 
+It was late May, nearly seven months since the morning David had burnt the toast.
+
 The nurse met Sarah at the door and asked her to leave her coat on. They were moving to the larger treatment room. The chamber had not failed; the living exchange membrane had begun to grow unevenly, consuming more oxygen without passing enough of it on.
 
 The child was being supported. Collins was inside.
