@@ -115,3 +115,8 @@ Recorded the bounded residual claim-level comparisons for revised Section Twenty
 ## 2026-12-18 — Whole-book chronology spine correction
 
 Restored Section Fifteen's source-supported late-May / nearly-seven-months-since-the-November-conception anchor, which was explicit in serial Chapter 77 but had been compressed out of the revised opening. Recorded the targeted cross-section weekday, reproductive, and temporary-authorization clock reconciliation in AUDIT-STATUS.md, EVIDENCE-PROVENANCE.md, and INTEGRATED-READ-2026-12-06.md. The full chronology/character-knowledge gate remains open; no serial or Rowan-owned material changed.
+
+
+## 2026-12-18 — Section Eight closing beat restored
+
+Restored a source-supported closing exchange from serial Chapter 69 to revised Section Eight, preserving Anne's prior practical contribution and Betty's explicit choice. This addresses a specific source-retention/agency omission found during the integrated pass; it does not complete the full character-knowledge or agency audit.
