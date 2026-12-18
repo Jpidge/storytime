@@ -120,3 +120,7 @@ Restored Section Fifteen's source-supported late-May / nearly-seven-months-since
 ## 2026-12-18 — Section Eight closing beat restored
 
 Restored a source-supported closing exchange from serial Chapter 69 to revised Section Eight, preserving Anne's prior practical contribution and Betty's explicit choice. This addresses a specific source-retention/agency omission found during the integrated pass; it does not complete the full character-knowledge or agency audit.
+
+2026-12-18 — Section Nine agency beat restored
+
+Restored the old inspector's closing exchange from serial Chapter 70 in revised Section Nine. The inspector asks what the comparison established and whether Sarah will return; the answer preserves uncertainty and gives it a concrete future point of contact. No other scene, chronology, or mechanism claim changed.
