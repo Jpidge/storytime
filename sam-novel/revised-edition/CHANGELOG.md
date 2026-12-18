@@ -89,3 +89,7 @@ This closes only the bounded Section Fourteen claim cluster. Residual traceabili
 ## 2026-12-18 — Section 15 audit checkpoint
 
 Recorded the bounded claim-level audit of the complete Section Fifteen against serial Chapter 77, revised architecture v1, and locked mechanism v2. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 16 — Confirmation and Transfer.
+
+## 2026-12-18 — Section 16 audit checkpoint
+
+Recorded the bounded residual claim-level comparison of revised Section Sixteen against serial Chapter 78, revised architecture v1, and locked mechanism v2 in EVIDENCE-PROVENANCE.md, INTEGRATED-READ-2026-12-06.md, and AUDIT-STATUS.md. The review covers the independent coded comparison and second reversible intervention, limits on causal/in-vivo inference, clinical rejection of the continuing profile, bounded receiving/transport route, chronology, separate parental transfer decisions, and Sarah's limited handover consent. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 17 — The Authority Boundary.
