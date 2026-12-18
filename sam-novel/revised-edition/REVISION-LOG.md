@@ -106,3 +106,8 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 
 - Restored the source-supported late-May anchor and “nearly seven months since the morning David burnt the toast” elapsed-time context at the opening of revised Section Fifteen. Serial Chapter 77 supplies this date/interval; revised Section Twelve places the toast/conception decision in the first week of November.
 - This is a continuity clarification only. It does not alter the treatment evidence, clinical decision, transfer clock, or delivery outcome. The serial remains unchanged.
+
+
+## 2026-12-18 — Section Eight source-retention correction
+
+Restored the serial Chapter 69 closing kitchen exchange in revised Section Eight. The compressed summary had omitted Anne's prior practical action and Betty's explicit choice to reclaim her table. No other Section Eight event or institutional outcome changed. The full character-knowledge and agency reviews remain open.
