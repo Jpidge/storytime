@@ -92,6 +92,28 @@ She wanted to work with him. She did not want every question to end with a way t
 
 She told him she had liked him before he helped her: when he asked for the ordinary records, and then asked for everything that did not fit the explanation she wanted. She had learned to like him more particularly—the signature he regretted, the promises he made too quickly, the way he could cross out a claim while still wanting it to be true. He admitted that he had nearly let eagerness carry the test past what it showed. She wanted to walk by the water on Saturday, not to check anything. He could drive. She also wanted to sleep late at his place the next morning. He reached across the table, leaving his hand short of hers. She took it.
 
+At six they put the bench back as they had found it. Sarah left the new question in her own research account. The inspection records stayed in the lab’s agreed storage, separate from their circuit tests. She had sent the calibration request, but she did not leave its window open.
+
+By the door the inspector asked whether the work was finished.
+
+“For today,” she said.
+
+“Did you find it?”
+
+“We found two ways to get something that looks the same.”
+
+“Which one happened?”
+
+“We don’t know.”
+
+The inspector considered that.
+
+“Are you coming back?”
+
+“Friday afternoon.”
+
+It moved clear of the doorway. David held the outer door when Joan released the lock.
+
 On Saturday he took the wrong road to the water. Sarah waited until they had passed the same closed timber yard twice.
 
 “Is this part of the walk?”
