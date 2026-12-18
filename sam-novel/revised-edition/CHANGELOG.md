@@ -101,3 +101,7 @@ Recorded the bounded residual claim-level comparison of revised Section Seventee
 ## 2026-12-18 — Section 18 audit checkpoint
 
 Recorded the bounded residual claim-level comparison of revised Section Eighteen against serial Chapter 80, revised architecture v1, the archived Rowan critique/disposition, and locked mechanism v2 in EVIDENCE-PROVENANCE.md, INTEGRATED-READ-2026-12-06.md, and AUDIT-STATUS.md. The review covers the limited-report support interface, classifier/measurement distinction, manual handovers, chronology, existing-consent boundary, and the disclosure handoff. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 19 — Receiving Care.
+
+## 2026-12-18 — Section 19 audit checkpoint
+
+Recorded the bounded residual claim-level comparison of revised Section Nineteen against serial Chapter 81, revised architecture v1, the archived Rowan critique/disposition, and locked mechanism v2 in EVIDENCE-PROVENANCE.md, INTEGRATED-READ-2026-12-06.md, and AUDIT-STATUS.md. The review covers measured receiving care, transfer authorization versus containment, Sarah's decision-maker status, public-release scope and exclusions, delivery-room location and diversion contingency, the completed profile-governed phase, and notice sequencing. No manuscript correction was justified. The 84/84 source-retention dispositions and 21 bounded provenance validations were not repeated. Next: Section 20 — Delivery and the Cost of the Record.
