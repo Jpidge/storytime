@@ -111,3 +111,8 @@ Status: in progress. This branch is the separate full-book edition; the 84-chapt
 ## 2026-12-18 — Section Eight source-retention correction
 
 Restored the serial Chapter 69 closing kitchen exchange in revised Section Eight. The compressed summary had omitted Anne's prior practical action and Betty's explicit choice to reclaim her table. No other Section Eight event or institutional outcome changed. The full character-knowledge and agency reviews remain open.
+
+
+## 2026-12-18 — Opening-movement character-knowledge pass
+
+Completed a bounded integrated read of revised Sections One through Seven against revised architecture v1 and the existing source/provenance dispositions. The old inspector's carrier statement remains distinct from the physical record; the clean inspector's new knowledge follows the recorded cross-system call and is bounded by the subsequent hold. Sarah's interpretations, David's technical inferences, Anne's choices, and the inspector's own expressed wishes remain attributable to their respective sources and decisions. The South Gate sequence preserves Betty's firsthand knowledge, Bill's account, Helen's system access, and the installer's records as separate evidence. The monitor sample, bench observations, visits record, and Betty's memory remain distinct. No definite knowledge contradiction or unsupported transfer was established in this slice; no manuscript correction was justified. The integrated pass continues with Sections Eight through Twenty-One. Full-book mechanism, clinical/consent, agency, separate-book, and final-prose gates remain open.
