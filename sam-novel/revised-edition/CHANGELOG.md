@@ -124,3 +124,8 @@ Restored a source-supported closing exchange from serial Chapter 69 to revised S
 2026-12-18 — Section Nine agency beat restored
 
 Restored the old inspector's closing exchange from serial Chapter 70 in revised Section Nine. The inspector asks what the comparison established and whether Sarah will return; the answer preserves uncertainty and gives it a concrete future point of contact. No other scene, chronology, or mechanism claim changed.
+
+
+## 2026-12-18 — Opening-movement character-knowledge checkpoint
+
+Recorded a bounded integrated read of revised Sections One through Seven. The opening movement's machine-knowledge changes remain tied to the recorded contact; human knowledge, custody, consent, and evidentiary sources remain distinct; Betty's firsthand account and the monitor/bench/visits records are not collapsed. No definite contradiction or unsupported knowledge transfer was established in this slice. Sections Eight through Twenty-One and the full-book gates remain open. No manuscript text or serial post changed.
