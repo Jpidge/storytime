@@ -136,3 +136,8 @@ Recorded a bounded integrated read of revised Sections One through Seven. The op
 Completed and recorded the whole-book separate-book integrity gate. Compared Sam's revised edition with Rowan's two revised-edition architectures and assessments, using the governing separation ruling as the boundary. No unauthorized transfer of names, settings, institutions, plot machinery, set pieces, or twists was found; the shared premise, philosophy, and locked mechanism remain the permitted common layer. Historical swap/proposal artifacts remain archival only.
 
 Also completed a first-pass text-integrity screen across all 21 revised sections (36,207 words): no placeholders, duplicated paragraphs, double-space artifacts, or accidental repeated-word errors were found. The single “had had” match is grammatical. This screening does not close the final prose gate; a manual editorial pass for cadence, repetition, transitions, and sentence-level precision remains.
+
+
+## 2026-12-21 — Section Four formatting cleanup
+
+During the continuing final prose read, removed one accidental extra blank line between paragraphs in revised Section Four. No wording, scene order, evidence, or story content changed. The final editorial gate remains open; this local formatting correction does not certify the full-manuscript cadence, repetition, transition, or sentence-level pass.
