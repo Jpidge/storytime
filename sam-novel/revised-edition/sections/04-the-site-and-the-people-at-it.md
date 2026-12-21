@@ -22,8 +22,6 @@ At two, the installer fitted the new reader and used the marked blank. Its light
 
 The tablet supplied another discrepancy. The new line carried the site name Pier Six. The gatehouse book said South Gate. The number was valid in the system, but it identified a different place. Sarah photographed the screen with the marked card beside it and asked the installer to put the old reader back. He did so. Betty tested her card once more and got the familiar click.
 
-
-
 The installer put the screws back and started the old reader again. Betty held her card flat to it. The click came; this time the door opened far enough for her to put a foot through. The old reader sent nothing to the tablet. It had proved that her card still admitted her, not what the replacement test had recorded.
 
 Sarah enlarged the photograph and read the line to Helen. The installer said the test line came from the reader, while the site name came from the job. When he opened the job, Pier Six remained above an empty signature space. Bill would not sign a statement that said only he had been there without saying where. The installer saved the visit unfinished, removed the selected phrase “door released,” and entered the observed distinction: the card had given a green indication, but the latch had not lifted. Sarah asked him to include both Pier Six and South Gate. He read the note back to Bill before saving it. Sarah wrote down the job number, though the installer could only say it ought to remain the same if the name changed.
