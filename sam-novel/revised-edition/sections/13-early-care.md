@@ -14,6 +14,22 @@ It was the last Sunday in November. They had waited through another week of deve
 
 Betty had not made the news everybody's business. She asked whether Sarah had told Anne. Not yet, Sarah said. Then ring her, Betty advised, but do not tell her I said.
 
+Sarah called Anne from the bus stop. Anne answered over the sound of a kettle.
+
+“Betty told you?” Sarah asked.
+
+“No. She asked whether I had heard from you. I said I hadn't.”
+
+“I'm pregnant.”
+
+There was a pause, then Anne asked, “Do you want me to be pleased, or careful?”
+
+“Both. But not careful instead of pleased.”
+
+“I can do both.”
+
+Sarah watched the bus turn at the far end of the street. Anne asked whether she wanted a visit. Sarah said yes, but not a rota and not a report to bring back. Anne said she could come for tea on Sunday and leave when Sarah wanted her to. Sarah told her that was exactly what she wanted. They arranged a time, then talked about the kettle.
+
 Sarah showed her the latest image. She had put two scans beside each other at the same magnification and learned the clinical description so thoroughly she could hear it while nobody spoke. Betty moved the phone nearer, then farther away.
 
 “Which way up?”
