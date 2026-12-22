@@ -183,3 +183,8 @@ Tightened repeated reader-check and reference-handling beats. Kept the wet-card 
 ## 2026-12-22 — Section Four source-supported agency and access clarification
 
 Restored Betty's route-based recognition of Sarah and her independent line, and made Sarah's request to retain the old reader arrangement until their return explicit. The old-card/old-reader baseline and the failed replacement-reader result remain distinct. No source event or evidence boundary changed.
+
+
+## 2026-12-22 — Section Eight structural reordering and compression
+
+Reordered the closing movement so Sarah's bounded return to laboratory work and the inspector's negotiated arrangement precede Betty's domestic coda. Tightened repeated administrative handoffs while preserving the source distinctions and Betty's control of her account. The section now ends on Betty reclaiming her table and leaving independently. Broader whole-book revision remains in progress; no serial or Rowan-owned material changed.
