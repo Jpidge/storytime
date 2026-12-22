@@ -6,7 +6,7 @@ The corridor was empty. The charging lead crossed the floor without touching a c
 
 “The one that was in me,” the inspector said.
 
-Joan checked the handover record. Its factory board remained installed. The loose carrier was at Pier Six with the clean replacement. The inspector could say that something had been removed, but could not identify what it remembered being removed.
+Joan checked the handover record. The inspector's own factory board remained installed. The loose calibration carrier was still in its transport bag at Pier Six, beside the clean replacement; it was not the board fitted inside that machine. The inspector could report that a carrier had once been inside it, but it could not identify the loose component by serial number or establish when it had been removed.
 
 Joan wrote the distinction down and left the name of the person supervising North Assessment blank.
 
