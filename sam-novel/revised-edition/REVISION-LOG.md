@@ -191,3 +191,8 @@ Compressed repeated reader checks and late reference-handling narration while re
 ## 2026-12-22 — Section Four source-supported agency and access clarification
 
 Restored Betty's route-based recognition of Sarah and her line, “You came the way the bus goes,” from the source record. Also restored Sarah's explicit request that the old reader arrangement remain in place until they returned, after the old-card/old-reader baseline was physically demonstrated. These details strengthen Betty's independent perception and make the temporary access safeguard explicit without changing the unresolved replacement-reader result or either site identifier. This is a bounded source-supported correction; the wider structural integration, middle-section pacing, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
+
+
+## 2026-12-22 — Section Eight structural reordering and compression
+
+Moved Sarah's laboratory-access and inspector-arrangement sequence ahead of Betty's domestic return, so the section now closes on Betty reclaiming her table and leaving on her own. Compressed repeated query/record handoffs while retaining the separate equipment, visit, and site references; the controlled wall-meter/monitor comparison and its limits; the correction's onward acknowledgment; Sarah's distinct Authority and employer restrictions; the one-month room agreement and its cost; and the inspector's bounded choice. No protected Section 21 material, mechanism claim, serial text, or Rowan-owned material changed. This is a local structural and prose revision; the larger middle-section integration, character, institutional, chronology, and independent whole-book gates remain open. The manuscript is not ready for Rowan's critique.
