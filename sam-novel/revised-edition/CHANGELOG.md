@@ -178,3 +178,8 @@ Consolidated repeated visit-sheet and reference handoffs while retaining the sit
 ## 2026-12-22 — Section Four compression, pass 3
 
 Tightened repeated reader-check and reference-handling beats. Kept the wet-card false negative, restored old-reader test, failed replacement release, distinct site identifiers, timing discrepancy, incomplete signature, missing kit card, and Betty's direct confirmation. No source event or evidence distinction was removed.
+
+
+## 2026-12-22 — Section Four source-supported agency and access clarification
+
+Restored Betty's route-based recognition of Sarah and her independent line, and made Sarah's request to retain the old reader arrangement until their return explicit. The old-card/old-reader baseline and the failed replacement-reader result remain distinct. No source event or evidence boundary changed.
