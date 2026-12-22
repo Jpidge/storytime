@@ -158,3 +158,7 @@ Compressed the repeated replacement-reader and attachment sequence while retaini
 ## 2026-12-22 — Section Four follow-up compression
 
 Compressed the late attachment/reference follow-up into one continuous sequence. Preserved the complete timed visit sheet, the missing kit card, Betty's direct confirmation of her own card, the distinct Pier Six and South Gate identifiers, and Sarah's decision to keep references separate. Removed repeated handoffs and restatements that did not change the evidence or Betty's choice. This is a bounded manuscript edit; the wider Sections 4–8 compression, structural integration, character, mechanism, institutional, chronology, and independent prose gates remain open.
+
+## 2026-12-22 — Section Five compression pass
+
+Compressed the repeated dispatch-reference and collection-routing sequence while preserving the separate visit, replacement, and depot references; the wrong return address and plate-number correction; the hold/release dependency; the assigned disconnection; and the Thursday collection evidence. Betty's own call to the depot, her control of the read-back, and her request for the log remain on-page. The final zero is explicitly limited to the moment of disconnection and is not used to reconstruct the earlier household reading. This is a bounded compression pass; the larger Sections 4–8 structural integration, remaining repetition, agency, institutional, mechanism, chronology, and independent final-prose gates remain open.
