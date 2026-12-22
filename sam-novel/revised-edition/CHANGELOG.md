@@ -168,3 +168,8 @@ Removed a repeated audit-style summary from the closing paragraphs. The underlyi
 ## 2026-12-22 — Section Eight coda compression
 
 Removed a repeated summary of the correction, Sarah's work access, and the inspector's arrangement. Those outcomes remain in the scenes themselves; the section now ends on the inspector's and Sarah's concrete negotiated arrangement. No underlying events or decisions changed.
+
+
+## 2026-12-22 — Section Four follow-up compression
+
+Consolidated repeated visit-sheet and reference handoffs while retaining the site mismatch, incomplete signature, missing kit card, and Betty's direct card confirmation. The bounded edit reduces repeated administration without treating a completed status as proof of successful access. The broader structural and integrated revision remains open.
