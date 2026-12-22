@@ -162,3 +162,7 @@ Compressed the late attachment/reference follow-up into one continuous sequence.
 ## 2026-12-22 — Section Five compression pass
 
 Compressed the repeated dispatch-reference and collection-routing sequence while preserving the separate visit, replacement, and depot references; the wrong return address and plate-number correction; the hold/release dependency; the assigned disconnection; and the Thursday collection evidence. Betty's own call to the depot, her control of the read-back, and her request for the log remain on-page. The final zero is explicitly limited to the moment of disconnection and is not used to reconstruct the earlier household reading. This is a bounded compression pass; the larger Sections 4–8 structural integration, remaining repetition, agency, institutional, mechanism, chronology, and independent final-prose gates remain open.
+
+## 2026-12-22 — Section Six coda compression
+
+Removed the repeated end-of-section audit summary from Section Six. The section now ends on Betty keeping her own statement and the original printout separately accessible, allowing the physical choice to carry the distinction already established in the scene. No source claims, readings, dates, or provenance boundaries were changed. The broader Sections 4–8 compression and whole-book revision remain open.
