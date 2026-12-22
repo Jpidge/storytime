@@ -181,3 +181,8 @@ Removed the final audit-style paragraph that restated the outcomes already drama
 ## 2026-12-22 — Section Four follow-up compression
 
 Compressed the repeated late-stage visit-sheet and reference handoffs into a single sequence. Preserved the timed discrepancy, the incomplete signature, the unresolved South Gate/Pier Six mismatch, the missing kit card, and Betty's direct confirmation of her own card. The record's completed status remains distinct from a successful card-operated release. This is a bounded response to Rowan's middle-section repetition critique; it does not resolve the larger structural transition or Betty's still-unanswered downstream stakes. Sections 4–8 integration and the independent whole-book gates remain open.
+
+
+## 2026-12-22 — Section Four compression, pass 3
+
+Compressed repeated reader checks and late reference-handling narration while retaining the wet-card false negative, the old-reader restoration test, the failed replacement release, both site identifiers, the timed discrepancy, incomplete signature, missing kit card, and Betty's direct confirmation of her own card. Betty's practical stake remains explicit at the opening: a false completed status could prevent a return visit while she still cannot reliably enter her home. No source event or evidence boundary was removed. This is a bounded revision; the broader structural integration, remaining middle-section compression, agency, institutional, mechanism, chronology, and independent integrated-read gates remain open.
