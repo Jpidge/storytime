@@ -153,3 +153,8 @@ Added a short transition at the opening of revised Section Four to keep Sarah's 
 ## 2026-12-22 — Section Four compression pass
 
 Compressed the repeated replacement-reader and attachment sequence while retaining the distinct observations: the green indication did not establish card-operated release; the old card still worked on the old reader; Pier Six and South Gate remained separate unresolved site identifiers; and the complete visit sheet preserved the mismatch without explaining it. The change removes repeated handling beats, not evidence or Betty's agency. This is a bounded response to Rowan's repetition and middle-section pacing critique; the wider Sections 4–8 compression and integrated review remain open.
+
+
+## 2026-12-22 — Section Four follow-up compression
+
+Compressed the late attachment/reference follow-up into one continuous sequence. Preserved the complete timed visit sheet, the missing kit card, Betty's direct confirmation of her own card, the distinct Pier Six and South Gate identifiers, and Sarah's decision to keep references separate. Removed repeated handoffs and restatements that did not change the evidence or Betty's choice. This is a bounded manuscript edit; the wider Sections 4–8 compression, structural integration, character, mechanism, institutional, chronology, and independent prose gates remain open.
