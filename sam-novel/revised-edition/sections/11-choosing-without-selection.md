@@ -426,9 +426,9 @@ David put his own permission beside hers.
 
 “I want to begin too.”
 
-They signed.
+They signed the second permission: use of the prepared maternal tissue for conception, subject to a fresh confirmation from each of them on the day any gametes were brought together. It did not authorize a particular gamete, a preferred result, or the clinic to proceed in their absence.
 
-There was no embryo in the room, no announcement to make and nothing to measure differently because their names were now on paper. The permission began the next stage of preparation. It did not erase the separate decision about use, and it did not turn the coupling result into a promise.
+There was no embryo in the room, no announcement to make and nothing to measure differently because their names were now on paper. The permission allowed the clinic to complete the preparation for use. It did not replace the separate, same-day decision to proceed, and it did not turn the coupling result into a promise.
 
 On the way home David asked what she wanted for supper.
 
