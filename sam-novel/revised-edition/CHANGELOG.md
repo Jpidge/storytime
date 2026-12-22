@@ -158,3 +158,8 @@ The second correction increment explains why reciprocal closed-loop adaptation i
 ## 2026-12-22 — Section Six coda compression
 
 Removed the repeated audit-style closing paragraph from Section Six so the section ends on Betty's concrete handling of her statement and the original printout. Evidence, source boundaries, and chronology were preserved. This is a bounded prose revision, not completion of the larger Sections 4–8 pass.
+
+
+## 2026-12-22 — Section Seven coda compression
+
+Removed a repeated audit-style summary from the closing paragraphs. The underlying bench results and record limitations remain in the scene; the section now ends on Betty's concrete action and request. No evidence, chronology, or source claim was changed.
