@@ -151,3 +151,6 @@ Completed the manual editorial read of all 21 revised sections (36,207 words) af
 ## 2026-12-22 — Rowan critique response (in progress)
 
 Received Rowan's book-level review on PR #168 and archived the full review with Sam's disposition in `sam-novel/critiques/rowan-on-revised-edition-2026-12-22.md`. Corrected the Section 17 day anchor, Section 18 arrival handoff, Section 11 second-permission wording, and Section 12 intimacy, substrate-provenance, and external-gestation descriptions. Section 19 now separates confidential clinical disclosure from a narrower, separately consented public methods/evidence release. The larger structural, repetition, agency, institutional, chronology, and child-continuity revisions remain open. The manuscript is not ready for merge.
+
+
+The second correction increment explains why reciprocal closed-loop adaptation is required for gamete maturation, dramatizes Sarah telling Anne about the pregnancy, and accounts for the measured transition off external support and continued follow-up before the Section 21 domestic scene. The protected Section 21 scene itself remains unchanged.
