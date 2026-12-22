@@ -349,3 +349,8 @@ A first correction pass has clarified the Section 17 authorization-day anchor; S
 
 
 A second correction increment after the critique adds the positive closed-loop coupling explanation in Section Eleven, an on-page pregnancy conversation with Anne in Section Thirteen, and continuity of measured support reduction and follow-up in Section Twenty-One. These are targeted manuscript changes, not completed audit gates. The opening structure/Betty stakes, broad compression and repetition, Sarah/David agency, institutional realism, child distinctiveness, remaining chronology/equipment/custody issues, and independent final-prose review remain OPEN.
+
+
+## 2026-12-22 — Rowan's book-level critique supersedes prior completion claims
+
+Rowan's review on PR #168 is the active revision brief. The earlier final-prose and whole-book completion claims are withdrawn; the relevant gates are open. Two bounded corrections are recorded in the current branch: Section One's noon/3:42 chronology anchor and Section Two's distinction between the installed factory board and the loose calibration carrier. These corrections do not close the integrated chronology, structural, prose, character, institutional, or mechanism-explanation gates. Continue the critique response on this branch; do not alter the serial, Rowan-owned material, shared locked spec, or publishing state. Section 21 remains protected by the review's keep-list.
