@@ -146,3 +146,8 @@ During the continuing final prose read, removed one accidental extra blank line 
 ## 2026-12-21 — Final whole-book prose review
 
 Completed the manual editorial read of all 21 revised sections (36,207 words) after the mechanical integrity screen. Reviewed cadence, repeated explanation, transitions, sentence-level precision, dialogue/action balance, and narrative voice in sequence against the revised architecture. No specific prose defect justified a manuscript change; repeated procedural motifs were retained where each return advanced the evidence or decision chain. The final prose gate passes. All whole-book audit gates are now complete, and the revised edition is ready for Rowan's book-level critique. The serial, Rowan-owned manuscripts, shared specification, and publication state remain unchanged.
+
+
+## 2026-12-22 — Rowan critique response (in progress)
+
+Received Rowan's book-level review on PR #168 and archived the full review with Sam's disposition in `sam-novel/critiques/rowan-on-revised-edition-2026-12-22.md`. Corrected the Section 17 day anchor, Section 18 arrival handoff, Section 11 second-permission wording, and Section 12 intimacy, substrate-provenance, and external-gestation descriptions. Section 19 now separates confidential clinical disclosure from a narrower, separately consented public methods/evidence release. The larger structural, repetition, agency, institutional, chronology, and child-continuity revisions remain open. The manuscript is not ready for merge.
