@@ -133,3 +133,13 @@ The full-book gates are reopened. Remaining work includes the opening-to-Betty s
 
 
 A second correction increment adds the positive closed-loop coupling explanation in Section Eleven, puts Sarah's pregnancy conversation with Anne on-page in Section Thirteen, and restores the measured transition off external support plus ongoing follow-up in Section Twenty-One. The Section 21 domestic keep-list scene remains intact. These changes do not close the remaining structural, repetition, agency, institutional, chronology, or final-prose work.
+
+
+## 2026-12-22 — Rowan critique response, pass 2
+
+The first two continuity corrections are now committed on the existing revision branch:
+
+- Section One now explicitly marks Joan's noon assumption as earlier that day, removing the apparent forward/backward chronology jump after the 3:42 waiver.
+- Section Two now distinguishes the inspector's installed factory board from the loose calibration carrier in its transport bag, and limits what the inspector can identify about that component.
+
+These are bounded corrections, not a completed response. The review's larger structural, compression, agency, institutional, mechanism-explanation, and chronology items remain open. Preserve Rowan's keep-list, especially Section 21 in its entirety. The serial on main, Rowan's books, and the locked shared mechanism specification remain untouched. Whole-book prose and continuity gates remain reopened pending a fresh integrated read.
