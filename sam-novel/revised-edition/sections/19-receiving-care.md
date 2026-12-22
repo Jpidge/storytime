@@ -44,39 +44,34 @@ Sarah read the signature line. The form named her as the child’s mother and as
 
 *
 
-The release request had reached the receiving team before the unit arrived. It included Sarah’s longitudinal observations and first-person account, the methods, and David’s analysis under his own name.
+The receiving clinician asked for the full research record behind the independent measurements. Sarah expected that request to mean the public docket. The clinician corrected her: the care team needed the underlying methods, limits, and relevant observations in the confidential clinical record so it could treat the child. Public release was a separate research decision. It was not a condition of care, transfer, or review.
 
-The clinician placed the public-record notice before them. The review docket was public. Once lodged, copies could be made; the material could not be called private again.
+The clinician showed them the two routes. The clinical team could receive the relevant material under its ordinary confidentiality duties, with the child's medical record kept separate from Sarah's first-person account and from David's analysis. A public research filing could be considered later, after the acute care decisions, with its own scope and consent. The team did not need Sarah to make her history downloadable in order to examine the evidence now.
 
-Sarah read the categories line by line. Her developmental history and the observations she had kept apart from the institutional file were included. It was more than she had ever intended to release. David’s analysis carried his own decisions and the limits of his conclusions. It did not turn her account into his evidence.
+Sarah asked what would happen if she declined the public filing. The clinician said nothing about the care plan would change. The team would still retain the measurements and methods it needed for treatment and clinical accountability. Sarah could decide later whether any part of her account should be published, and could exclude material that identified the child or exposed unrelated private histories.
 
-The clinician explained the alternatives. If Sarah withdrew the request, the public review would not proceed, though the clinical team would retain data already supplied for the child’s care under its separate consent. If she released it, the methods and record could be examined. That might support or challenge the independent route; it would neither certify the child nor compel the Authority to agree.
+David read the proposed clinical-record schedule. His analysis would remain under his name, with its assumptions and limits. Sarah's observations would remain in her own words. The child's future medical record would be held by the clinical team, not attached to a public research docket. They asked for the distinction to be written into the handover documents before signing.
 
-David told her she did not have to release it because he had signed his analysis. He would keep his work separate. He did not ask her to make the decision easier for him.
-
-Sarah examined the exclusions: the child’s future medical record, unrelated private histories, and material belonging to anyone who had not consented. She required those limits to appear on every public copy, not merely in the internal notice, and required her account to remain in her own words. The clinician agreed.
-
-Sarah signed the release for the public review docket. David signed his analysis and the decisions for which he was responsible; he did not sign her consent. The team lodged the materials. A receipt appeared with the public docket number and both names. The copy could be downloaded. It was no longer theirs to recall.
+Sarah signed the limited clinical disclosure. David signed his analysis and the decisions for which he was responsible; he did not sign her consent. The receiving team accepted the material into the confidential record. A receipt identified the clinical transfer, not a public filing. Sarah kept the copy.
 
 “That's done,” David said.
 
-“No,” Sarah replied. “That's out.”
-
+“No,” Sarah replied. “That's with the people who need it.”
 *
 
-The Authority’s response arrived before the evening review. Saye had not accepted the findings or withdrawn the containment notice. The filing did not turn an independent measurement into a certified profile, and the receiving service remained outside the shared arrangement. But the public record now included the receiving clinician’s signed statement of responsibility and the evidence behind the local plan. The Authority could restrict its own channel; it could not make the measurements absent or the team’s decision unrecorded.
+The Authority’s response arrived before the evening review. Saye had not accepted the findings or withdrawn the containment notice. The confidential clinical record now contained the methods and limits the receiving team needed. The Authority could restrict its own channel; it could not prevent the hospital from keeping its measurements, making its own decisions, or documenting its responsibility.
 
 Saye maintained that the filing did not establish safety under every future load. The clinician agreed—and equally refused to claim that the shared profile would be harmful in every circumstance. The restriction would remain; the receiving team would continue with its local plan.
 
-Saye warned Sarah that her personal history was now part of a public technical record and could be used to question her conclusions.
+Saye asked whether Sarah intended to make the material public later.
 
-“It should be examined,” Sarah said. “That is why I released it.”
+“Not while the child is being treated,” Sarah said. “The people responsible for her care have what they need. I will decide separately what, if anything, belongs in a public research record.”
 
 “You cannot control what readers infer.”
 
-“No. I can state what the record does and does not show.”
+“I know. That is why it will be a separate decision.”
 
-The review ended without restoration or agreement. The team had not won the network, and the Authority had not taken control of the hospital’s care. The public record remained.
+The review ended without restoration or agreement. The team had not won the network, and the Authority had not taken control of the hospital’s care. No public filing had been made.
 
 A later clinical assessment showed demand rising again. Two independent readings agreed. The local supply could meet the present demand, but only by using more reserve than before. The clinician called Collins in and said they must prepare the delivery room and keep independent support ready. She would not give them a clock the measurements had not earned.
 
