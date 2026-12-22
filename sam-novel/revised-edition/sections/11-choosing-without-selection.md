@@ -374,7 +374,9 @@ The adjustment took another visit. They returned after the soreness had gone. Sa
 
 They stopped once because they wanted to laugh. They began again because they wanted to.
 
-Afterward the clinician confirmed that the required reciprocal changes had occurred within the bounded interface. The result did not say that they loved each other, or that love would make a pregnancy safe. It established that the proposed route depended on their responses changing one another while it happened. A stored starting state could not supply those changes.
+Afterward the clinician showed them the two traces. In the first, the translator received a replay of Sarah's initial pattern: the same inputs, in the same order, with no response from another system changing what came next. It produced no qualifying sample. In the second, the partner system answered Sarah's changes, and Sarah's next response was altered by that answer. The translator registered the sequence of adjustments, not their content. A later replay of either person's starting state could reproduce an input, but not the fact that each had changed because of the other's previous response. That accumulated closed loop was the condition for gamete maturation; time together or a stored snapshot was not enough.
+
+The result did not say that they loved each other, or that love would make a pregnancy safe. It established a mechanical requirement of the proposed route: the translator sampled the history of reciprocal adaptation while it happened. A stored starting state could not supply that history.
 
 Sarah asked to see exactly what would be retained. The account held the agreed clinical measures. It held no record from which a walk, a sentence or the room’s particular awkwardness could be recovered.
 
