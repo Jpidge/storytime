@@ -154,3 +154,7 @@ Received Rowan's book-level review on PR #168 and archived the full review with 
 
 
 The second correction increment explains why reciprocal closed-loop adaptation is required for gamete maturation, dramatizes Sarah telling Anne about the pregnancy, and accounts for the measured transition off external support and continued follow-up before the Section 21 domestic scene. The protected Section 21 scene itself remains unchanged.
+
+## 2026-12-22 — Section Six coda compression
+
+Removed the repeated audit-style closing paragraph from Section Six so the section ends on Betty's concrete handling of her statement and the original printout. Evidence, source boundaries, and chronology were preserved. This is a bounded prose revision, not completion of the larger Sections 4–8 pass.
