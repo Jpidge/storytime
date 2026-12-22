@@ -186,3 +186,8 @@ Compressed the repeated late-stage visit-sheet and reference handoffs into a sin
 ## 2026-12-22 — Section Four compression, pass 3
 
 Compressed repeated reader checks and late reference-handling narration while retaining the wet-card false negative, the old-reader restoration test, the failed replacement release, both site identifiers, the timed discrepancy, incomplete signature, missing kit card, and Betty's direct confirmation of her own card. Betty's practical stake remains explicit at the opening: a false completed status could prevent a return visit while she still cannot reliably enter her home. No source event or evidence boundary was removed. This is a bounded revision; the broader structural integration, remaining middle-section compression, agency, institutional, mechanism, chronology, and independent integrated-read gates remain open.
+
+
+## 2026-12-22 — Section Four source-supported agency and access clarification
+
+Restored Betty's route-based recognition of Sarah and her line, “You came the way the bus goes,” from the source record. Also restored Sarah's explicit request that the old reader arrangement remain in place until they returned, after the old-card/old-reader baseline was physically demonstrated. These details strengthen Betty's independent perception and make the temporary access safeguard explicit without changing the unresolved replacement-reader result or either site identifier. This is a bounded source-supported correction; the wider structural integration, middle-section pacing, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
