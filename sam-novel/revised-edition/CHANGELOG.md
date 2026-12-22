@@ -173,3 +173,8 @@ Removed a repeated summary of the correction, Sarah's work access, and the inspe
 ## 2026-12-22 — Section Four follow-up compression
 
 Consolidated repeated visit-sheet and reference handoffs while retaining the site mismatch, incomplete signature, missing kit card, and Betty's direct card confirmation. The bounded edit reduces repeated administration without treating a completed status as proof of successful access. The broader structural and integrated revision remains open.
+
+
+## 2026-12-22 — Section Four compression, pass 3
+
+Tightened repeated reader-check and reference-handling beats. Kept the wet-card false negative, restored old-reader test, failed replacement release, distinct site identifiers, timing discrepancy, incomplete signature, missing kit card, and Betty's direct confirmation. No source event or evidence distinction was removed.
