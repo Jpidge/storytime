@@ -171,3 +171,8 @@ Removed the repeated end-of-section audit summary from Section Six. The section 
 ## 2026-12-22 — Section Seven coda compression
 
 Removed the end-of-section inventory of results and repeated statement of evidentiary limits. The scene now closes on Betty's handling of the printout and her own request that the office examine both records. All underlying tests, timestamps, provenance distinctions, and the complete retained-file handoff remain in the scene. The broader middle-section, agency, institutional, chronology, and integrated prose revisions remain open; this is not a critique-ready handoff.
+
+
+## 2026-12-22 — Section Eight coda compression
+
+Removed the final audit-style paragraph that restated the outcomes already dramatized in Betty's return to her own choices and Sarah's bounded return to laboratory work. The preceding scenes retain the actual correction handoff, employment restriction, room agreement, cost, and the inspector's own limits and choice. No outcome or source claim changed. The broader structural, agency, institutional, chronology, and integrated prose revisions remain open; the manuscript is not ready for Rowan's critique.
