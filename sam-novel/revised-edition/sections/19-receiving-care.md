@@ -54,6 +54,8 @@ David read the proposed clinical-record schedule. His analysis would remain unde
 
 Sarah signed the limited clinical disclosure. David signed his analysis and the decisions for which he was responsible; he did not sign her consent. The receiving team accepted the material into the confidential record. A receipt identified the clinical transfer, not a public filing. Sarah kept the copy.
 
+Only after that decision did the clinician ask whether Sarah wanted a public research record at all. Sarah chose a narrower release: the protocol, the independent measurements, the limits of the findings, and the receiving team's statement of responsibility. Her first-person account, longitudinal personal history, and the child's clinical record would not be included. The purpose was to let other researchers examine the method and the evidence, not to make Sarah's life a condition of being believed. She read the public schedule, removed a field that could identify the child, and signed that separate release. David signed only his own analysis. The public filing could be copied; the clinical record remained confidential.
+
 “That's done,” David said.
 
 “No,” Sarah replied. “That's with the people who need it.”
