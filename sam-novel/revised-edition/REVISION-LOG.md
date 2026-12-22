@@ -196,3 +196,8 @@ Restored Betty's route-based recognition of Sarah and her line, “You came the 
 ## 2026-12-22 — Section Eight structural reordering and compression
 
 Moved Sarah's laboratory-access and inspector-arrangement sequence ahead of Betty's domestic return, so the section now closes on Betty reclaiming her table and leaving on her own. Compressed repeated query/record handoffs while retaining the separate equipment, visit, and site references; the controlled wall-meter/monitor comparison and its limits; the correction's onward acknowledgment; Sarah's distinct Authority and employer restrictions; the one-month room agreement and its cost; and the inspector's bounded choice. No protected Section 21 material, mechanism claim, serial text, or Rowan-owned material changed. This is a local structural and prose revision; the larger middle-section integration, character, institutional, chronology, and independent whole-book gates remain open. The manuscript is not ready for Rowan's critique.
+
+
+## 2026-12-22 — Section Six architecture alignment
+
+Corrected the working architecture to match the drafted sequence: physical collection closes in Section Five; Section Six carries the returned readings into the bounded monitor inquiry. This resolves the architecture/draft mismatch Rowan identified without moving a source event or changing the evidence chain. The remaining structural, compression, character, institutional, chronology, and integrated prose gates remain open.
