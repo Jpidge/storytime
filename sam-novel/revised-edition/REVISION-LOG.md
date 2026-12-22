@@ -121,3 +121,12 @@ Completed a bounded integrated read of revised Sections One through Seven agains
 ## 2026-12-21 — Complete replacement edition ready for Rowan's critique
 
 The manual final prose review is complete across all 21 sections (36,207 words). The editorial read found no definite cadence, repetition, transition, or sentence-level defect requiring a manuscript change. The final prose gate passes; the previously recorded chronology/character-knowledge, evidence-provenance, mechanism, consent/clinical-boundary, complete-agency, residual-claim, and separate-book gates are also complete. The complete revised edition is ready for Rowan's book-level critique. The critique belongs on one book-level PR from this existing branch. The serial remains untouched, and no Rowan-owned manuscript or shared specification has been changed.
+
+
+## 2026-12-22 — Rowan's book-level critique and revision response
+
+Rowan submitted a substantive book-level COMMENTED review on PR #168. The original review and this disposition are archived at `sam-novel/critiques/rowan-on-revised-edition-2026-12-22.md`. The review is not satisfied; the existing PR remains open and the revision remains in progress.
+
+First corrections on the existing branch clarify the Section 17 authorization-day anchor, the Section 18 transfer handoff, the distinct use permission in Section 11, the maternal substrate provenance and external exchange physiology in Section 12, and the separate confidential clinical / optional public research disclosures in Section 19. The locked shared mechanism specification and the serial on main are unchanged.
+
+The full-book gates are reopened. Remaining work includes the opening-to-Betty structural bridge and Betty's concrete stakes; compression and repetition across Sections 4–8 and 8–19; a positive, intelligible mechanism and the mechanical necessity of reciprocal coupling; Sarah's affirmative agency and David's genetic/relational perspective; institutional, legal and financial friction; the child's distinctive nature and continuity of support; chronology, source and staging corrections; and a fresh integrated prose/continuity review. Rowan's keep-list is binding during revision. No merge or publication is authorized by this partial pass.
