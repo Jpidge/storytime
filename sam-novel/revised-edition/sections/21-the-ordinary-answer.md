@@ -2,6 +2,8 @@
 
 Twenty months after the delivery, the kitchen had acquired a low shelf. It held two cups, a wooden spoon, blocks, and a stack of cloths that never stayed folded. David had installed it after their daughter pulled a bowl from the counter. Sarah had measured the distance twice and still thought it too high. Their daughter had solved the problem by dragging a chair across the floor. The chair now lived in the pantry.
 
+The months after delivery had not been a clean jump from support to ordinary life. The external line had been reduced only after repeated measurements and supervised trials; the last connection was removed when the team could no longer find a clinical reason to keep it. Follow-up visits continued, and Sarah and David learned which questions belonged to the clinic and which belonged to the child as she grew. The twenty-month appointment was still in their calendar, though the support equipment was not in the kitchen.
+
 That afternoon she was making a road from blocks and a cloth. Sarah stepped over it with a basket of laundry, then stopped before moving the cloth.
 
 “Can I put this back on the shelf?”
