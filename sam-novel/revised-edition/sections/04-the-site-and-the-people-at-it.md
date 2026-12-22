@@ -12,11 +12,11 @@ Sarah asked whether the old reader was still connected. Bill had asked him to le
 
 The door had been held open with a stone. Bill removed it, and the latch caught. The installer asked for a card to test; Bill went to fetch Betty.
 
-She came down with her card tucked under her arm, protecting its bent corner from the wind. She recognised Sarah from the phone call. Betty looked first toward the water, then showed Sarah where to stand to see the grass. The reach was narrow; the surface moved one way while the blades leaned another.
+She came down with her card tucked under her arm, protecting its bent corner from the wind. She recognised Sarah by the route she had taken. “You came the way the bus goes,” she said. Betty looked first toward the water, then showed Sarah where to stand to see the grass. The reach was narrow; the surface moved one way while the blades leaned another.
 
 The installer needed the number in the gatehouse book. Bill read the last digits aloud. Sarah compared it with the receipt David had copied from the ledger. The tablet showed the entered number and a proposed replacement in grey; that number matched the surviving serial, not the one crossed out. The installer had not committed the change.
 
-Sarah asked whether the new number could be written to a blank card while Betty kept her own. The installer could prepare one, but the new reader had to be connected before he could test it. Sarah asked to establish the old arrangement first. Betty used her card; the latch clicked. She pulled the door toward her. That proved the existing card worked on the existing reader, nothing about the replacement.
+Sarah asked whether the new number could be written to a blank card while Betty kept her own. The installer could prepare one, but the new reader had to be connected before he could test it. Sarah asked to establish the old arrangement first. Betty used her card; the latch clicked. She pulled the door toward her. That proved the existing card worked on the existing reader, nothing about the replacement. Sarah asked that the old arrangement remain in place until they returned.
 
 Betty wanted to go down to the water. Sarah went with her. The track was soft, and Betty knew where a foot would hold on the return. She showed Sarah a plank and two bolts, one partly under water. A scrap of reed marked the level she had been watching. It was not a gauge, only something she could compare tomorrow with today.
 
