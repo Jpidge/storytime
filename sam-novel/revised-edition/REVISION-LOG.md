@@ -148,3 +148,8 @@ These are bounded corrections, not a completed response. The review's larger str
 ## 2026-12-22 — Keep the appeal thread live during Betty's access sequence
 
 Added a short transition at the opening of revised Section Four to keep Sarah's unresolved appeal and restricted access present while the Betty/site-mismatch sequence begins. The paragraph explicitly keeps the two cases distinct while clarifying their shared consequence: an administrative completion state can outpace the lived result. This is a bounded structural bridge, not a resolution of Rowan's larger compression and pacing critique. The serial, Rowan-owned manuscripts, and locked shared mechanism specification remain untouched.
+
+
+## 2026-12-22 — Section Four compression pass
+
+Compressed the repeated replacement-reader and attachment sequence while retaining the distinct observations: the green indication did not establish card-operated release; the old card still worked on the old reader; Pier Six and South Gate remained separate unresolved site identifiers; and the complete visit sheet preserved the mismatch without explaining it. The change removes repeated handling beats, not evidence or Betty's agency. This is a bounded response to Rowan's repetition and middle-section pacing critique; the wider Sections 4–8 compression and integrated review remain open.
