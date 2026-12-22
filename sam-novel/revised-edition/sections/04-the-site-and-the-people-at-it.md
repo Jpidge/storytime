@@ -2,6 +2,8 @@
 
 Before they set out, Sarah had asked Bill whether Betty would still be able to get back in after the reader changed. Bill had answered that at two she went out to look at the grass. He had not answered the question.
 
+Betty lived at the gate the contractor was meant to test; the reader was how she got in and out. Bill said that if the job stayed marked complete, the office would have a record of a successful visit and no reason to send the installer back. Betty would still have a gate that had not admitted her card, while the next request could be treated as a duplicate. She was not asking them to correct a number for its own sake. She needed the actual entrance to work, and the record had to say whether it did.
+
 The gatehouse was lower than Sarah expected. From the road its roof seemed almost level with the grass, and the fence ran away on either side until it disappeared into the ground. Bill came out carrying the book. A white van stood beside the steps; the installer had arrived before the time they had agreed.
 
 Sarah asked whether the old reader was still connected. Bill said he had asked him to leave it. Below the little door, a cable had been looped and tied back. The installer identified it as the new lead and offered to show her before connecting it.
