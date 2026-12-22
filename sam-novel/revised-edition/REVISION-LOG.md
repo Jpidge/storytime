@@ -176,3 +176,8 @@ Removed the end-of-section inventory of results and repeated statement of eviden
 ## 2026-12-22 — Section Eight coda compression
 
 Removed the final audit-style paragraph that restated the outcomes already dramatized in Betty's return to her own choices and Sarah's bounded return to laboratory work. The preceding scenes retain the actual correction handoff, employment restriction, room agreement, cost, and the inspector's own limits and choice. No outcome or source claim changed. The broader structural, agency, institutional, chronology, and integrated prose revisions remain open; the manuscript is not ready for Rowan's critique.
+
+
+## 2026-12-22 — Section Four follow-up compression
+
+Compressed the repeated late-stage visit-sheet and reference handoffs into a single sequence. Preserved the timed discrepancy, the incomplete signature, the unresolved South Gate/Pier Six mismatch, the missing kit card, and Betty's direct confirmation of her own card. The record's completed status remains distinct from a successful card-operated release. This is a bounded response to Rowan's middle-section repetition critique; it does not resolve the larger structural transition or Betty's still-unanswered downstream stakes. Sections 4–8 integration and the independent whole-book gates remain open.
