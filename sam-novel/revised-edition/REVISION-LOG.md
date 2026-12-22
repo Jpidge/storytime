@@ -143,3 +143,8 @@ The first two continuity corrections are now committed on the existing revision 
 - Section Two now distinguishes the inspector's installed factory board from the loose calibration carrier in its transport bag, and limits what the inspector can identify about that component.
 
 These are bounded corrections, not a completed response. The review's larger structural, compression, agency, institutional, mechanism-explanation, and chronology items remain open. Preserve Rowan's keep-list, especially Section 21 in its entirety. The serial on main, Rowan's books, and the locked shared mechanism specification remain untouched. Whole-book prose and continuity gates remain reopened pending a fresh integrated read.
+
+
+## 2026-12-22 — Keep the appeal thread live during Betty's access sequence
+
+Added a short transition at the opening of revised Section Four to keep Sarah's unresolved appeal and restricted access present while the Betty/site-mismatch sequence begins. The paragraph explicitly keeps the two cases distinct while clarifying their shared consequence: an administrative completion state can outpace the lived result. This is a bounded structural bridge, not a resolution of Rowan's larger compression and pacing critique. The serial, Rowan-owned manuscripts, and locked shared mechanism specification remain untouched.
