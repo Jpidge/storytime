@@ -166,3 +166,8 @@ Compressed the repeated dispatch-reference and collection-routing sequence while
 ## 2026-12-22 — Section Six coda compression
 
 Removed the repeated end-of-section audit summary from Section Six. The section now ends on Betty keeping her own statement and the original printout separately accessible, allowing the physical choice to carry the distinction already established in the scene. No source claims, readings, dates, or provenance boundaries were changed. The broader Sections 4–8 compression and whole-book revision remain open.
+
+
+## 2026-12-22 — Section Seven coda compression
+
+Removed the end-of-section inventory of results and repeated statement of evidentiary limits. The scene now closes on Betty's handling of the printout and her own request that the office examine both records. All underlying tests, timestamps, provenance distinctions, and the complete retained-file handoff remain in the scene. The broader middle-section, agency, institutional, chronology, and integrated prose revisions remain open; this is not a critique-ready handoff.
