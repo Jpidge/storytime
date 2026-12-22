@@ -188,3 +188,8 @@ Restored Betty's route-based recognition of Sarah and her independent line, and 
 ## 2026-12-22 — Section Eight structural reordering and compression
 
 Reordered the closing movement so Sarah's bounded return to laboratory work and the inspector's negotiated arrangement precede Betty's domestic coda. Tightened repeated administrative handoffs while preserving the source distinctions and Betty's control of her account. The section now ends on Betty reclaiming her table and leaving independently. Broader whole-book revision remains in progress; no serial or Rowan-owned material changed.
+
+
+## 2026-12-22 — Section Six architecture alignment
+
+Updated the working architecture to reflect that collection closes in Section Five and Section Six opens with the returned readings and monitor inquiry. No manuscript event or source evidence changed.
