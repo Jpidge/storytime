@@ -200,3 +200,8 @@ Updated the working architecture to reflect that collection closes in Section Fi
 Removed the final recap of the site and reference chain. Betty's card and the still-unresolved replacement-reader access now carry the closing beat; all distinct evidence remains in the preceding scene.
 
 - **2026-12-22 — Structural reconciliation:** corrected the architecture's Section Three/Section Eight placement of the unresolved appeal and inspector accommodation, and recorded the need to test the Section Four-to-Eight braid. No manuscript events or shared specifications changed.
+
+
+## 2026-12-22 — Section Seventeen chronology
+
+Clarified the overnight hold before transfer and aligned the seven-o'clock authorization checkpoint with the next morning. No clinical or consent decision changed.
