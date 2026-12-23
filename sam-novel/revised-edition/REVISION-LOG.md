@@ -244,3 +244,8 @@ Reduced repeated equipment-query, visit-correction, and onward-routing procedure
 ## 2026-12-23 — Section Nineteen arrival/changeover clarification
 
 Clarified that the opening reading at the receiving service stops the planned changeover from transport supply to the service's local schedule, not the arrival or handover itself. Section Eighteen already completes the transport and leaves the next reading to the receiving team under the handover plan. This makes the spatial and operational sequence continuous without adding a new event or changing the care decision. The wider repetition, character, institutional, chronology, and independent whole-book gates remain open.
+
+
+## 2026-12-23 — Section Five handoff compression and timing clarification
+
+Tightened the repeated depot/dispatch status passage while preserving the separate driver-route and depot-record states, the original visit and return-sheet addresses, the item-out-on-test status, Betty's direct depot call, the plate confirmation, and the supervisor's release dependency. Clarified that the person due in at two was the supervisor. The edit removes a repeated status explanation and resolves a local staging ambiguity without changing an event, evidence source, or outcome. The full-book critique response remains in progress; the larger structural, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
