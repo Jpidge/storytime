@@ -249,3 +249,7 @@ Clarified that the opening reading at the receiving service stops the planned ch
 ## 2026-12-23 — Section Five handoff compression and timing clarification
 
 Tightened the repeated depot/dispatch status passage while preserving the separate driver-route and depot-record states, the original visit and return-sheet addresses, the item-out-on-test status, Betty's direct depot call, the plate confirmation, and the supervisor's release dependency. Clarified that the person due in at two was the supervisor. The edit removes a repeated status explanation and resolves a local staging ambiguity without changing an event, evidence source, or outcome. The full-book critique response remains in progress; the larger structural, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
+
+## 2026-12-23 — Section Nineteen public-release timing consistency
+
+Reconciled the separate clinical-disclosure and public-research decisions. The receiving team receives the methods, limits, and relevant observations confidentially for care; Sarah defines exclusions for any possible later public package but does not authorize or sign a public release while the child is under acute care. The later dialogue and the statement that no public filing has been made now agree. David's publication decision remains his own. No clinical access, transfer, or care decision depends on public release.
