@@ -208,3 +208,8 @@ Clarified the overnight hold before transfer and aligned the seven-o'clock autho
 
 
 - 2026-12-22: Clarified the matched one-minute power-disconnect/restart procedure for the old- and replacement-battery bench tests in Section Six. No inference about the earlier household event was added.
+
+
+## 2026-12-22 — Section Seven test-sequence compression
+
+Combined the repeated empty-socket monitor observations into one clock-synchronized timed run and a subsequent half-hour log. Preserved the transient 0.4 W display, the Startup row's blank watts field, the first logged zero, the two-clock offset, and the separate provenance of bench observations and logged samples. No inference about the earlier household event was added.
