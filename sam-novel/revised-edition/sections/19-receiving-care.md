@@ -1,8 +1,6 @@
 # Section 19 — Receiving Care
 
-The receiving team called the next reading twice.
-
-The first value stopped the planned changeover. The second agreed. The transport monitor showed the demand, but the supply schedule had not advanced with it.
+At the receiving service, the first local reading stopped the planned changeover from transport supply to the service's own schedule. The second reading agreed. The transport monitor showed the demand, but the supply schedule had not advanced with it.
 
 The clinician asked for the local trace and the manual record from the previous check. No one touched the automatic profile.
 
@@ -59,6 +57,7 @@ Only after that decision did the clinician ask whether Sarah wanted a public res
 “That's done,” David said.
 
 “No,” Sarah replied. “That's with the people who need it.”
+
 *
 
 The Authority’s response arrived before the evening review. Saye had not accepted the findings or withdrawn the containment notice. The confidential clinical record now contained the methods and limits the receiving team needed. The Authority could restrict its own channel; it could not prevent the hospital from keeping its measurements, making its own decisions, or documenting its responsibility.
