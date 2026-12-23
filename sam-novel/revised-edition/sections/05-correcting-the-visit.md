@@ -36,4 +36,3 @@ When Jo unplugged the monitor, the zero remained for a moment before the display
 
 They moved the kitchen table back towards the wall. Anne laid the pencil on the envelope, its string still tied to the table leg. Betty pulled the table forward half an inch again. She wanted to reach behind it if the pencil fell, and left the chair beside the socket until the two copies were together.
 
-The visit and collection had happened. The address had been corrected by the office that owned the return sheet, and the equipment had been identified by its plate. The monitor's zero described the moment Jo disconnected it; it said nothing by itself about the earlier readings in the kitchen. The log might add a record of its samples. It could not answer a question its measurements had never captured.
