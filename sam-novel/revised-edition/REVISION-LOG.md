@@ -258,3 +258,8 @@ Reconciled the separate clinical-disclosure and public-research decisions. The r
 ## 2026-12-23 — Section Nineteen audit disposition reconciliation
 
 Updated the audit status to supersede its earlier description of Section Nineteen as a bounded public release. The current manuscript supplies the receiving clinicians with relevant evidence confidentially for care; Sarah defers any optional public methods/evidence release and leaves its schedule unsigned during acute care. David's publication decision remains independent. The revision log now records that audit reconciliation; no manuscript wording or consent decision changed in this step. The full-book revision remains in progress.
+
+
+## 2026-12-23 — Section Five arrival continuity
+
+Aligned the revised scene's arrival beat with the source chapter: the bell rings at 9:40 and the fitter does not knock. The instruction to ring once and wait is therefore visible in the action, not merely present on the service sheet. No event, evidence, or outcome changed. The wider structural, compression, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
