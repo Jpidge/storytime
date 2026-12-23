@@ -233,3 +233,8 @@ Removed the end-of-section recap that repeated the completed visit/collection an
 ## 2026-12-23 — Section Eight administrative compression
 
 Compressed repeated equipment-query and correction-routing handoffs while retaining the measured 0.4 W distinction, the limits of the test, Betty's rejection of an unsupported “no load” statement, the dated closure of the test instruction, and confirmation that the correction reached the visit allocator. The section's substantive outcomes and Betty's final domestic choice remain intact.
+
+
+## 2026-12-23 — Section Nineteen receiving changeover clarification
+
+Specified that the first receiving-service reading stops the planned switch from transport supply to the local schedule, avoiding any suggestion that arrival or handover happens twice. The transport remains complete at the end of Section Eighteen; the receiving team then begins its own measured care sequence. No clinical decision, evidence, or consent changed.
