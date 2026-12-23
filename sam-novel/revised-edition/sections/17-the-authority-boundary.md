@@ -1,6 +1,8 @@
 # Section 17 — The Authority Boundary
 
-The receiving team called before the transport crew had finished packing.
+They had prepared to leave the previous day, after the loaded test and the signed handover. The receiving service then asked them to hold departure until the Authority decided whether the local-only arrangement could operate under containment. The transport unit remained beside the chamber overnight. The child’s readings held; the margin did not grow.
+
+The next morning, before the crew had finished packing, the receiving team called.
 
 The bed remained available. The local equipment had passed its independent checks, and the route was still within the tested limits. What had not been granted was the Authority's exception: permission to treat the receiving system's measurements as sufficient outside its certified profile, with the developmental target deferred while the clinicians cared for the pregnancy.
 
@@ -38,7 +40,7 @@ Sarah heard what Saye was and was not saying. She did not call the measurements 
 
 “A validated profile for this condition, or an operating arrangement whose safety responsibilities the Authority can define and accept.”
 
-The following morning, at seven, roughly eight hours remained on the temporary authorization. Collins glanced at the clock. “We have hours, not days.”
+At seven that morning, roughly eight hours remained on the temporary authorization. Collins glanced at the clock. “We have hours, not days.”
 
 “I know,” Saye said. “We cannot validate a new arrangement before the temporary authorization expires.”
 
