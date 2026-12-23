@@ -228,3 +228,8 @@ Removed a repeated clock-synchronization sentence before the old-battery restart
 ## 2026-12-23 — Section Five coda compression
 
 Removed the end-of-section recap that repeated the completed visit/collection and the monitor's evidentiary limit. Betty's final physical choice now closes the scene; the returned log carries the evidence question into Section Six. No underlying observation or source distinction changed.
+
+
+## 2026-12-23 — Section Eight administrative compression
+
+Compressed repeated equipment-query and correction-routing handoffs while retaining the measured 0.4 W distinction, the limits of the test, Betty's rejection of an unsupported “no load” statement, the dated closure of the test instruction, and confirmation that the correction reached the visit allocator. The section's substantive outcomes and Betty's final domestic choice remain intact.
