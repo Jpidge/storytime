@@ -206,3 +206,7 @@ Corrected the working architecture to match the drafted sequence: physical colle
 ## 2026-12-22 — Section Four scene-ending compression
 
 Replaced the closing audit-style recap with Betty retaining her card and the unresolved practical access question. The earlier scene continues to carry the distinct site identifiers, test result, incomplete signature, and missing kit-card evidence; the ending now leaves the reader with the consequence Betty must live with rather than restating the record chain. This is a bounded response to Rowan's repetition and embodiment critique, not resolution of the larger Sections 3–8 structural problem.
+
+## 2026-12-22 — Opening/middle structural reconciliation
+
+Reconciled the working architecture with the current manuscript and Rowan's book-level critique. Section Three establishes the separate preservation and assessment authorities and the temporary pause, but does not resolve the appeal or Sarah's access. The source-supported resolution occurs in Section Eight. The architecture now keeps that outcome in its actual sequence, identifies Section Four's explicit statement of Betty's concrete access risk and Sarah's still-live appeal, and flags the long Betty-centered run for an integrated transition/braid check rather than claiming the opening conflict is already resolved. No story event, chronology, locked mechanism, serial text, Rowan-owned material, or publication state changed. The full-book revision remains in progress.
