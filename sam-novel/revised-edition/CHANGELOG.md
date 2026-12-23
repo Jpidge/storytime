@@ -205,3 +205,6 @@ Removed the final recap of the site and reference chain. Betty's card and the st
 ## 2026-12-22 — Section Seventeen chronology
 
 Clarified the overnight hold before transfer and aligned the seven-o'clock authorization checkpoint with the next morning. No clinical or consent decision changed.
+
+
+- 2026-12-22: Clarified the matched one-minute power-disconnect/restart procedure for the old- and replacement-battery bench tests in Section Six. No inference about the earlier household event was added.
