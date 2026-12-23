@@ -2,6 +2,8 @@
 
 The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file on the laptop while Betty fetched Jo’s sheet. The plate number matched. The scan of the depot’s copy carried a *received* stamp. The last entry was the zero recorded at disconnection on Thursday morning. Farther up the page, among the zeroes, a single figure interrupted the column.
 
+The Monday appeal was still pending. The inspector’s collection had been paused, not canceled; Ellen had asked for an urgent undertaking and a statement of possible harm. Sarah kept that request with the notice while she and Betty read the monitor file.
+
 Sarah also had a separate reply from the depot, dated Monday the twenty-third. She clipped it to Friday’s printout. The picture at the bottom showed Jo’s collected monitor; its caption said Jo had taken the photograph before packing it.
 
 “Six fourteen on Wednesday,” Sarah said. “Zero point four watts.”
