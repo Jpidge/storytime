@@ -214,3 +214,8 @@ Reconciled the working architecture with the current manuscript and Rowan's book
 ## 2026-12-22 — Section Seventeen overnight authorization-clock clarification
 
 Made the overnight hold explicit between the previous day's transfer preparation and the receiving team's morning call. The transport unit remains beside the chamber while the receiving service awaits the Authority's local-only containment decision; the child's readings hold overnight without gaining margin. Removed the ambiguous second “following morning” cue so the seven-o'clock checkpoint is clearly the morning after the hold, consistent with the roughly thirty-two-hours-to-eight-hours authorization interval and the source sequence in serial Chapter 79. No clinical outcome, consent, or Authority decision changed. The wider structural, repetition, agency, institutional, and integrated-review gates remain open.
+
+
+## 2026-12-22 — Section Six battery-test sequence clarification
+
+Clarified that both battery conditions used the same timed power-disconnect/restart sequence, with the computer lead left disconnected on the bench during the one-minute interval. The old-battery and replacement-battery clock readings remain separate controlled observations; neither is treated as a reconstruction of the earlier household event. This resolves the procedural ambiguity in the revised scene without changing the evidence or its limits.
