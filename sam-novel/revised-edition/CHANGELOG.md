@@ -193,3 +193,8 @@ Reordered the closing movement so Sarah's bounded return to laboratory work and 
 ## 2026-12-22 — Section Six architecture alignment
 
 Updated the working architecture to reflect that collection closes in Section Five and Section Six opens with the returned readings and monitor inquiry. No manuscript event or source evidence changed.
+
+
+## 2026-12-22 — Section Four scene-ending compression
+
+Removed the final recap of the site and reference chain. Betty's card and the still-unresolved replacement-reader access now carry the closing beat; all distinct evidence remains in the preceding scene.
