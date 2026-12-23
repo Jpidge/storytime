@@ -198,3 +198,5 @@ Updated the working architecture to reflect that collection closes in Section Fi
 ## 2026-12-22 — Section Four scene-ending compression
 
 Removed the final recap of the site and reference chain. Betty's card and the still-unresolved replacement-reader access now carry the closing beat; all distinct evidence remains in the preceding scene.
+
+- **2026-12-22 — Structural reconciliation:** corrected the architecture's Section Three/Section Eight placement of the unresolved appeal and inspector accommodation, and recorded the need to test the Section Four-to-Eight braid. No manuscript events or shared specifications changed.
