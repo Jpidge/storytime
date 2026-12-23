@@ -219,3 +219,8 @@ Made the overnight hold explicit between the previous day's transfer preparation
 ## 2026-12-22 — Section Six battery-test sequence clarification
 
 Clarified that both battery conditions used the same timed power-disconnect/restart sequence, with the computer lead left disconnected on the bench during the one-minute interval. The old-battery and replacement-battery clock readings remain separate controlled observations; neither is treated as a reconstruction of the earlier household event. This resolves the procedural ambiguity in the revised scene without changing the evidence or its limits.
+
+
+## 2026-12-22 — Section Seven test-sequence compression
+
+Combined the two empty-socket observation passes into one timed run with synchronized bench and monitor clocks, followed by the half-hour logged observation. Removed the intervening unsynchronized repeat request. The transient display, Startup row with blank watts field, first logged zero, clock offset, and distinction between fitter observation and retained log remain explicit. This removes a procedural loop without treating the bench observation as a sample or as evidence of the earlier household event. The broader book-level critique response remains in progress.
