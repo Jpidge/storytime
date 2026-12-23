@@ -234,3 +234,8 @@ Removed a duplicated clock-synchronization sentence before the old-battery run. 
 ## 2026-12-23 — Section Five coda compression
 
 Removed the closing audit-style recap after Betty's physical decision to keep the chair beside the socket until the copies were together. The preceding scene already establishes the visit, collection, corrected address, equipment identity, and the monitor's limited zero reading; Section Six opens with the returned log and resumes the evidence question. No observation, source boundary, or causal claim was removed. The broader Sections 3–8 integration and independent whole-book gates remain open.
+
+
+## 2026-12-23 — Section Eight administrative compression
+
+Reduced repeated equipment-query, visit-correction, and onward-routing procedure into a tighter sequence. Preserved the distinction between the monitor's socket reading and the wall meter's supply reading; the Startup row's blank field and following zero; the fitter's paper as the source of the transient display; Betty's refusal to certify that no load was connected; the separately dated closure of the test instruction; and the allocator's acknowledgment of the correction. No source event, evidence limit, or character decision changed. The wider structural, character, institutional, and independent integrated-read gates remain open.
