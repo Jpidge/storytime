@@ -224,3 +224,8 @@ Clarified that both battery conditions used the same timed power-disconnect/rest
 ## 2026-12-22 — Section Seven test-sequence compression
 
 Combined the two empty-socket observation passes into one timed run with synchronized bench and monitor clocks, followed by the half-hour logged observation. Removed the intervening unsynchronized repeat request. The transient display, Startup row with blank watts field, first logged zero, clock offset, and distinction between fitter observation and retained log remain explicit. This removes a procedural loop without treating the bench observation as a sample or as evidence of the earlier household event. The broader book-level critique response remains in progress.
+
+
+## 2026-12-23 — Section Six controlled-test setup cleanup
+
+Removed a duplicated clock-synchronization sentence before the old-battery run. The procedure now states one initial synchronization, the one-minute power-disconnect/restart with the computer lead left on the bench, and the separately synchronized replacement-battery run. No readings, dates, observations, or evidentiary claims changed; this is a clarity correction to the already documented matched procedure. The larger structural, agency, institutional, chronology, and independent integrated-read gates remain open.
