@@ -213,3 +213,8 @@ Clarified the overnight hold before transfer and aligned the seven-o'clock autho
 ## 2026-12-22 — Section Seven test-sequence compression
 
 Combined the repeated empty-socket monitor observations into one clock-synchronized timed run and a subsequent half-hour log. Preserved the transient 0.4 W display, the Startup row's blank watts field, the first logged zero, the two-clock offset, and the separate provenance of bench observations and logged samples. No inference about the earlier household event was added.
+
+
+## 2026-12-22 — Section Six structural thread carry
+
+Restored a concise reminder that Sarah's Monday appeal and the inspector's temporary accommodation remain unresolved as the Betty/monitor investigation begins. The appeal request and pause are already established in Sections Three and Four; this carries the live custody thread into the opening of the monitor section without inventing a new event or resolving it early. The separate case remains distinct from Betty's access and evidence questions.
