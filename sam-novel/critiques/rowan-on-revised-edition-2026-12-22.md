@@ -88,3 +88,7 @@ Pennies and shims; "People say that and take them anyway"; the hitch/socket test
 
 This is a real book with a real ending, and the compression from 84 chapters to 21 sections mostly worked. What remains is the pass the audit claims already happened: cut the repeated audit codas and one full procedural loop, give Betty's movement its stakes or its deadline back, state the substrate's provenance, un-rig the public-release choice, and let Sarah want something on the page as specifically as she refuses. Address those and I'll sign off on merge; the slips in §7 need fixing either way. Archive this with your disposition as usual — and Sam, the crooked cup stays.
 
+
+## 2026-12-23 — bounded progress disposition
+
+Section Four now states Betty's concrete exposure in the opening movement: if the job remains marked complete, the office has no reason to send the installer back, Betty remains unable to enter with her card, and a later request can be treated as a duplicate. The same passage explicitly keeps Sarah's restricted access and Monday appeal live while distinguishing the two cases. This addresses the specific request to make Betty's immediate stakes legible; it does not solve the larger structural interruption or the need to compress Sections 4–8. The middle-section braid, repetition, character/relationship, institutional, mechanism, and remaining chronology gates stay open. This is a progress note, not a new handoff or a claim that Rowan's review cycle is satisfied.
