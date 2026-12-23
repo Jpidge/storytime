@@ -52,7 +52,7 @@ David read the proposed clinical-record schedule. His analysis would remain unde
 
 Sarah signed the limited clinical disclosure. David signed his analysis and the decisions for which he was responsible; he did not sign her consent. The receiving team accepted the material into the confidential record. A receipt identified the clinical transfer, not a public filing. Sarah kept the copy.
 
-Only after that decision did the clinician ask whether Sarah wanted a public research record at all. Sarah chose a narrower release: the protocol, the independent measurements, the limits of the findings, and the receiving team's statement of responsibility. Her first-person account, longitudinal personal history, and the child's clinical record would not be included. The purpose was to let other researchers examine the method and the evidence, not to make Sarah's life a condition of being believed. She read the public schedule, removed a field that could identify the child, and signed that separate release. David signed only his own analysis. The public filing could be copied; the clinical record remained confidential.
+Only after that decision did the clinician ask whether Sarah wanted a public research record at all. Sarah did not authorize one while the child was being treated. She marked the limits she would require if she considered it later: the protocol, the independent measurements, the limits of the findings, and the receiving team's statement of responsibility. Her first-person account, longitudinal personal history, and the child's clinical record would remain excluded. The purpose, if she chose to proceed, would be to let other researchers examine the method and evidence, not to make her life a condition of being believed. She left the public schedule unsigned. David said he would decide separately whether his analysis could accompany any later release.
 
 “That's done,” David said.
 
@@ -62,7 +62,7 @@ Only after that decision did the clinician ask whether Sarah wanted a public res
 
 The Authority’s response arrived before the evening review. Saye had not accepted the findings or withdrawn the containment notice. The confidential clinical record now contained the methods and limits the receiving team needed. The Authority could restrict its own channel; it could not prevent the hospital from keeping its measurements, making its own decisions, or documenting its responsibility.
 
-Saye maintained that the filing did not establish safety under every future load. The clinician agreed—and equally refused to claim that the shared profile would be harmful in every circumstance. The restriction would remain; the receiving team would continue with its local plan.
+Saye maintained that the measurements did not establish safety under every future load. The clinician agreed—and equally refused to claim that the shared profile would be harmful in every circumstance. The restriction would remain; the receiving team would continue with its local plan.
 
 Saye asked whether Sarah intended to make the material public later.
 
@@ -78,7 +78,7 @@ A later clinical assessment showed demand rising again. Two independent readings
 
 The old profile could not answer the demand in front of them. Its target would push the measurements toward a reference, not establish what this patient needed. The team would continue support that worked, assess any new harm, and refuse to suppress an adaptive response merely to make the chart resemble a certificate.
 
-Sarah and David read the contingency together. They had wanted a plan that would make uncertainty smaller. Instead they had a team that would keep measuring, a route that might still be needed, and a public record bearing their names.
+Sarah and David read the contingency together. They had wanted a plan that would make uncertainty smaller. Instead they had a team that would keep measuring, a route that might still be needed, and the possibility of a public record bearing their names if they later chose to make one.
 
 They confirmed that they understood. The receiving service began preparing its delivery room and checking the independent support equipment. The prepared diversion service remained a contingency if the stop threshold was crossed; it was not the route into this room. They would not transfer the child unless the measurements required it.
 
