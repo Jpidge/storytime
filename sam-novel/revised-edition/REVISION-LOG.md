@@ -253,3 +253,8 @@ Tightened the repeated depot/dispatch status passage while preserving the separa
 ## 2026-12-23 — Section Nineteen public-release timing consistency
 
 Reconciled the separate clinical-disclosure and public-research decisions. The receiving team receives the methods, limits, and relevant observations confidentially for care; Sarah defines exclusions for any possible later public package but does not authorize or sign a public release while the child is under acute care. The later dialogue and the statement that no public filing has been made now agree. David's publication decision remains his own. No clinical access, transfer, or care decision depends on public release.
+
+
+## 2026-12-23 — Section Nineteen audit disposition reconciliation
+
+Updated the audit status to supersede its earlier description of Section Nineteen as a bounded public release. The current manuscript supplies the receiving clinicians with relevant evidence confidentially for care; Sarah defers any optional public methods/evidence release and leaves its schedule unsigned during acute care. David's publication decision remains independent. The revision log now records that audit reconciliation; no manuscript wording or consent decision changed in this step. The full-book revision remains in progress.
