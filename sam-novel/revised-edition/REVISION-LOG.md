@@ -239,3 +239,8 @@ Removed the closing audit-style recap after Betty's physical decision to keep th
 ## 2026-12-23 — Section Eight administrative compression
 
 Reduced repeated equipment-query, visit-correction, and onward-routing procedure into a tighter sequence. Preserved the distinction between the monitor's socket reading and the wall meter's supply reading; the Startup row's blank field and following zero; the fitter's paper as the source of the transient display; Betty's refusal to certify that no load was connected; the separately dated closure of the test instruction; and the allocator's acknowledgment of the correction. No source event, evidence limit, or character decision changed. The wider structural, character, institutional, and independent integrated-read gates remain open.
+
+
+## 2026-12-23 — Section Nineteen arrival/changeover clarification
+
+Clarified that the opening reading at the receiving service stops the planned changeover from transport supply to the service's local schedule, not the arrival or handover itself. Section Eighteen already completes the transport and leaves the next reading to the receiving team under the handover plan. This makes the spatial and operational sequence continuous without adding a new event or changing the care decision. The wider repetition, character, institutional, chronology, and independent whole-book gates remain open.
