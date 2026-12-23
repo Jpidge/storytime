@@ -223,3 +223,8 @@ Restored a concise reminder that Sarah's Monday appeal and the inspector's tempo
 ## 2026-12-23 — Section Six test-procedure clarity
 
 Removed a repeated clock-synchronization sentence before the old-battery restart. The two battery conditions remain matched one-minute power-disconnect/restart observations, with no change to the recorded results or their limits.
+
+
+## 2026-12-23 — Section Five coda compression
+
+Removed the end-of-section recap that repeated the completed visit/collection and the monitor's evidentiary limit. Betty's final physical choice now closes the scene; the returned log carries the evidence question into Section Six. No underlying observation or source distinction changed.
