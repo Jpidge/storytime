@@ -10,7 +10,7 @@
 The critique is accepted as the active revision brief. The existing PR remains the vehicle; no second PR or branch will be created. The first correction pass has begun on the same branch:
 
 - Clarified the following-morning anchor for the temporary authorization clock in Section 17.
-- Replaced the false clinical-care/public-release binary in Section 19 with separate confidential clinical disclosure and a narrower, separately consented public methods/evidence release. Sarah's personal history and the child's clinical record are excluded from the public package.
+- Replaced the false clinical-care/public-release binary in Section 19 with separate confidential clinical disclosure and a deferred public-research decision. Sarah defines exclusions for any possible later methods/evidence release but does not authorize or sign a public filing during acute care; David's publication decision remains his own. Sarah's personal history and the child's clinical record remain excluded.
 - Clarified the transfer-to-receiving-care handoff at the end of Section 18.
 - Clarified the second permission in Section 11 as permission to use prepared tissue for conception, with fresh same-day assent still required.
 - Expanded the physical coupling in Section 12, stated the maternal substrate provenance, and described the external chamber's exchange physiology within the locked mechanism's bounded interface.
@@ -97,3 +97,8 @@ Section Four now states Betty's concrete exposure in the opening movement: if th
 ## 2026-12-23 — Section Five handoff compression and timing clarification
 
 Tightened the repeated depot/dispatch status passage so the reader follows the meaningful distinction once: dispatch removed the collection from the driver's route, while the depot record remained open pending its own correction. Preserved the original visit and return-sheet addresses, the item-out-on-test status, Betty's direct call, the plate confirmation, and the supervisor's release dependency. Clarified that the person due in at two was the supervisor, removing an ambiguous pronoun without changing the sequence. This is a bounded response to the middle-section repetition and chronology/staging critique. It does not resolve the larger Sections 3–8 transition, the remaining book-level issues, or the independent integrated read; Rowan's review remains unsatisfied and PR #168 remains open.
+
+
+## 2026-12-23 — Section Nineteen public-release timing follow-through
+
+The manuscript initially separated confidential clinical disclosure from public release, but then had Sarah sign a public schedule before later dialogue said no public filing had been made and that she would decide separately. Corrected the sequence: the clinical team receives what it needs confidentially; Sarah defines limits for any later public package but defers authorization and leaves the schedule unsigned during acute care; David retains an independent publication decision. This completes the specific consent-choice correction without making publication a condition of treatment. The wider book-level critique remains active.
