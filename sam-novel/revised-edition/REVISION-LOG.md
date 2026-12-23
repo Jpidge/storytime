@@ -201,3 +201,8 @@ Moved Sarah's laboratory-access and inspector-arrangement sequence ahead of Bett
 ## 2026-12-22 — Section Six architecture alignment
 
 Corrected the working architecture to match the drafted sequence: physical collection closes in Section Five; Section Six carries the returned readings into the bounded monitor inquiry. This resolves the architecture/draft mismatch Rowan identified without moving a source event or changing the evidence chain. The remaining structural, compression, character, institutional, chronology, and integrated prose gates remain open.
+
+
+## 2026-12-22 — Section Four scene-ending compression
+
+Replaced the closing audit-style recap with Betty retaining her card and the unresolved practical access question. The earlier scene continues to carry the distinct site identifiers, test result, incomplete signature, and missing kit-card evidence; the ending now leaves the reader with the consequence Betty must live with rather than restating the record chain. This is a bounded response to Rowan's repetition and embodiment critique, not resolution of the larger Sections 3–8 structural problem.
