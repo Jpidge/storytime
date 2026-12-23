@@ -229,3 +229,8 @@ Combined the two empty-socket observation passes into one timed run with synchro
 ## 2026-12-23 — Section Six controlled-test setup cleanup
 
 Removed a duplicated clock-synchronization sentence before the old-battery run. The procedure now states one initial synchronization, the one-minute power-disconnect/restart with the computer lead left on the bench, and the separately synchronized replacement-battery run. No readings, dates, observations, or evidentiary claims changed; this is a clarity correction to the already documented matched procedure. The larger structural, agency, institutional, chronology, and independent integrated-read gates remain open.
+
+
+## 2026-12-23 — Section Five coda compression
+
+Removed the closing audit-style recap after Betty's physical decision to keep the chair beside the socket until the copies were together. The preceding scene already establishes the visit, collection, corrected address, equipment identity, and the monitor's limited zero reading; Section Six opens with the returned log and resumes the evidence question. No observation, source boundary, or causal claim was removed. The broader Sections 3–8 integration and independent whole-book gates remain open.
