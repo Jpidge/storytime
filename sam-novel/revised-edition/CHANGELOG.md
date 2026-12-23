@@ -218,3 +218,8 @@ Combined the repeated empty-socket monitor observations into one clock-synchroni
 ## 2026-12-22 — Section Six structural thread carry
 
 Restored a concise reminder that Sarah's Monday appeal and the inspector's temporary accommodation remain unresolved as the Betty/monitor investigation begins. The appeal request and pause are already established in Sections Three and Four; this carries the live custody thread into the opening of the monitor section without inventing a new event or resolving it early. The separate case remains distinct from Betty's access and evidence questions.
+
+
+## 2026-12-23 — Section Six test-procedure clarity
+
+Removed a repeated clock-synchronization sentence before the old-battery restart. The two battery conditions remain matched one-minute power-disconnect/restart observations, with no change to the recorded results or their limits.
