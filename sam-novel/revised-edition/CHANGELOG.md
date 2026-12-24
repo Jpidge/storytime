@@ -250,3 +250,7 @@ Reconciled the audit record with the current Section Nineteen sequence: confiden
 ## 2026-12-23 — Section Four Betty-stakes disposition reconciliation
 
 Aligned the audit record with the existing Section Four treatment of Betty's concrete stakes. This is a status reconciliation only; the broader middle-section structural integration and compression remain in progress. No manuscript text changed.
+
+## 2026-12-23 — Section Eighteen repetition compression
+
+Removed repeated explanation already established in Section Seventeen, retaining the immediate warning, the limited report, the additional manual reconciliation at each changeover, and the receiving service's independent responsibility. No clinical threshold, route, consent, measurement, or outcome changed. The larger middle-section braid, character, institutional, and whole-book prose gates remain open.
