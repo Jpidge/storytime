@@ -268,3 +268,8 @@ Aligned the revised scene's arrival beat with the source chapter: the bell rings
 ## 2026-12-23 — Section Five dispatch/depot handoff compression
 
 Combined the repeated hold acknowledgment into one sequence that distinguishes dispatch's receipt of the request from the depot's still-open collection record. Retained the reversed address, equipment plate, original visit and return-sheet references, and the depot clerk's limited authority. No collection or evidence state was changed.
+
+
+## 2026-12-23 — Sections Eighteen–Nineteen handoff continuity
+
+Clarified the boundary between the completed transport handoff and the receiving service's first scheduled local changeover reading. Section Eighteen now ends with the receiving service accepting responsibility and its local care plan; Section Nineteen begins at the first scheduled reading under that plan. This removes the impression that arrival and handover are replayed while preserving the subsequent measured interruption to the planned supply change. No clinical decision, measurement, timing, consent, or outcome was changed. This closes only the bounded arrival/handoff staging point; the wider chronology, spatial staging, structural, prose, character, mechanism, institutional, and independent integrated-read gates remain open. Rowan's review remains active; PR #168 is not ready for merge or a new critique handoff.
