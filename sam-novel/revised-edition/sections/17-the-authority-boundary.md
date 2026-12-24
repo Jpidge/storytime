@@ -108,7 +108,7 @@ The third system's request remained unanswered while its operator was found.
 
 “Yes.”
 
-By noon, roughly three hours remained on the temporary authorization. The receiving service had confirmed that it could accept the pregnancy under the local plan. The Authority's automatic coordination would be absent. The hospital would keep the full measurements locally and make clinical decisions under its own responsibility. The route remained tested, but the receiving system had less reserve at the upper end of demand. The stop threshold and diversion plan remained in force.
+At 12:10, three hours remained on the temporary authorization. The receiving service had confirmed that it could accept the pregnancy under the local plan. The Authority's automatic coordination would be absent. The hospital would keep the full measurements locally and make clinical decisions under its own responsibility. The route remained tested, but the receiving system had less reserve at the upper end of demand. The stop threshold and diversion plan remained in force.
 
 The revised conditions did not erase the transfer consent Sarah and David had already given. They changed the terms under which the receiving team would take responsibility.
 
