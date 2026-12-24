@@ -20,7 +20,7 @@ They chose to keep the route, using direct readings and the existing stop thresh
 
 The first reading arrived late. The crew waited while a second person checked it against the local display. The delay was short, but no shared screen could make it disappear.
 
-The move and first changeover took thirty-five minutes. They had left shortly after noon; roughly two hours and twenty-five minutes remained on the temporary authorization.
+The move and first changeover took thirty-five minutes. They had left at 12:10; roughly two hours and twenty-five minutes remained on the temporary authorization.
 
 After they had left the chamber, demand at the receiving service changed. The local monitor showed a rise. The shared classifier withheld the automatic instruction that would normally have accompanied it. The transport unit adjusted within its tested range while the receiving clinician checked the independent trace.
 
