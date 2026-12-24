@@ -277,3 +277,8 @@ Restored the source-supported gatehouse conversation from serial Chapter 22 at t
 ## 2026-12-24 — Section 12 character development
 
 Added a bounded exchange that makes David's paternal ancestry visible as inherited history rather than treating “ordinary meiosis” as neutral or self-explanatory. The locked mechanism and separate-book boundary are unchanged. This is a partial response to Rowan's critique, not completion of the character or whole-book gates.
+
+
+## 2026-12-24 — Section Seven concurrent-thread continuity
+
+Added a concise reminder that Betty’s visit record, Sarah’s appeal, and the inspector’s temporary collection pause remain separate while Monday is still ahead. No event or outcome was added; the larger middle-section braid remains in progress.
