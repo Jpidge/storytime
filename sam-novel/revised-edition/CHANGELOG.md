@@ -266,7 +266,7 @@ Defined the carrier as a removable calibration board distinct from the replaceme
 
 ## 2026-12-24 — Sections Seventeen–Eighteen timing clarification
 
-Made the temporary-authorization clock explicit across the morning review and manual transfer: 7:10 review, 12:10 departure, 35-minute move/changeover, and approximately 2:25 remaining. No operational or clinical outcome changed.
+Made the temporary-authorization clock explicit across the prior-day preparation, overnight hold, morning review, and manual transfer: the 7:10 review follows the prior day's roughly thirty-two-hour checkpoint by one day and leaves roughly eight hours; at 12:10, three hours remain; the thirty-five-minute move/changeover leaves two hours and twenty-five minutes. No operational or clinical outcome changed.
 
 
 ## 2026-12-24 — Section Three-to-Four narrative bridge
