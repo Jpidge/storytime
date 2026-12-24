@@ -287,3 +287,7 @@ Added a concise reminder that Betty’s visit record, Sarah’s appeal, and the 
 ## 2026-12-24 — Section Four bag-repair continuity
 
 Aligned the bag-repair sequence with source Chapters 32–33: Anne's completed spoon test precedes Betty's arrival and separate key test. Removed the contradictory offer/permission beat; no source event or later test was changed.
+
+## 2026-12-24 — Section Eight routing compression
+
+Tightened the equipment-query opening and removed a repeated reference explanation. Used the role “visit allocator” for the one-off recipient name while preserving the onward acknowledgement. All record identifiers, attachments, source distinctions, and correction outcomes remain intact. The larger middle-section compression remains in progress.
