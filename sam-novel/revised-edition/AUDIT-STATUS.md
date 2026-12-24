@@ -407,3 +407,8 @@ Section Twelve now gives David an explicit perspective on the familiar paternal 
 ## 2026-12-24 — Section Seven concurrent-thread checkpoint
 
 Section Seven now carries forward the still-pending Monday appeal and temporary inspector-collection pause while explicitly keeping them separate from Betty’s visit record. This is a source-supported continuity bridge, not a resolution or a new event. The wider Sections 4–8 structural braid, compression, character/agency, chronology, and independent integrated-read gates remain OPEN. Rowan’s review remains active; PR #168 is not ready for another handoff or merge.
+
+
+## 2026-12-24 — Sections Sixteen–Eighteen authorization-clock checkpoint
+
+The specific authorization-clock discrepancy identified in Rowan's book-level review is reconciled in the manuscript: the overnight hold makes the day between Sections Sixteen and Seventeen explicit; the 7:10 review leaves roughly eight hours; the 12:10 departure checkpoint leaves three hours; and the thirty-five-minute move/changeover leaves two hours and twenty-five minutes. This closes the bounded authorization-clock arithmetic point only. Full chronology, spatial staging, structural integration, character, mechanism explanation, prose compression, and independent integrated-read gates remain open. Rowan's review remains active; PR #168 is not ready for a new handoff or merge.
