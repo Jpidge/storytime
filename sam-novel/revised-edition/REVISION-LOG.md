@@ -317,3 +317,7 @@ Clarified Section Seventeen's later authorization checkpoint as 12:10, three hou
 ## 2026-12-24 — Section Four bag-repair source correction
 
 Corrected the bag-repair beat against source Chapters 32–33. Anne has already sewn the corner and tested it with a teaspoon before Betty arrives with the bag; Betty's later key test remains a separate, consequential test. Removed the unsupported offer/permission staging that contradicted the source chronology and the following section. No new event or object function was invented. The broader Sections 4–8 braid and compression remain open.
+
+## 2026-12-24 — Section Eight routing compression
+
+Compressed the opening equipment-query handoff by removing repeated reference setup and tightening the visits-office exchange. Replaced the one-off recipient name Pat Wilson with the role “visit allocator,” while retaining the acknowledgement and attachment of the correction to the earlier message. The query, collection, visit, and equipment references remain distinct; the full log, fitter’s sheet, signed account, source correction, and onward-recipient confirmation remain in the sequence. No evidence, date, outcome, or authority changed. The broader Sections 4–8 integration and independent whole-book read remain open.
