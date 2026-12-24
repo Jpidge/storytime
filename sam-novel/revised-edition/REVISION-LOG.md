@@ -303,3 +303,8 @@ Restored the source-supported gatehouse call that identifies Betty as the person
 ## 2026-12-24 — Section 12 paternal-ancestry character pass
 
 Added a short exchange in Section Twelve in which David names the asymmetry between a novel maternal mechanism that attracts procedural scrutiny and his familiar paternal contribution, which still carries ancestry and uncertainty. The passage does not change the locked mechanism, the father's ordinary meiosis, the maternal substrate provenance, or the non-design rule. It gives David an independent interpretive position rather than leaving his contribution as a technical label. This partially addresses Rowan's character critique; Sarah's affirmative agency and the broader relationship arc remain open. The integrated character and final-prose gates remain open.
+
+
+## 2026-12-24 — Section Seven concurrent-thread reminder
+
+Added one source-supported temporal bridge at the opening of Section Seven: Betty’s visit record remains distinct from Sarah’s appeal and the inspector’s temporary collection pause, with the Monday decision still ahead. This carries the opening conflict through the administrative middle without inventing a new event, implying a resolution, or making Betty’s evidence serve Sarah’s case. The larger Sections 4–8 structural integration and compression remain open.
