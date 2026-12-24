@@ -313,3 +313,7 @@ Added one source-supported temporal bridge at the opening of Section Seven: Bett
 ## 2026-12-24 — Sections Sixteen–Eighteen authorization-clock reconciliation
 
 Clarified Section Seventeen's later authorization checkpoint as 12:10, three hours before expiry. Together with the explicitly stated overnight hold after the prior day's preparation, the 7:10 review follows the roughly thirty-two-hour checkpoint by one day and leaves roughly eight hours. Section Eighteen's thirty-five-minute move/changeover leaves two hours and twenty-five minutes. This addresses Rowan's specific clock/departure arithmetic point without changing the duration, clinical decisions, route, or outcome. The wider integrated chronology and spatial-staging review remain open.
+
+## 2026-12-24 — Section Four bag-repair source correction
+
+Corrected the bag-repair beat against source Chapters 32–33. Anne has already sewn the corner and tested it with a teaspoon before Betty arrives with the bag; Betty's later key test remains a separate, consequential test. Removed the unsupported offer/permission staging that contradicted the source chronology and the following section. No new event or object function was invented. The broader Sections 4–8 braid and compression remain open.
