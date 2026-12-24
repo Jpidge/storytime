@@ -366,3 +366,8 @@ This is a correction to the audit's description of the current manuscript, not a
 ## 2026-12-23 — Section Five arrival continuity
 
 Compared the revised arrival beat with source Chapter 42. The source has the bell ring at 9:40 and explicitly records that nobody knocks; the revised scene now carries that physical action, making the corrected front-door instruction consequential on arrival. This is a bounded source-continuity correction only. It does not close the Section Five cluster or any broader chronology, structural, character, institutional, or prose gate. Rowan's book-level critique remains active. No serial, Rowan-owned material, shared mechanism specification, or publication state changed.
+
+
+## 2026-12-23 — Sections Eighteen–Nineteen handoff continuity
+
+Clarified the boundary between the completed transport handoff and the receiving service's first scheduled local changeover reading. Section Eighteen now ends with the receiving service accepting responsibility and its local care plan; Section Nineteen begins at the first scheduled reading under that plan. This removes the impression that arrival and handover are replayed while preserving the subsequent measured interruption to the planned supply change. No clinical decision, measurement, timing, consent, or outcome was changed. This closes only the bounded arrival/handoff staging point; the wider chronology, spatial staging, structural, prose, character, mechanism, institutional, and independent integrated-read gates remain open. Rowan's review remains active; PR #168 is not ready for merge or a new critique handoff.
