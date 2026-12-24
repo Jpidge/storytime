@@ -62,7 +62,7 @@ Sarah let him in. He had come because she needed a geneticist to tell her she wa
 
 He asked for the ordinary cases as well as the unusual ones. The blanks might mean that nobody knew the parent, or that nobody had been required to record it. He wanted the original installation sheets.
 
-Sarah had already run the subcontractor’s calibration software against the rejected cases. It had found nothing. David looked at the invoices instead. Beneath the software and bench-test charges was an allowance for corrective material recovered from the unit being replaced.
+Sarah had already run the subcontractor’s calibration software against the rejected cases. It had found nothing. David looked at the invoices instead. Beneath the software and bench-test charges was an allowance for corrective material recovered from the unit being replaced. The carrier was a removable calibration board, separate from the factory board that remained in the replacement. Its recovery ticket identified the old unit as its source, but neither the manifest nor the installation record said who had removed it or when.
 
 “There’ll be a parts schedule,” he said.
 
