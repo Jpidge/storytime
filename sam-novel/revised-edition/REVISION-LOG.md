@@ -308,3 +308,8 @@ Added a short exchange in Section Twelve in which David names the asymmetry betw
 ## 2026-12-24 — Section Seven concurrent-thread reminder
 
 Added one source-supported temporal bridge at the opening of Section Seven: Betty’s visit record remains distinct from Sarah’s appeal and the inspector’s temporary collection pause, with the Monday decision still ahead. This carries the opening conflict through the administrative middle without inventing a new event, implying a resolution, or making Betty’s evidence serve Sarah’s case. The larger Sections 4–8 structural integration and compression remain open.
+
+
+## 2026-12-24 — Sections Sixteen–Eighteen authorization-clock reconciliation
+
+Clarified Section Seventeen's later authorization checkpoint as 12:10, three hours before expiry. Together with the explicitly stated overnight hold after the prior day's preparation, the 7:10 review follows the roughly thirty-two-hour checkpoint by one day and leaves roughly eight hours. Section Eighteen's thirty-five-minute move/changeover leaves two hours and twenty-five minutes. This addresses Rowan's specific clock/departure arithmetic point without changing the duration, clinical decisions, route, or outcome. The wider integrated chronology and spatial-staging review remain open.
