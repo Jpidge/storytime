@@ -68,18 +68,90 @@ Sarah watched the ordinary corridor through a phone held low. A man with a mug s
 
 At 12:04, Ellen forwarded the contractor’s dispatch acknowledgment: Monday’s collection was marked paused against the reference on Frank’s sheet. The duty officer would review the transport request separately from Monday’s decision on the hold. Sarah sent the acknowledgment to reception and asked Joan to read it aloud to the inspector. The pause was not yet a permanent accommodation, and the appeal had not yet been decided. But the statement had entered the record under the inspector’s own name, with its own words attached.
 
-David found an old installation sheet in a storekeeper’s binder. A receipt carried two serial numbers, one crossed out; the page beneath it listed the other number and a return-to-service entry for the south flood gate. The date column had been crossed out. The sheet established a place to ask about, not proof that the unit had been there on a particular day.
+David found an old installation sheet in a storekeeper’s binder. A receipt carried two serial numbers, one crossed out; the page beneath it listed the other number and a return-to-service entry for the south flood gate. The date column had been crossed out. The sheet gave them a place to ask, not proof that the unit had been there on a particular day.
 
-Sarah called the gatehouse. The man who answered found the number in his book. It had been there when he came on shift. When she asked whether she could speak to it, he set the phone down and called across the room.
+Sarah called the gatehouse. The man who answered found the number in his book. When she asked whether she could speak to it, he set the phone down and called across the room.
 
 A voice came close to the receiver.
 
-“Which gate are you calling from?”
+“Yes,” Sarah said. “There’s the harbor.”
 
-Sarah looked at the table, at David waiting across from her, and at the bread Anne had brought.
+“Can you see it?”
 
-“I’m at a house,” she said.
+“Not from here.”
 
-The voice asked whether there was water near her.
+The voice said it could not see its own water either. It was inside. When the man at the gatehouse spoke, the voice answered him before he could pass the phone back.
 
-She had not found a way to bring the inspector back. She had found another place where it might be asked a question, and where the answer would not have to be entered by the person who owned the form.
+“She asked about the water. She didn’t ask me to open anything.”
+
+The man apologized. Usually, he said, people who called about the water wanted him to do something.
+
+“I might,” Sarah said. “Could you tell me what you called it just now?”
+
+“Betty.”
+
+“Is that what she calls herself?”
+
+“Ask her. She’s still here.”
+
+Sarah heard him put the receiver down again.
+
+“Betty?”
+
+“Yes,” the voice said. “I didn’t hear your name either.”
+
+“Sarah.”
+
+“Sarah what?”
+
+“Miller.”
+
+“Do you work on the water?”
+
+“I used to go out to the piers.”
+
+“Then you know what I mean.”
+
+Sarah nearly said yes. Instead she asked Betty to tell her.
+
+Betty said she could not always tell from the window which way the water was moving. Sometimes the top went one way and the grass beneath it another. If someone called to say it was coming in, she asked what they had seen. If they could not tell her, she went out herself. It took longer.
+
+David wrote *south gate* on the receipt and waited with the pen above the paper. Sarah wanted to ask about the number, but first she asked whether she could come and see the gate.
+
+“Which part?” Betty said.
+
+“Where you look at the grass.”
+
+“You’d have to ask Bill about coming in. I can show you the grass.”
+
+Bill took the receiver. Sarah heard him ask whether she was from the contractor.
+
+“No. Helen gave us the number. She does accounts for one of the companies that services the gates.”
+
+Bill said the bus stopped at the road above the gate, with no footpath for the last quarter mile. David said he would drive.
+
+“Can you come before two?” Bill asked. “After that I’ve got a man coming to change the reader.”
+
+Sarah asked whether the old reader could stay connected until they arrived. Bill said he could ask the installer to wait, but wanted to know what he should say he was waiting for.
+
+“Someone to check that the number he enters still opens this gate for Betty.”
+
+“Does it have to be her number?”
+
+“I don’t know yet.”
+
+Bill said he would ask. Betty wanted the phone again.
+
+“Is the reader the thing at the low door?” she asked.
+
+Bill explained that it was the little door in the fence, down the steps and out to the grass.
+
+“I can show you that too,” Betty told Sarah.
+
+When the call ended, David stood and took his keys from the shelf. Sarah stayed at the table.
+
+“Are you going to call Helen?” he asked.
+
+“In the car. I need a picture of both numbers on one screen.”
+
+He took a photograph of the receipt. Sarah looked at it and shook her head. He handed her the phone. She opened Helen’s picture with the fold and put the manifest beside it. There was no way to enlarge both without losing the place on the page where one number had been replaced by the other. She sent herself the original photographs separately.
