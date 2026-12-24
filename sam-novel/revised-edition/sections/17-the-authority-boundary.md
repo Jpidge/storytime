@@ -40,7 +40,7 @@ Sarah heard what Saye was and was not saying. She did not call the measurements 
 
 “A validated profile for this condition, or an operating arrangement whose safety responsibilities the Authority can define and accept.”
 
-At seven that morning, roughly eight hours remained on the temporary authorization. Collins glanced at the clock. “We have hours, not days.”
+At 7:10 that morning, roughly eight hours remained on the temporary authorization. Collins glanced at the clock. “We have hours, not days.”
 
 “I know,” Saye said. “We cannot validate a new arrangement before the temporary authorization expires.”
 
