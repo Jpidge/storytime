@@ -402,3 +402,8 @@ Compared the revised transition with serial Chapter 22 and the current Section F
 ## 2026-12-24 — Section 12 paternal-ancestry checkpoint
 
 Section Twelve now gives David an explicit perspective on the familiar paternal contribution: ordinary meiosis describes the route of inheritance, not the absence of ancestry, variation, or unknowns. This directly addresses one bounded part of Rowan's criticism that David's genetic contribution was unexplored. It does not close the broader character-arc gate; Sarah's affirmative agency, the relationship's development across the whole book, and the independent integrated read remain open. No mechanism-spec change, serial edit, Rowan-owned edit, or publication change was made.
+
+
+## 2026-12-24 — Section Seven concurrent-thread checkpoint
+
+Section Seven now carries forward the still-pending Monday appeal and temporary inspector-collection pause while explicitly keeping them separate from Betty’s visit record. This is a source-supported continuity bridge, not a resolution or a new event. The wider Sections 4–8 structural braid, compression, character/agency, chronology, and independent integrated-read gates remain OPEN. Rowan’s review remains active; PR #168 is not ready for another handoff or merge.
