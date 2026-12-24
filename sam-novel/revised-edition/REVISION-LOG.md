@@ -277,3 +277,7 @@ Clarified the boundary between the completed transport handoff and the receiving
 ## 2026-12-23 — Section Four Betty-stakes disposition reconciliation
 
 Reconciled the open-gate description with the current Section Four text. Betty's immediate risk is now explicit in the opening movement, and Sarah's still-live restriction and Monday appeal remain visible without conflating the two cases. This closes only the narrow “what happens to Betty if the record stands?” legibility point. The larger Sections 3–8 structural braid and compression remain open; the previously logged Section Five and Section Eight compressions are retained as prior work, not repeated. No manuscript text changed in this bookkeeping step.
+
+## 2026-12-23 — Section Eighteen repetition compression
+
+Compressed the repeated explanation of the three municipal responses and the manual-route boundary. Section Seventeen already establishes the distinct response states, local operating authority, and the loss of shared coordination; Section Eighteen now carries forward only the warning's immediate meaning and the extra human reconciliation work. Preserved the receiving bed, direct trace request, changed workload, unchanged clinical limits, and the receiving service's responsibility for its local decisions. The transfer choice, measured route, and subsequent demand response are unchanged. This is a bounded repetition pass, not closure of the wider Sections 15–19 structural and pacing critique or the independent whole-book read.
