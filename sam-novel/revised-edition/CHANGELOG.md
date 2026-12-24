@@ -263,3 +263,7 @@ Removed a repeated explanation of the monitor file's inability to identify locat
 ## 2026-12-24 — Section One carrier provenance clarification
 
 Defined the carrier as a removable calibration board distinct from the replacement's installed factory board, while retaining the source record's unresolved removal time and actor. No new installation or ancestry claim was introduced.
+
+## 2026-12-24 — Sections Seventeen–Eighteen timing clarification
+
+Made the temporary-authorization clock explicit across the morning review and manual transfer: 7:10 review, 12:10 departure, 35-minute move/changeover, and approximately 2:25 remaining. No operational or clinical outcome changed.
