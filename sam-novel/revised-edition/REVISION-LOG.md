@@ -285,3 +285,7 @@ Compressed the repeated explanation of the three municipal responses and the man
 ## 2026-12-23 — Section Seven repetition compression
 
 Removed the second explanation that the retained monitor file cannot locate the device or identify who was present on each date. Section Six already establishes that limitation; Section Seven now keeps the distinction that matters at this point in the scene: the depot file carries readings, while the visits record carries places and people, and neither supplies the other's missing history. The fuller statement of the file's limits remains where Betty first asks what it can establish about her house. No evidence, date, source, result, or uncertainty was removed. This is a local prose compression only; the wider Sections 4–8 braid and independent integrated read remain open.
+
+## 2026-12-24 — Section One carrier provenance clarification
+
+Clarified that the recovered carrier is a removable calibration board, distinct from the factory board remaining in the replacement inspector. The source records identify the old unit as the carrier's source but do not identify who removed it or when; the revised prose now preserves that uncertainty rather than leaving the carrier/factory-board relationship ambiguous. No installation, transfer, or ancestry conclusion was added. The integrated chronology and wider structural, character, institutional, mechanism, and independent prose gates remain open.
