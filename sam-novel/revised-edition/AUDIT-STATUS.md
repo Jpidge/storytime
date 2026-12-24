@@ -416,3 +416,7 @@ The specific authorization-clock discrepancy identified in Rowan's book-level re
 ## 2026-12-24 — Section Four bag-repair chronology
 
 Compared Section Four's closing bag beat with source Chapters 32–33 and Section Five's opening. The prior offer/permission wording contradicted the source, where Anne has already sewn the corner and tested it with a teaspoon before Betty arrives; Betty's later key test is distinct. Section Four now preserves that order. This closes only the local bag-repair chronology point. The integrated Sections 4–8 braid, compression, and independent whole-book read remain open. No serial, Rowan-owned manuscript, shared specification, or publication state changed.
+
+## 2026-12-24 — Section Eight routing compression checkpoint
+
+A bounded prose pass shortened the opening equipment-query handoff and reduced one-off name load by identifying the onward recipient by role. Rechecked the section's distinct collection, visit, equipment-query, and onward-message references, the full log and bench-sheet attachments, Betty's signed account, the correction's source, and the allocator's acknowledgement. No source, date, evidence, result, or authority changed. This closes only the local routing/repetition point. The integrated Sections 4–8 braid, broader repetition pass, character/agency, chronology, mechanism, and independent whole-book gates remain OPEN. Rowan's review remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
