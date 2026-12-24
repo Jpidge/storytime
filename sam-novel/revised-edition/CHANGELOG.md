@@ -282,3 +282,8 @@ Added a bounded exchange that makes David's paternal ancestry visible as inherit
 ## 2026-12-24 — Section Seven concurrent-thread continuity
 
 Added a concise reminder that Betty’s visit record, Sarah’s appeal, and the inspector’s temporary collection pause remain separate while Monday is still ahead. No event or outcome was added; the larger middle-section braid remains in progress.
+
+
+## 2026-12-24 — Section Four bag-repair continuity
+
+Aligned the bag-repair sequence with source Chapters 32–33: Anne's completed spoon test precedes Betty's arrival and separate key test. Removed the contradictory offer/permission beat; no source event or later test was changed.
