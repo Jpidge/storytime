@@ -243,3 +243,5 @@ Specified that the first receiving-service reading stops the planned switch from
 ## 2026-12-23 — Section Nineteen audit disposition reconciliation
 
 Reconciled the audit record with the current Section Nineteen sequence: confidential clinical disclosure for care is complete, while any public methods/evidence release is deferred and separately optional. No public filing is made a condition of care, and David's decision remains independent. No manuscript text or shared specification changed in this audit-only update.
+
+- 2026-12-23: Compressed the repeated Section Five hold acknowledgment while preserving the distinction between dispatch receipt and the depot's open collection record.
