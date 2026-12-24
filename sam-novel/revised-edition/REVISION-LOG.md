@@ -293,3 +293,8 @@ Clarified that the recovered carrier is a removable calibration board, distinct 
 ## 2026-12-24 — Sections Seventeen–Eighteen authorization clock reconciliation
 
 Aligned the temporary authorization timestamps across the overnight hold and manual transfer. Section Seventeen now anchors the morning review at 7:10, eight hours before the stated expiry; Section Eighteen records departure at 12:10, with the 35-minute move/changeover leaving approximately 2 hours 25 minutes. This makes the previously implicit elapsed-time arithmetic inspectable without changing the authorization, route, measurements, or clinical decisions. The integrated chronology and remaining whole-book gates stay open.
+
+
+## 2026-12-24 — Section Three-to-Four transition restored
+
+Restored the source-supported gatehouse call that identifies Betty as the person Sarah has reached, gives Betty her own account of reading the water, and establishes the visit before the reader change. The exchange now carries the installation-sheet question into the next section through Sarah's request to keep the old reader connected until they can verify that the entered number still opens Betty's gate. This addresses the abrupt transition Rowan identified after Section Three without importing a new event or resolving Sarah's still-live appeal or the inspector's accommodation. Section Four's existing opening retains the subsequent unanswered question about whether Betty can still get back in. The wider middle-section braid and compression remain open.
