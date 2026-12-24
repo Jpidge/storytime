@@ -298,3 +298,8 @@ Aligned the temporary authorization timestamps across the overnight hold and man
 ## 2026-12-24 — Section Three-to-Four transition restored
 
 Restored the source-supported gatehouse call that identifies Betty as the person Sarah has reached, gives Betty her own account of reading the water, and establishes the visit before the reader change. The exchange now carries the installation-sheet question into the next section through Sarah's request to keep the old reader connected until they can verify that the entered number still opens Betty's gate. This addresses the abrupt transition Rowan identified after Section Three without importing a new event or resolving Sarah's still-live appeal or the inspector's accommodation. Section Four's existing opening retains the subsequent unanswered question about whether Betty can still get back in. The wider middle-section braid and compression remain open.
+
+
+## 2026-12-24 — Section 12 paternal-ancestry character pass
+
+Added a short exchange in Section Twelve in which David names the asymmetry between a novel maternal mechanism that attracts procedural scrutiny and his familiar paternal contribution, which still carries ancestry and uncertainty. The passage does not change the locked mechanism, the father's ordinary meiosis, the maternal substrate provenance, or the non-design rule. It gives David an independent interpretive position rather than leaving his contribution as a technical label. This partially addresses Rowan's character critique; Sarah's affirmative agency and the broader relationship arc remain open. The integrated character and final-prose gates remain open.
