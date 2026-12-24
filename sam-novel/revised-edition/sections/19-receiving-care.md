@@ -1,6 +1,6 @@
 # Section 19 — Receiving Care
 
-At the receiving service, the first local reading stopped the planned changeover from transport supply to the service's own schedule. The second reading agreed. The transport monitor showed the demand, but the supply schedule had not advanced with it.
+At the first scheduled local changeover reading, before the transport supply was replaced by the service's own schedule, the local measurement stopped that changeover. A second reading agreed. The transport monitor showed the demand, but the supply schedule had not advanced with it.
 
 The clinician asked for the local trace and the manual record from the previous check. No one touched the automatic profile.
 
