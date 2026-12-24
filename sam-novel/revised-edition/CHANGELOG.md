@@ -272,3 +272,8 @@ Made the temporary-authorization clock explicit across the morning review and ma
 ## 2026-12-24 — Section Three-to-Four narrative bridge
 
 Restored the source-supported gatehouse conversation from serial Chapter 22 at the end of Section Three. Betty is identified by name and speaks for herself before Sarah and David travel to the gate; the old-reader verification request now leads directly into the Section Four access problem. This is a structural continuity correction, not a resolution of the broader Sections 3–8 braid. Sarah's appeal and the inspector's temporary accommodation remain unresolved at this point. No serial, Rowan-owned material, shared specification, or publishing state changed.
+
+
+## 2026-12-24 — Section 12 character development
+
+Added a bounded exchange that makes David's paternal ancestry visible as inherited history rather than treating “ordinary meiosis” as neutral or self-explanatory. The locked mechanism and separate-book boundary are unchanged. This is a partial response to Rowan's critique, not completion of the character or whole-book gates.
