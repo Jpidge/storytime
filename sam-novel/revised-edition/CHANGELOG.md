@@ -259,3 +259,7 @@ Removed repeated explanation already established in Section Seventeen, retaining
 ## 2026-12-23 — Section Seven repetition compression
 
 Removed a repeated explanation of the monitor file's inability to identify location and household use, retaining the concise distinction between the depot readings and the visits record. The fuller evidentiary limit remains in Section Six and in Betty's later question about the household event. No evidence or source boundary changed. The larger Sections 4–8 braid and independent integrated read remain open.
+
+## 2026-12-24 — Section One carrier provenance clarification
+
+Defined the carrier as a removable calibration board distinct from the replacement's installed factory board, while retaining the source record's unresolved removal time and actor. No new installation or ancestry claim was introduced.
