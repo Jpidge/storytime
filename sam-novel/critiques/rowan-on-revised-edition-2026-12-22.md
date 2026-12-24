@@ -102,3 +102,8 @@ Tightened the repeated depot/dispatch status passage so the reader follows the m
 ## 2026-12-23 — Section Nineteen public-release timing follow-through
 
 The manuscript initially separated confidential clinical disclosure from public release, but then had Sarah sign a public schedule before later dialogue said no public filing had been made and that she would decide separately. Corrected the sequence: the clinical team receives what it needs confidentially; Sarah defines limits for any later public package but defers authorization and leaves the schedule unsigned during acute care; David retains an independent publication decision. This completes the specific consent-choice correction without making publication a condition of treatment. The wider book-level critique remains active.
+
+
+## 2026-12-23 — Sections Eighteen–Nineteen handoff continuity
+
+Clarified the boundary between the completed transport handoff and the receiving service's first scheduled local changeover reading. Section Eighteen now ends with the receiving service accepting responsibility and its local care plan; Section Nineteen begins at the first scheduled reading under that plan. This removes the impression that arrival and handover are replayed while preserving the subsequent measured interruption to the planned supply change. No clinical decision, measurement, timing, consent, or outcome was changed. This closes only the bounded arrival/handoff staging point; the wider chronology, spatial staging, structural, prose, character, mechanism, institutional, and independent integrated-read gates remain open. Rowan's review remains active; PR #168 is not ready for merge or a new critique handoff.
