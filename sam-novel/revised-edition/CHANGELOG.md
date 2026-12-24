@@ -267,3 +267,8 @@ Defined the carrier as a removable calibration board distinct from the replaceme
 ## 2026-12-24 — Sections Seventeen–Eighteen timing clarification
 
 Made the temporary-authorization clock explicit across the morning review and manual transfer: 7:10 review, 12:10 departure, 35-minute move/changeover, and approximately 2:25 remaining. No operational or clinical outcome changed.
+
+
+## 2026-12-24 — Section Three-to-Four narrative bridge
+
+Restored the source-supported gatehouse conversation from serial Chapter 22 at the end of Section Three. Betty is identified by name and speaks for herself before Sarah and David travel to the gate; the old-reader verification request now leads directly into the Section Four access problem. This is a structural continuity correction, not a resolution of the broader Sections 3–8 braid. Sarah's appeal and the inspector's temporary accommodation remain unresolved at this point. No serial, Rowan-owned material, shared specification, or publishing state changed.
