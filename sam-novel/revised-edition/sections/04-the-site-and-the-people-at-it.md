@@ -26,9 +26,7 @@ At two, the installer fitted the new reader and tested the marked blank. Its lig
 
 The job named Pier Six. The gatehouse book named South Gate. The number was valid, but belonged to a different place. Sarah photographed the screen with the marked card beside it and asked for the old reader to be restored. Betty tested her own card; the familiar click came, and the door opened. The old arrangement worked. The replacement test remained invalid.
 
-The installer read the revised note back to Bill, keeping both site names visible and the location unresolved. Bill would not sign a statement that recorded his presence without saying where he had been. Sarah wrote down the job number; the installer could not confirm whether it would survive a site-name correction.
-
-Betty asked whether the installer would return. She wanted him to come after she had been out to the water. Bill asked what time to record; Betty chose half past two, allowing for the longer route if the water was up. He wrote her request in the gatehouse book.
+The installer read the revised note back to Bill, keeping both site names visible and the location unresolved. Bill would not sign a statement that recorded his presence without saying where he had been. Sarah wrote down the job number; the installer could not confirm whether it would survive a site-name correction. Betty asked for a return visit after she had been out to the water. She chose half past two, allowing for the longer route if the water was up, and Bill entered the request in the gatehouse book.
 
 The visit reference, equipment number, and site identifier had been treated as interchangeable. Sarah called Helen, who could see the contractor’s account but not the physical visit. The account belonged to Hale Marine Services. Helen requested the complete visit sheet and kept the old visit, the test, and the proposed replacement as separate references.
 
