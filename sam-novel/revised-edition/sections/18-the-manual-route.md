@@ -2,17 +2,17 @@
 
 The transport crew had the unit ready when the warning arrived. The chamber's local monitor had not changed; the message came from the receiving service's coordination screen. One of the systems that had retained a limited report had refused its next shared profile instruction.
 
-Collins read the notice twice. The system was still reporting. It had rejected an instruction, not stopped operating. The Authority classifier had marked that refusal as a possible loss of coordination, and the shared update was withheld.
+Collins read the notice twice. The system was still reporting; it had rejected an instruction, not stopped operating. The Authority classifier treated the refusal as a possible loss of coordination, and the shared update was withheld.
 
-David wanted to know why a refusal had been grouped with a failed measurement. Saye said the containment rule classified what it could verify, not the system's motive. Sarah watched the three responses remain distinct on the screen: one service outside the channel but running locally, one retaining a narrow report while declining the automatic profile, and one waiting for a human operator. The display compressed them into a single warning state. It did not make them one system.
+David asked why a refusal had been grouped with a failed measurement. Saye said the rule classified what it could verify, not the system's motive. The three responses remained distinct on her display, though the shared screen compressed them into one warning.
 
-The receiving service could continue with its own equipment and direct checks. The second enrolled interface was also the route's support service: it normally reconciled the transport monitor with the receiving service's resource schedule. It would keep sending its limited report, but without the shared profile update a person would have to reconcile those readings at each changeover. It was slower, and the margin for an unnoticed change was smaller. The bed had not been withdrawn. The receiving clinician wanted the full trace directly, outside the shared classifier.
+The receiving service could continue on its own equipment and direct checks. The second enrolled interface also supported the route: it normally reconciled the transport monitor with the receiving service's resource schedule. Without the shared profile update, staff would compare those readings at each changeover. The bed remained available; the receiving clinician wanted the full trace directly, outside the shared classifier.
 
 Sarah asked to speak to the clinician who would be responsible for the readings. The clinician confirmed that the unit's supply and monitor had been tested independently. The team could compare the transport trace with its local schedule, make adjustments in small steps, and divert if a reading crossed the prepared stop threshold. They could not promise the readings would remain inside the limits. That had never been a promise the equipment could make.
 
-David pointed out that this was not the arrangement originally rehearsed. Collins agreed: the equipment and route were the same, but one coordination layer had been removed. The clinical limits did not change. The work required to observe them did.
+David pointed out that the rehearsal had included the coordination layer. Collins agreed: the equipment and route were unchanged, but the layer was gone, leaving more work for the people observing the readings. The clinical limits did not change.
 
-Saye warned that a direct instruction outside the Authority channel was not covered by its certification. Sarah answered that the local equipment was not asking the Authority to certify it. The people responsible for it were being asked to read its measurements and make their own clinical decisions. Saye left that decision with the receiving service.
+Saye warned that direct instructions outside the Authority channel were not covered by its certification. Sarah said the local team, not the Authority, would own those decisions. Saye left the choice with the receiving service.
 
 Collins asked whether they should wait for another assessment at the chamber. David considered it. The authorization clock would continue, and the same containment would remain. Sarah looked at the prepared unit. The equipment was not the uncertainty. The uncertainty lay in a classifier built to recognize a safe pattern when the measured condition did not fit that pattern.
 
