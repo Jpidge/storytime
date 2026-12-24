@@ -388,3 +388,7 @@ Compared the repeated monitor-history statements within Sections Six and Seven. 
 ## 2026-12-24 — Section One carrier/factory-board distinction
 
 Addressed Rowan's specific Section One continuity question by distinguishing the recovered removable calibration carrier from the factory board that remained installed in the replacement inspector. The source records establish the carrier's recovery from the old unit but do not identify who removed it or when; the revised manuscript now states that limit plainly. This closes only the local terminology/provenance ambiguity, not the full chronology or source-staging gate. The broader Sections 3–8 structural integration, compression, character/agency, institutional, positive mechanism explanation, and independent integrated-read gates remain OPEN. Rowan's keep-list remains binding. No serial, Rowan-owned material, shared mechanism specification, or publication state changed.
+
+## 2026-12-24 — Sections Seventeen–Eighteen authorization clock
+
+Reconciled the clock anchors: 7:10 morning review with approximately eight hours remaining; 12:10 departure; 35-minute move and first changeover; approximately 2 hours 25 minutes remaining at completion. The arithmetic is now explicit and internally consistent at the stated precision. This closes only this local timing ambiguity; the integrated 21-section chronology and other independent whole-book gates remain OPEN. Rowan's critique and keep-list remain active. No shared specification, serial, Rowan-owned material, or publication state changed.
