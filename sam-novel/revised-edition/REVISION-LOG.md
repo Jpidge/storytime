@@ -263,3 +263,8 @@ Updated the audit status to supersede its earlier description of Section Ninetee
 ## 2026-12-23 — Section Five arrival continuity
 
 Aligned the revised scene's arrival beat with the source chapter: the bell rings at 9:40 and the fitter does not knock. The instruction to ring once and wait is therefore visible in the action, not merely present on the service sheet. No event, evidence, or outcome changed. The wider structural, compression, character, institutional, mechanism, chronology, and independent integrated-read gates remain open.
+
+
+## 2026-12-23 — Section Five dispatch/depot handoff compression
+
+Combined the repeated hold acknowledgment into one sequence that distinguishes dispatch's receipt of the request from the depot's still-open collection record. Retained the reversed address, equipment plate, original visit and return-sheet references, and the depot clerk's limited authority. No collection or evidence state was changed.
