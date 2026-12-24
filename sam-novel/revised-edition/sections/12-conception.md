@@ -66,6 +66,16 @@ They returned the next morning. The embryo had divided. Sarah could tell which i
 
 Sarah knew that as science. She had wanted something easier to point to.
 
+David looked again at the two contributions on the report. “We keep calling mine ordinary meiosis. That tells us how it arrives, not what it carries.”
+
+Sarah turned toward him.
+
+“My half has its own ancestry, its own variation, its own unknowns. Nobody has to build a new procedure around it, so nobody asks me to explain it. Yours is the part everyone wants to understand because it is new. That doesn't make mine neutral.”
+
+“No,” Sarah said. “It makes it easier to leave unexamined.”
+
+He nodded. “I don't want us to confuse familiar with understood.”
+
 David asked whether the maternal controls could remain silent. Collins said that remained possible. A finding of silence would have to be scoped to the tissue and assay; failure to detect a signal could not decide every meaning of kinship.
 
 “Then what would this be?” Sarah asked.
