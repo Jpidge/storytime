@@ -412,3 +412,7 @@ Section Seven now carries forward the still-pending Monday appeal and temporary 
 ## 2026-12-24 — Sections Sixteen–Eighteen authorization-clock checkpoint
 
 The specific authorization-clock discrepancy identified in Rowan's book-level review is reconciled in the manuscript: the overnight hold makes the day between Sections Sixteen and Seventeen explicit; the 7:10 review leaves roughly eight hours; the 12:10 departure checkpoint leaves three hours; and the thirty-five-minute move/changeover leaves two hours and twenty-five minutes. This closes the bounded authorization-clock arithmetic point only. Full chronology, spatial staging, structural integration, character, mechanism explanation, prose compression, and independent integrated-read gates remain open. Rowan's review remains active; PR #168 is not ready for a new handoff or merge.
+
+## 2026-12-24 — Section Four bag-repair chronology
+
+Compared Section Four's closing bag beat with source Chapters 32–33 and Section Five's opening. The prior offer/permission wording contradicted the source, where Anne has already sewn the corner and tested it with a teaspoon before Betty arrives; Betty's later key test is distinct. Section Four now preserves that order. This closes only the local bag-repair chronology point. The integrated Sections 4–8 braid, compression, and independent whole-book read remain open. No serial, Rowan-owned manuscript, shared specification, or publication state changed.
