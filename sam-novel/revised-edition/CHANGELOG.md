@@ -254,3 +254,8 @@ Aligned the audit record with the existing Section Four treatment of Betty's con
 ## 2026-12-23 — Section Eighteen repetition compression
 
 Removed repeated explanation already established in Section Seventeen, retaining the immediate warning, the limited report, the additional manual reconciliation at each changeover, and the receiving service's independent responsibility. No clinical threshold, route, consent, measurement, or outcome changed. The larger middle-section braid, character, institutional, and whole-book prose gates remain open.
+
+
+## 2026-12-23 — Section Seven repetition compression
+
+Removed a repeated explanation of the monitor file's inability to identify location and household use, retaining the concise distinction between the depot readings and the visits record. The fuller evidentiary limit remains in Section Six and in Betty's later question about the household event. No evidence or source boundary changed. The larger Sections 4–8 braid and independent integrated read remain open.
