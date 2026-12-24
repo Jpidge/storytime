@@ -289,3 +289,7 @@ Removed the second explanation that the retained monitor file cannot locate the 
 ## 2026-12-24 — Section One carrier provenance clarification
 
 Clarified that the recovered carrier is a removable calibration board, distinct from the factory board remaining in the replacement inspector. The source records identify the old unit as the carrier's source but do not identify who removed it or when; the revised prose now preserves that uncertainty rather than leaving the carrier/factory-board relationship ambiguous. No installation, transfer, or ancestry conclusion was added. The integrated chronology and wider structural, character, institutional, mechanism, and independent prose gates remain open.
+
+## 2026-12-24 — Sections Seventeen–Eighteen authorization clock reconciliation
+
+Aligned the temporary authorization timestamps across the overnight hold and manual transfer. Section Seventeen now anchors the morning review at 7:10, eight hours before the stated expiry; Section Eighteen records departure at 12:10, with the 35-minute move/changeover leaving approximately 2 hours 25 minutes. This makes the previously implicit elapsed-time arithmetic inspectable without changing the authorization, route, measurements, or clinical decisions. The integrated chronology and remaining whole-book gates stay open.
