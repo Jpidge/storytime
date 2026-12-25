@@ -306,3 +306,7 @@ Tightened repeated service-reference and collection handoffs while preserving Be
 ## 2026-12-25 — Section Six timer-test setup clarification
 
 Made the empty-output timer setup explicit against source Chapters 44–45: the timer is connected to Bill’s monitor while nothing is connected to the timer’s own outlet. This distinguishes the timer’s moving clock from the monitor’s zero reading and keeps the later bench-meter check separate. No result or evidence boundary changed; the broader middle-section revision remains in progress.
+
+## 2026-12-25 — Section Seven repetition reduction
+
+Removed a duplicated one-sentence status recap already supplied by Section Six. Section Seven now moves directly into Betty’s message and her own submission, without losing the pending Sarah/inspector thread. No plot or evidence changed; the broader middle-section integration remains open.
