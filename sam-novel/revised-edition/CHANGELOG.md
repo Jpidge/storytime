@@ -332,3 +332,8 @@ Checked Sections 9–12 against locked mechanism v2. The positive account of reg
 ## 2026-12-25 — Section Twenty public-release continuity
 
 Clarified that an unauthorized quotation leak is not the deferred public research filing. Preserved the privacy incident without contradicting Sarah's decision not to authorize a public filing during care. No other events or outcomes changed.
+
+
+## 2026-12-25 — Section Four transition compression
+
+Removed a repeated gatehouse-call recap at the Section Three–Four boundary. Betty's immediate access stakes and Sarah's still-live appeal remain in the opening movement; no event or outcome changed.
