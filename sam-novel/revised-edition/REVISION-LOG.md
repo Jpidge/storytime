@@ -340,3 +340,7 @@ Compared the timer demonstration with source Chapters 44–45. The revised passa
 ## 2026-12-25 — Section Seven removes repeated status recap
 
 Removed the opening sentence that restated Sarah’s pending appeal and the inspector’s paused collection immediately after Section Six had already established both. Section Seven now opens directly on Betty’s message and her choice to submit her own statement. The separate Sarah/inspector thread remains explicit in Section Six and is resolved later in Section Eight; no event, deadline, status, evidence, or source claim changed. This is a local repetition correction, not completion of the integrated Sections 3–8 braid or whole-book gates.
+
+## 2026-12-25 — Section Eight access-status precision
+
+Replaced the ambiguous statement that “the holds had been dealt with” with the distinct status actually established by the section: the Authority hold had been removed from the access record, while Saye’s assessment referral and the employer’s field restriction remained unresolved. This prevents the sentence from implying that all access restrictions were lifted before the following paragraphs state otherwise. No decision, date, authority, or outcome changed. The integrated Sections 3–8 and whole-book gates remain open.
