@@ -367,3 +367,8 @@ Resolved a location ambiguity against Section Nineteen's explicit distinction be
 ## 2026-12-25 — Section Twenty public-release continuity correction
 
 Separated the unauthorized circulation of a quotation from an authorized public research filing. Section Nineteen defers the public filing; Section Twenty now makes clear that the later request and copied internal draft do not imply Sarah authorized publication. The quotation's circulation remains irreversible, while clinical disclosure remains confidential. No research release, clinical decision, or outcome changed. The wider book-level critique remains active.
+
+
+## 2026-12-25 — Section Four transition compression
+
+Removed the opening recap that repeated the preceding section's gatehouse call and its unanswered access question. Section Three now carries the call directly into the visit; Section Four opens on Betty's concrete exposure if the job remains marked complete. The live Monday appeal and Sarah's restricted access remain explicit, and Betty's case remains distinct. No event, evidence, date, or outcome changed. The wider Sections 3–8 integration and whole-book review remain open.
