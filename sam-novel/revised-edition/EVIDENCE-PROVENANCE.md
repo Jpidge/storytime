@@ -217,3 +217,8 @@ The comparison supports the retained source sequence and the locked mechanism's 
 ## 2026-12-18 — Section 15 chronology anchor correction
 
 Serial Chapter 77 explicitly places the acute-care sequence in late May, nearly seven months after the morning David burnt the toast; revised Section Twelve places that conception decision in the first week of November. The revised Section Fifteen had retained the March comparison and April reproduction but omitted the late-May temporal anchor. Restored the source-supported sentence at the opening of Section Fifteen. This repairs elapsed-time context without changing the clinical sequence, treatment decision, or outcome. The serial remains untouched.
+
+
+## 2026-12-24 — Section 8 Anne/keys continuity
+
+Compared the restored closing detail with serial Chapter 69. The keys are found by the string hanging from Anne’s bag; Betty chooses the small key without looking. This is a source-supported household continuity detail, not a new action or inference. It preserves the serial’s physical relationship between Anne’s bag and Betty’s keys while retaining Betty’s independent departure. No other source boundary or chronology changes.
