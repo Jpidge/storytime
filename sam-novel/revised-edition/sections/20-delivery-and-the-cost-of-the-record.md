@@ -4,15 +4,15 @@ The second reading confirmed the rise.
 
 The clinician kept the present support in place and asked for the independent line to be checked before anything moved. The next measurements agreed within tolerance. The margin was smaller again.
 
-“Stop the current route,” she said. “Leave the receiving room. We are transferring to the prepared delivery room.”
+“Stop the current route,” she said. “Leave this receiving room. We are moving to the prepared delivery room within this hospital’s receiving service.”
 
 The contingency had been written into the care plan before the readings reached it. Collins confirmed the route and the independent supply at the destination. The clinician asked for a second confirmation. The first check was not enough.
 
 David asked whether the Authority had to release anything. The temporary transfer authorization had ended with the receiving service's acceptance of the handover. The containment notice still governed Authority-connected systems; it did not govern this local treatment decision. The restriction remained. So did the care.
 
-Saye called. The Authority could not attest to the equipment at the prepared service, and the connected support channel would remain restricted. The clinician sent the independent readings and limits statement to the review record without delaying the transfer. Saye did not certify the arrangement. No one asked her to.
+Saye called. The Authority could not attest to the receiving service’s local delivery-room equipment, and the connected support channel would remain restricted. The clinician sent the independent readings and limits statement to the review record without delaying the transfer. Saye did not certify the arrangement. No one asked her to.
 
-At the prepared room, the first connection did not register. The nurse checked the cable and read the output at the unit rather than trusting the receiving display. The supply was stable; the display had not refreshed. A second person compared the independent monitor with the manual trace. The next sample agreed. The team connected the unit and kept the independent line visible.
+At the receiving service’s prepared delivery room, the first connection did not register. The nurse checked the cable and read the output at the unit rather than trusting the receiving display. The supply was stable; the display had not refreshed. A second person compared the independent monitor with the manual trace. The next sample agreed. The team connected the unit and kept the independent line visible.
 
 The transfer took longer than the first route. The margin narrowed, then held. The clinician did not call it safe. She called the next reading.
 
