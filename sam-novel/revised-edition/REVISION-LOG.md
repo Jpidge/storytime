@@ -363,3 +363,7 @@ Completed a direct comparison of Sections 9–12 with locked mechanism v2 and Ro
 ## 2026-12-25 — Section Twenty receiving/delivery spatial staging
 
 Resolved a location ambiguity against Section Nineteen's explicit distinction between the receiving service and the separately prepared diversion service. The delivery room is now identified as part of the receiving hospital; the diversion service remains a contingency only if the stop threshold is crossed. The Authority's lack of certification is attached to the receiving service's local delivery-room equipment, not to an unexplained change of facility. No route, measurement, clinical decision, or outcome changed. The broader integrated chronology and independent whole-book read remain open.
+
+## 2026-12-25 — Section Twenty public-release continuity correction
+
+Separated the unauthorized circulation of a quotation from an authorized public research filing. Section Nineteen defers the public filing; Section Twenty now makes clear that the later request and copied internal draft do not imply Sarah authorized publication. The quotation's circulation remains irreversible, while clinical disclosure remains confidential. No research release, clinical decision, or outcome changed. The wider book-level critique remains active.
