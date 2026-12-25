@@ -40,4 +40,6 @@ Sarah looked at the empty socket.
 
 “Have my table back.”
 
+At the door, she found the keys by the string hanging from Anne’s bag. She chose the little one without looking.
+
 Betty went out on her own.
