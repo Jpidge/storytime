@@ -439,3 +439,7 @@ Clarified the physical setup of the empty-output timer test against source Chapt
 ## 2026-12-25 — Section Seven repeated-status checkpoint
 
 Removed the repeated opening recap of Sarah’s appeal and the inspector’s temporary collection pause. Those statuses remain established in Section Six and their later outcome remains in Section Eight; Section Seven now opens on Betty’s own action. This closes only the local repetition point. The integrated Sections 3–8 braid, broader repetition/compression, chronology, character/agency, institutional, mechanism, and independent whole-book gates remain OPEN. Rowan’s critique remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+## 2026-12-25 — Section Eight access-status checkpoint
+
+Clarified the distinction between the removed Authority hold, Saye’s still-unresolved assessment referral, and the employer’s continuing field restriction. The revised sentence no longer implies that all restrictions were resolved before the section describes the remaining limits. This closes only the local status-precision point. The integrated Sections 3–8 braid, broader repetition/compression, chronology, character/agency, institutional, mechanism, and independent whole-book gates remain OPEN. Rowan’s critique remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
