@@ -310,3 +310,7 @@ Made the empty-output timer setup explicit against source Chapters 44–45: the 
 ## 2026-12-25 — Section Seven repetition reduction
 
 Removed a duplicated one-sentence status recap already supplied by Section Six. Section Seven now moves directly into Betty’s message and her own submission, without losing the pending Sarah/inspector thread. No plot or evidence changed; the broader middle-section integration remains open.
+
+## 2026-12-25 — Section Eight access-status precision
+
+Clarified that removal of the Authority hold did not resolve Saye’s separate assessment referral or the employer’s field restriction. This removes an ambiguous summary without changing the sequence or outcome; the broader integration remains open.
