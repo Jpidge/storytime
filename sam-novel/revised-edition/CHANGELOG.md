@@ -319,3 +319,7 @@ Clarified that removal of the Authority hold did not resolve Saye’s separate a
 ## 2026-12-25 — Section Eight duplicate-status cleanup
 
 Removed a redundant sentence repeating the Authority-hold outcome; the preceding sentence already preserves the separate unresolved assessment referral and employer restriction. No status or outcome changed. The integrated revision remains in progress.
+
+## 2026-12-25 — Sections Seven–Eight test chronology
+
+Labeled the preliminary bench observation, dated the later timed empty-socket follow-up to December 8, and anchored the wall-meter comparison to the following morning before the monitor's next job. The three tests and their distinct evidence limits remain separate. No readings, source facts, or conclusions changed.
