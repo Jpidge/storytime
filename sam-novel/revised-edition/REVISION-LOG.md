@@ -321,3 +321,8 @@ Corrected the bag-repair beat against source Chapters 32–33. Anne has already 
 ## 2026-12-24 — Section Eight routing compression
 
 Compressed the opening equipment-query handoff by removing repeated reference setup and tightening the visits-office exchange. Replaced the one-off recipient name Pat Wilson with the role “visit allocator,” while retaining the acknowledgement and attachment of the correction to the earlier message. The query, collection, visit, and equipment references remain distinct; the full log, fitter’s sheet, signed account, source correction, and onward-recipient confirmation remain in the sequence. No evidence, date, outcome, or authority changed. The broader Sections 4–8 integration and independent whole-book read remain open.
+
+
+## 2026-12-24 — Section Eight restores Anne’s bag detail
+
+Restored the source-supported closing detail from serial Chapter 69: Betty finds the keys by the string hanging from Anne’s bag and chooses the little key without looking. This keeps Anne’s household presence materially continuous through the final return to Betty’s independent movement; it adds no new event or inference. The source serial remains untouched. The integrated character/agency and whole-book gates remain open.
