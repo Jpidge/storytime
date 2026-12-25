@@ -1,7 +1,5 @@
 # Section Seven — What the Log Can Say
 
-The message concerned Betty’s visit. Sarah’s own appeal and the inspector’s paused collection remained separate, with Monday still ahead.
-
 After lunch Sarah opened a new message to the visits address. Betty chose the statement with her name on it. The first photograph made her name too pale to read; at the window she held the corners flat while Sarah took it again, and this time the name showed clearly. The sideways sheet stayed in its envelope until Betty brought it out to check the headings and the row Sarah had found in the depot file. They put it with the photograph. Sarah used the date in Mo’s picture of the depot book and read the subject as sent: *Statement for visit to number 26, Thursday 19 November*. She left out the replacement reference: it was in the dispatch email, not on Jo’s sheet. Betty asked for her name in the first line, read the message, and pressed Send herself.
 
 The reply arrived before Sarah closed the laptop. It confirmed receipt and supplied a message number, not a visit number. Betty asked whether it said which visit; it did not. She had asked the office to identify the visit, and the receipt had not answered. She asked Sarah to leave the message open. The envelope now carried the message number and the words *message received*, not a visit number. The depot’s full monitor file had gone through a different route; the visits record held the places and people. Neither could supply the other’s missing history.
