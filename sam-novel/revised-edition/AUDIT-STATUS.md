@@ -443,3 +443,8 @@ Removed the repeated opening recap of Sarah’s appeal and the inspector’s tem
 ## 2026-12-25 — Section Eight access-status checkpoint
 
 Clarified the distinction between the removed Authority hold, Saye’s still-unresolved assessment referral, and the employer’s continuing field restriction. The revised sentence no longer implies that all restrictions were resolved before the section describes the remaining limits. This closes only the local status-precision point. The integrated Sections 3–8 braid, broader repetition/compression, chronology, character/agency, institutional, mechanism, and independent whole-book gates remain OPEN. Rowan’s critique remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-25 — Section Eight duplicate-status cleanup
+
+Removed the repeated sentence restating removal of the Authority hold. The remaining sentence preserves the distinct state: the Authority hold was removed from the access record; Saye’s assessment referral and the employer’s field restriction remained separate and unresolved. This closes only a local repetition point. The integrated Sections 3–8 braid, broader repetition/compression, chronology, character/agency, institutional, mechanism, and independent whole-book gates remain OPEN. Rowan’s critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
