@@ -291,3 +291,8 @@ Aligned the bag-repair sequence with source Chapters 32–33: Anne's completed s
 ## 2026-12-24 — Section Eight routing compression
 
 Tightened the equipment-query opening and removed a repeated reference explanation. Used the role “visit allocator” for the one-off recipient name while preserving the onward acknowledgement. All record identifiers, attachments, source distinctions, and correction outcomes remain intact. The larger middle-section compression remains in progress.
+
+
+## 2026-12-24 — Section Eight restores Anne’s bag detail
+
+Restored the source-supported closing detail from serial Chapter 69: Betty finds the keys by the string hanging from Anne’s bag and chooses the little key without looking. This keeps Anne’s household presence materially continuous through the final return to Betty’s independent movement; it adds no new event or inference. The source serial remains untouched. The integrated character/agency and whole-book gates remain open.
