@@ -425,3 +425,8 @@ A bounded prose pass shortened the opening equipment-query handoff and reduced o
 ## 2026-12-24 — Section Eight Anne/keys continuity
 
 Restored the source-supported detail from serial Chapter 69 in which Betty finds the keys by the string hanging from Anne’s bag and chooses the small key without looking. This maintains Anne’s material presence at the section’s close and Betty’s independent movement. The local omission is corrected; the broader cross-section agency and integrated whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-24 — Section Five routing compression checkpoint
+
+A bounded prose pass consolidated repeated service-reference, read-back, and collection-routing explanations in Section Five. The distinct Pier Six/site, front-door/side-entrance, original/replacement-reference, dispatch/depot-hold, and plate/address facts remain present, as do Betty's own interventions, the supervisor escalation, the plug-monitor discovery, the scheduled collection, and Jo's disconnection record. This closes only the local repetition/compression point. The integrated Sections 4–8 braid, all-section source and chronology reconciliation, character/agency, mechanism, and independent whole-book gates remain OPEN. Rowan's review remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
