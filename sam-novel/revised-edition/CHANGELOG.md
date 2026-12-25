@@ -322,4 +322,4 @@ Removed a redundant sentence repeating the Authority-hold outcome; the preceding
 
 ## 2026-12-25 — Sections Seven–Eight test chronology
 
-Labeled the preliminary bench observation, dated the later timed empty-socket follow-up to December 8, and anchored the wall-meter comparison to the following morning before the monitor's next job. The three tests and their distinct evidence limits remain separate. No readings, source facts, or conclusions changed.
+Dated the preliminary empty-socket observation to December 4, the timed follow-up to December 8, and the wall-meter comparison to December 9, before the monitor's next job. The three tests and their distinct evidence limits remain separate. No readings, source facts, or conclusions changed.
