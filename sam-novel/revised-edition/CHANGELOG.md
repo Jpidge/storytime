@@ -301,3 +301,8 @@ Restored the source-supported closing detail from serial Chapter 69: Betty finds
 ## 2026-12-24 — Section Five routing compression
 
 Tightened repeated service-reference and collection handoffs while preserving Betty's concrete access problem, her corrections, the separate dispatch/depot states, the supervisor escalation, the plug-monitor discovery, the Thursday visit details, and the zero-at-disconnection record. No evidence, date, authority, or outcome changed. The integrated middle-section revision remains in progress.
+
+
+## 2026-12-25 — Section Six timer-test setup clarification
+
+Made the empty-output timer setup explicit against source Chapters 44–45: the timer is connected to Bill’s monitor while nothing is connected to the timer’s own outlet. This distinguishes the timer’s moving clock from the monitor’s zero reading and keeps the later bench-meter check separate. No result or evidence boundary changed; the broader middle-section revision remains in progress.
