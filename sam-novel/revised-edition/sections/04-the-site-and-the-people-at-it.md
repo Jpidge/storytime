@@ -1,7 +1,5 @@
 # Section Four — The Site and the People at It
 
-Before they set out, Sarah had asked Bill whether Betty would still be able to get back in after the reader changed. Bill had answered that at two she went out to look at the grass. He had not answered the question.
-
 Betty lived at the gate the contractor was meant to test; the reader was how she got in and out. If the job stayed marked complete, Bill said, the office would have a record of a successful visit and no reason to send the installer back. Betty would still have a gate that had not admitted her card, and a later request could be treated as a duplicate. She needed the entrance to work, and the record to say whether it did.
 
 The pause on the inspector’s collection had bought time, not a decision. Monday’s appeal was still ahead, and Sarah’s access remained restricted. Betty’s problem was smaller in scale but immediate in the same way: a completed status could become the only version anyone acted on, even when the door would not admit her. Sarah kept the cases separate.
