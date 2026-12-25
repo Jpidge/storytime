@@ -336,3 +336,7 @@ Compressed the routine service-reference and collection handoffs while retaining
 ## 2026-12-25 — Section Six timer-test setup clarification
 
 Compared the timer demonstration with source Chapters 44–45. The revised passage now states the physical arrangement explicitly: Bill’s monitor is plugged into the wall, the timer is plugged into the monitor’s front socket, and the timer’s own outlet is empty while its dial continues to run. This makes clear what the monitor reads as zero and what the independent timer clock is doing. The bench-meter comparison remains a separate test of the timer, not a measurement of Jo’s monitor or Betty’s block. No result, date, source fact, or inference changed. This closes only the local setup ambiguity; the larger Sections 4–8 braid, broad repetition/compression, character/agency, institutional, and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for a new handoff or merge.
+
+## 2026-12-25 — Section Seven removes repeated status recap
+
+Removed the opening sentence that restated Sarah’s pending appeal and the inspector’s paused collection immediately after Section Six had already established both. Section Seven now opens directly on Betty’s message and her choice to submit her own statement. The separate Sarah/inspector thread remains explicit in Section Six and is resolved later in Section Eight; no event, deadline, status, evidence, or source claim changed. This is a local repetition correction, not completion of the integrated Sections 3–8 braid or whole-book gates.
