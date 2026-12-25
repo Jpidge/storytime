@@ -314,3 +314,8 @@ Removed a duplicated one-sentence status recap already supplied by Section Six. 
 ## 2026-12-25 — Section Eight access-status precision
 
 Clarified that removal of the Authority hold did not resolve Saye’s separate assessment referral or the employer’s field restriction. This removes an ambiguous summary without changing the sequence or outcome; the broader integration remains open.
+
+
+## 2026-12-25 — Section Eight duplicate-status cleanup
+
+Removed a redundant sentence repeating the Authority-hold outcome; the preceding sentence already preserves the separate unresolved assessment referral and employer restriction. No status or outcome changed. The integrated revision remains in progress.
