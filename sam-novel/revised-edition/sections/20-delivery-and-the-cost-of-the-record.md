@@ -46,11 +46,11 @@ Two overnight readings had disagreed. The team kept both, checked the sensor, an
 
 Sarah and David arranged time in shifts. They signed only the family-contact permissions they wanted. The child's clinical record remained separate from the public research filing. The nurse confirmed that neither the contact form nor the child's future medical record was part of the public docket.
 
-The release had begun to travel. Reporters asked for the methods and Sarah's first-person account; one request attributed to her a line from an older private research note. The quotation was inaccurate. Its closeness showed that someone had seen a working draft, but it did not establish who had passed it on.
+The unauthorized quotation had begun to circulate. Reporters asked for the methods and Sarah's first-person account; one request attributed to her a line from an older private research note. No public research filing had been made; the request and the copied draft were separate from the clinical disclosure Sarah had authorized. The quotation was inaccurate. Its closeness showed that someone had seen a working draft, but it did not establish who had passed it on.
 
 Sarah asked the research office to correct the false attribution wherever it had traveled, without authenticating the draft or its source. The office confirmed that the line came from an older internal draft in a review archive, restricted access while tracing the copy history, and attached a correction to the requests already received and any onward distribution it could identify. The correction stated that the words were inaccurate and unauthorized. It did not confirm the draft's provenance. Sarah would not let anyone search the child's clinical record for a shortcut to the answer.
 
-The release could not be recalled. The older draft could be contained, access audited, and the false attribution corrected. None undid the others.
+The quotation could not be recalled from copies already made. The older draft could be contained, access audited, and the false attribution corrected. None undid the others.
 
 David wanted to repay the mistake by doing everything. Sarah asked him instead to ask what she needed. She needed him to sleep and return, and to help trace the quotation without exposing the child's record. It was not forgiveness. It was a next action they could both take.
 
