@@ -358,3 +358,8 @@ Clarified the sequence of the three distinct monitor checks without changing the
 ## 2026-12-25 — Bounded mechanism-exposition review
 
 Completed a direct comparison of Sections 9–12 with locked mechanism v2 and Rowan’s critique. The current draft gives positive explanations for the fixed coarse regulatory projection, the blinded arbitrary-cue exclusion, the bounded early-tissue effect, the necessity of reciprocal closed-loop adaptation rather than replay, the complete compatible maternal chromosome complement and its provenance, and the external chamber’s bounded physiological exchange interface. No contradiction with the locked spec was found in this slice. This is an exposition checkpoint only, not the independent whole-book mechanism validation; later clinical and delivery scenes and the full consent/clinical-boundary audit remain open. No manuscript or shared-spec text changed.
+
+
+## 2026-12-25 — Section Twenty receiving/delivery spatial staging
+
+Resolved a location ambiguity against Section Nineteen's explicit distinction between the receiving service and the separately prepared diversion service. The delivery room is now identified as part of the receiving hospital; the diversion service remains a contingency only if the stop threshold is crossed. The Authority's lack of certification is attached to the receiving service's local delivery-room equipment, not to an unexplained change of facility. No route, measurement, clinical decision, or outcome changed. The broader integrated chronology and independent whole-book read remain open.
