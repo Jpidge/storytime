@@ -296,3 +296,8 @@ Tightened the equipment-query opening and removed a repeated reference explanati
 ## 2026-12-24 — Section Eight restores Anne’s bag detail
 
 Restored the source-supported closing detail from serial Chapter 69: Betty finds the keys by the string hanging from Anne’s bag and chooses the little key without looking. This keeps Anne’s household presence materially continuous through the final return to Betty’s independent movement; it adds no new event or inference. The source serial remains untouched. The integrated character/agency and whole-book gates remain open.
+
+
+## 2026-12-24 — Section Five routing compression
+
+Tightened repeated service-reference and collection handoffs while preserving Betty's concrete access problem, her corrections, the separate dispatch/depot states, the supervisor escalation, the plug-monitor discovery, the Thursday visit details, and the zero-at-disconnection record. No evidence, date, authority, or outcome changed. The integrated middle-section revision remains in progress.
