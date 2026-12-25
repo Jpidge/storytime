@@ -420,3 +420,8 @@ Compared Section Four's closing bag beat with source Chapters 32–33 and Sectio
 ## 2026-12-24 — Section Eight routing compression checkpoint
 
 A bounded prose pass shortened the opening equipment-query handoff and reduced one-off name load by identifying the onward recipient by role. Rechecked the section's distinct collection, visit, equipment-query, and onward-message references, the full log and bench-sheet attachments, Betty's signed account, the correction's source, and the allocator's acknowledgement. No source, date, evidence, result, or authority changed. This closes only the local routing/repetition point. The integrated Sections 4–8 braid, broader repetition pass, character/agency, chronology, mechanism, and independent whole-book gates remain OPEN. Rowan's review remains active; PR #168 is not ready for a new handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-24 — Section Eight Anne/keys continuity
+
+Restored the source-supported detail from serial Chapter 69 in which Betty finds the keys by the string hanging from Anne’s bag and chooses the small key without looking. This maintains Anne’s material presence at the section’s close and Betty’s independent movement. The local omission is corrected; the broader cross-section agency and integrated whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
