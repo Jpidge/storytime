@@ -323,3 +323,8 @@ Removed a redundant sentence repeating the Authority-hold outcome; the preceding
 ## 2026-12-25 — Sections Seven–Eight test chronology
 
 Dated the preliminary empty-socket observation to December 4, the timed follow-up to December 8, and the wall-meter comparison to December 9, before the monitor's next job. The three tests and their distinct evidence limits remain separate. No readings, source facts, or conclusions changed.
+
+
+## 2026-12-25 — Bounded mechanism-exposition review
+
+Checked Sections 9–12 against locked mechanism v2. The positive account of regulatory inheritance, reciprocal coupling, maternal substrate provenance, and bounded gestational physiology is now present and consistent within this slice. This closes those exposition points locally; independent validation across the full manuscript and the remaining whole-book gates are still open. No manuscript or shared-spec text changed.
