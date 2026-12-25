@@ -326,3 +326,8 @@ Compressed the opening equipment-query handoff by removing repeated reference se
 ## 2026-12-24 — Section Eight restores Anne’s bag detail
 
 Restored the source-supported closing detail from serial Chapter 69: Betty finds the keys by the string hanging from Anne’s bag and chooses the little key without looking. This keeps Anne’s household presence materially continuous through the final return to Betty’s independent movement; it adds no new event or inference. The source serial remains untouched. The integrated character/agency and whole-book gates remain open.
+
+
+## 2026-12-24 — Section Five routing compression
+
+Compressed the routine service-reference and collection handoffs while retaining the distinctions that drive Betty's access problem: the Pier Six screen versus the booked address, the front-door instruction versus the obsolete side entrance, the original visit reference versus the replacement, dispatch's acknowledged hold versus the depot's still-listed collection, and the plate/address correction Betty makes herself. Kept the supervisor escalation, Nita's discovery of the plug monitor, the exact Thursday appointment, Jo's zero-at-disconnection observation, and Betty's request for the log. Consolidated repeated read-back and reference explanations without changing the order, dates, evidence, outcomes, or authority. This is a local compression pass only; the integrated Sections 4–8 braid, source/chronology audit, broader repetition pass, character/agency, and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
