@@ -155,3 +155,23 @@ When the call ended, David stood and took his keys from the shelf. Sarah stayed 
 “In the car. I need a picture of both numbers on one screen.”
 
 He took a photograph of the receipt. Sarah looked at it and shook her head. He handed her the phone. She opened Helen’s picture with the fold and put the manifest beside it. There was no way to enlarge both without losing the place on the page where one number had been replaced by the other. She sent herself the original photographs separately.
+
+Anne brought Sarah her coat.
+
+“Are you coming?” Sarah asked.
+
+“Can I?”
+
+Sarah held the coat while Anne went to get hers. On the way out, Sarah stopped at the table and put the grocery receipt in her pocket. She could still feel the little ridge where David had pressed too hard with the pen.
+
+Downstairs, David had left the front door open for them. On the step Sarah called the gatehouse again. Bill answered at once.
+
+“I forgot to ask,” she said. “What happens at two if nobody comes?”
+
+“Oh, he’ll come,” Bill said.
+
+“I meant to the gate. Can she still get back in after he changes it?”
+
+For a second she thought he hadn’t heard.
+
+“At two,” he said, “she goes out to look at the grass.”
