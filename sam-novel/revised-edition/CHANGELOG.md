@@ -388,3 +388,8 @@ Shortened the equipment-query and correction sequence without collapsing the mon
 ## 2026-12-26 — Architecture disclosure-boundary correction
 
 Aligned the planning rule with the manuscript's separation of confidential clinical disclosure and optional public research release. Clinical access does not authorize publication of Sarah's first-person account or private history; any later public package requires separate specific authorization. The child's future medical record remains excluded. No manuscript or shared-spec text changed; Rowan's critique remains active.
+
+
+## 2026-12-26 — Section Four reader-test scene pass
+
+Reworked the old-reader and replacement-reader sequence so Betty's physical access test carries the distinction between a green indication and an actual card-operated release. Reduced repeated audit-style explanation while retaining the site mismatch, unsigned completion state, all identifiers, and Betty's control of her card. The integrated middle-section braid and book-level critique gates remain open.
