@@ -386,3 +386,7 @@ Removed the final sentence that repeated Betty's already-stated request for the 
 ## 2026-12-25 — Section Six evidence-limit compression
 
 Compressed the battery-test conclusion so the unresolved Wednesday event and the limits of the later controlled test are stated once, without repeating the same negation pattern. Preserved the three possible power/restart explanations, the unknown battery/clock behavior at the historical time, the unobserved socket interval, both retained source files, and Betty’s insistence on preserving the copy she first received. No measurement, chronology, or inference changed. The wider Sections 3–8 integration and whole-book critique remain open.
+
+## 2026-12-25 — Section Four-to-Five access-object continuity
+
+Carried Betty’s own access card into the opening of Section Five, where she arrives with the keys and Anne’s repaired bag. Section Four ends with Betty retaining the card after the replacement reader remains unproven; Section Five now preserves that physical continuity instead of dropping the object at the section break. No access result, test, date, or source fact changed. This is a bounded transition correction only; the integrated Sections 3–8 braid and remaining book-level critique gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
