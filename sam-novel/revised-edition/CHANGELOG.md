@@ -363,3 +363,7 @@ Tightened repeated reference/read-back setup while preserving the site and addre
 
 
 - **2026-12-26 — Section Three access-stakes bridge:** restored the source-supported follow-up call asking whether Betty can get back through the gate after the reader change. The unanswered practical question now carries directly into Section Four; no outcome is resolved early.
+
+## 2026-12-26 — Section Six evidence-coda compression
+
+Compressed the controlled battery-test conclusion and removed an abstract closing restatement. The old-battery and replacement-battery results, unresolved Wednesday interruption, unobserved socket interval, preserved original attachment, and Betty's signed account remain distinct. No evidence or outcome changed; the broader middle-section integration and whole-book revision remain open.
