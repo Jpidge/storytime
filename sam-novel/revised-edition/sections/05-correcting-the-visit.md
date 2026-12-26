@@ -1,6 +1,6 @@
 # Section Five — Correcting the Visit
 
-Betty came round with her keys and the little cloth bag Anne had made. The mouth needed to stay open until the ring was all the way in; after they adjusted the string, Betty could find the small back-door key by touch.
+Betty came round with her card and keys, carrying the little cloth bag Anne had made. The mouth needed to stay open until the ring was all the way in; after they adjusted the string, Betty could find the small back-door key by touch.
 
 Sarah's phone rang while they tested it. Helen had a new service reference but did not know what it replaced. Sarah asked her to keep the original visit reference in the subject and put the new one in the question: the first test, the delivery, and the site needed separate entries. The picture behind the question came from a screen headed Pier Six. Ruth at the help desk could identify the screen and read its number, but not say where the visit was booked. Sarah asked her to send the complete picture on the existing thread. Bill wrote *Pier Six* beside the question and read his entry back against the receipt. Helen confirmed the site name and number, then opened the original appointment. It carried Betty's road but instructed the visitor to use the side entrance.
 
