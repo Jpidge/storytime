@@ -477,3 +477,8 @@ Clarified that the material circulating after delivery is an unauthorized quotat
 ## 2026-12-25 — Section Six evidence-limit compression checkpoint
 
 Reduced repeated audit-style phrasing in the battery-test conclusion while retaining the unresolved alternatives for Wednesday’s interruption, the unknown historical battery/clock behavior, the unsampled socket interval, and the preservation of the original attachment alongside Thursday’s download. This closes only a local prose-repetition point. The integrated Sections 3–8 braid, broader repetition, chronology, character/agency, mechanism, institutional, and independent whole-book gates remain OPEN. Rowan’s critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Section Three access-stakes bridge
+
+Added the source-supported follow-up gatehouse call from serial Chapter 22 to the end of revised Section Three. The question of whether Betty can get back in after the reader change is now explicit before the site visit. This is a bounded continuity/agency correction; it does not resolve the test or the access outcome. The integrated Sections 3–8 braid, residual claim traceability, and independent whole-book gates remain open.
