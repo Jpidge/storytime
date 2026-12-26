@@ -383,3 +383,8 @@ Gave the inspector a concrete, self-directed next choice after delivery: revisit
 ## 2026-12-26 — Section Eight correction-chain compression
 
 Shortened the equipment-query and correction sequence without collapsing the monitor's separate bench observations, evidence sources, references, or recipient records. Retained the distinct gate-access thread, Sarah's still-limited access, the inspector's independent choices, and Betty's final return to her own table. The integrated Sections 3–8 braid and whole-book revision gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Architecture disclosure-boundary correction
+
+Aligned the planning rule with the manuscript's separation of confidential clinical disclosure and optional public research release. Clinical access does not authorize publication of Sarah's first-person account or private history; any later public package requires separate specific authorization. The child's future medical record remains excluded. No manuscript or shared-spec text changed; Rowan's critique remains active.
