@@ -59,7 +59,7 @@ The 10,000–15,000-word reduction remains an estimate to test after the first c
 5. David's research agenda and emotional arc remain distinct. His desire to prevent suffering is legitimate; his temptation to use prediction as certainty must change through action.
 6. Betty, Anne and the inspector retain independent agency. Do not retroactively make them human, reduce their capabilities without textual support, or turn their help into assigned service.
 7. The Authority's containment limits its own channel. It does not magically disable local equipment, control independent machines, or settle clinical responsibility.
-8. The public release contains Sarah's own material and David's signed work only. The child's future medical record and unrelated private histories stay out.
+8. Confidential clinical disclosure is separate from any optional public research release. Clinical care does not require Sarah's first-person account or private history to be made public; any later public package requires its own specific authorization from each contributor. The child's future medical record and unrelated private histories stay out.
 9. The child is born alive, distinct and mortal, and requires ongoing care. The family resolves the immediate conflict without universal reform or a sequel hook.
 10. Re-verify the plan's 74/78/82 checkpoints after tightening, at their new section locations. The finish line remains the existing ending, not a new extension.
 
