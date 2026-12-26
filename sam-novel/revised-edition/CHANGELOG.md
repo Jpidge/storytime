@@ -351,3 +351,7 @@ Removed the final sentence that repeated Betty's already-stated request for the 
 ## 2026-12-25 — Section Six evidence-limit compression
 
 Tightened the battery-test conclusion to reduce repeated negation while preserving the historical uncertainty, the distinct test conditions, and the original-file preservation. No evidence or outcome changed.
+
+## 2026-12-25 — Section Five transition
+
+Carried Betty’s access card from the close of Section Four into the opening of Section Five. The existing card remains hers while the replacement reader is still unproven. No test result or access outcome changed.
