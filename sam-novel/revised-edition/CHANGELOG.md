@@ -337,3 +337,8 @@ Clarified that an unauthorized quotation leak is not the deferred public researc
 ## 2026-12-25 — Section Four transition compression
 
 Removed a repeated gatehouse-call recap at the Section Three–Four boundary. Betty's immediate access stakes and Sarah's still-live appeal remain in the opening movement; no event or outcome changed.
+
+
+## 2026-12-25 — Section Eight administrative-tail compression
+
+Compressed the equipment-query and onward-correction sequence while preserving the separate collection, equipment, visit, and allocator records; the dated bench comparison and its limited conclusion; Betty's correction of the unsupported “no load was connected” wording; the source and date of her own account; and the allocator's acknowledgment. Kept the Authority hold distinct from Saye's assessment referral and the employer's field restriction, retained Sarah's return to the laboratory and the inspector's negotiated room/yard access, and preserved Betty's final recovery of her independent movement, including the little key from Anne's bag. No event, date, measurement, authority, or outcome was added or changed. This is a bounded compression pass, not completion of the larger Sections 3–8 braid or the remaining book-level critique gates.
