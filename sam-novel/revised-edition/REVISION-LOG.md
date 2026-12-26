@@ -377,3 +377,8 @@ Removed the opening recap that repeated the preceding section's gatehouse call a
 ## 2026-12-25 — Section Eight administrative-tail compression
 
 Compressed the equipment-query and onward-correction sequence while preserving the separate collection, equipment, visit, and allocator records; the dated bench comparison and its limited conclusion; Betty's correction of the unsupported “no load was connected” wording; the source and date of her own account; and the allocator's acknowledgment. Kept the Authority hold distinct from Saye's assessment referral and the employer's field restriction, retained Sarah's return to the laboratory and the inspector's negotiated room/yard access, and preserved Betty's final recovery of her independent movement, including the little key from Anne's bag. No event, date, measurement, authority, or outcome was added or changed. This is a bounded compression pass, not completion of the larger Sections 3–8 braid or the remaining book-level critique gates.
+
+
+## 2026-12-25 — Section Seven closing compression
+
+Removed the final sentence that repeated Betty's already-stated request for the office to examine both the bench sheet and the log. The section now closes on her physical handling and preservation of the original printout, without restating the request. No evidence, chronology, source boundary, or outcome changed. The broader Sections 3–8 integration and remaining book-level critique gates remain open; this local compression is not a handoff or merge gate.
