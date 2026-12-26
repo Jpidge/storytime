@@ -367,3 +367,8 @@ Tightened repeated reference/read-back setup while preserving the site and addre
 ## 2026-12-26 — Section Six evidence-coda compression
 
 Compressed the controlled battery-test conclusion and removed an abstract closing restatement. The old-battery and replacement-battery results, unresolved Wednesday interruption, unobserved socket interval, preserved original attachment, and Betty's signed account remain distinct. No evidence or outcome changed; the broader middle-section integration and whole-book revision remain open.
+
+
+## 2026-12-26 — Section Five dispatch/depot handoff compression
+
+Further compressed repeated service-routing setup and handoff narration. Preserved the distinct visit, dispatch, depot, equipment, and household records; the address and plate correction; the supervisor release boundary; the monitor discovery and collection; and Betty's timed zero-at-disconnection observation. Betty's independent actions and the final domestic return remain. No evidence, date, measurement, authority, or outcome changed. The larger middle-section braid and whole-book review remain open.
