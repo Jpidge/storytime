@@ -355,3 +355,8 @@ Tightened the battery-test conclusion to reduce repeated negation while preservi
 ## 2026-12-25 — Section Five transition
 
 Carried Betty’s access card from the close of Section Four into the opening of Section Five. The existing card remains hers while the replacement reader is still unproven. No test result or access outcome changed.
+
+
+## 2026-12-26 — Section Five service-routing compression
+
+Tightened repeated reference/read-back setup while preserving the site and address mismatch, Betty's entrance instruction, the printed-sheet discrepancy, the separate dispatch/depot collection states, the plate/address correction, and the complete collection and monitor-disconnection sequence. No evidence, date, authority, or outcome changed. The broader middle-section integration remains open.
