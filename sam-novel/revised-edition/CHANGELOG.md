@@ -360,3 +360,6 @@ Carried Betty’s access card from the close of Section Four into the opening of
 ## 2026-12-26 — Section Five service-routing compression
 
 Tightened repeated reference/read-back setup while preserving the site and address mismatch, Betty's entrance instruction, the printed-sheet discrepancy, the separate dispatch/depot collection states, the plate/address correction, and the complete collection and monitor-disconnection sequence. No evidence, date, authority, or outcome changed. The broader middle-section integration remains open.
+
+
+- **2026-12-26 — Section Three access-stakes bridge:** restored the source-supported follow-up call asking whether Betty can get back through the gate after the reader change. The unanswered practical question now carries directly into Section Four; no outcome is resolved early.
