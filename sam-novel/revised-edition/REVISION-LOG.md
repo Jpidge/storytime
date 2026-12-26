@@ -382,3 +382,7 @@ Compressed the equipment-query and onward-correction sequence while preserving t
 ## 2026-12-25 — Section Seven closing compression
 
 Removed the final sentence that repeated Betty's already-stated request for the office to examine both the bench sheet and the log. The section now closes on her physical handling and preservation of the original printout, without restating the request. No evidence, chronology, source boundary, or outcome changed. The broader Sections 3–8 integration and remaining book-level critique gates remain open; this local compression is not a handoff or merge gate.
+
+## 2026-12-25 — Section Six evidence-limit compression
+
+Compressed the battery-test conclusion so the unresolved Wednesday event and the limits of the later controlled test are stated once, without repeating the same negation pattern. Preserved the three possible power/restart explanations, the unknown battery/clock behavior at the historical time, the unobserved socket interval, both retained source files, and Betty’s insistence on preserving the copy she first received. No measurement, chronology, or inference changed. The wider Sections 3–8 integration and whole-book critique remain open.
