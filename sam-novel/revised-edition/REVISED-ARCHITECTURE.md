@@ -14,7 +14,7 @@ The structural revision should preserve the book's humane domestic counterweight
 
 ## Proposed architecture
 
-The serial's 84 chapter breaks are not binding. The following 21 sections are functional units; adjacent units may be combined during drafting if the transitions remain clear.
+The serial's 84 chapter breaks are not binding. The following 21 sections are functional units; adjacent units may be combined during drafting if the transitions remain clear. Current-draft alignment: the physical monitor collection closes in Section Five; Section Six opens with the returned readings and bounded tests. This supersedes the earlier planning shorthand that placed collection closure in Section Six.
 
 | Section | Serial source | Function in the novel | Structural treatment |
 |---|---|---|---|
@@ -42,7 +42,7 @@ The serial's 84 chapter breaks are not binding. The following 21 sections are fu
 
 ## Compression strategy
 
-- **Opening (sections 1–3):** protect the forward engine and relationship, but do not falsely close the appeal or inspector thread. The temporary collection pause is not the final accommodation; carry the live deadline into the middle and resolve it only where the source sequence does.
+- **Opening (sections 1–3):** protect the forward engine and relationship, but do not falsely close the appeal or inspector thread. Section Three currently ends with the gatehouse contact; Sarah’s Monday appeal and the inspector’s temporary collection pause remain live, not resolved. Carry those stakes through the administrative middle and resolve them only where the source sequence does.
 - **Administrative middle (sections 4–8):** this is the principal compression zone, but it must not feel like a separate novel inserted after Section Three. Section Four now states Betty's concrete risk and explicitly keeps Sarah's appeal live. Test the transition and the long Betty-only run against the inspector's continuing stakes; add or move only source-supported beats if the braid needs more pressure. Build one causal chain from site mismatch to corrected visit to monitor collection to bounded test to Betty's own statement and final correction. Routine routing, duplicate receipts and repeated explanations can be summarized. Do not merge distinct evidence into a single “the record was wrong” revelation.
 - **Relationship and research bridge (section 9):** retain enough elapsed time and action for Sarah's desire and David's response to be independent of rescue. The discovery must be falsifiable and must not claim that teaching proves germline inheritance.
 - **Reproductive and medical arc (sections 10–20):** keep the earned tests, failures, consent, independent replication and clinical decisions. Compress repeated status readings only where they do not alter a decision; preserve the sequence whenever a measurement changes treatment or responsibility.
