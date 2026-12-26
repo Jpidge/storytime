@@ -395,3 +395,8 @@ Carried Betty’s own access card into the opening of Section Five, where she ar
 ## 2026-12-26 — Section Five service-routing compression
 
 Tightened the opening service-reference and entrance-instruction sequence by removing a repeated read-back setup while retaining the original and replacement reference distinction, the Pier Six versus booked-address discrepancy, Betty's front-door/ring-once/wait instruction, the printed-sheet mismatch, and the separate household record of the read-back time. The visit closure, still-listed depot collection, reversed address, equipment plate, supervisor escalation, plug-monitor discovery, Thursday appointment, and zero-at-disconnection observation remain intact. No date, evidence, authority, result, or outcome changed. This is a local compression pass only; the integrated Sections 3–8 braid and the remaining character, institutional, chronology, mechanism-validation, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Section Three access-stakes bridge
+
+Restored the source-supported follow-up call from serial Chapter 22 after Sarah and David prepare to leave for the gate. Sarah asks whether Betty will still be able to get back in after the reader change; Bill answers with Betty's routine rather than the access question. The exchange sharpens the practical stakes and carries them into Section Four without resolving the test in advance. Anne's departure with Sarah is retained as a small relational beat. No event, authority, or outcome changed; the wider Sections 3–8 integration remains open.
