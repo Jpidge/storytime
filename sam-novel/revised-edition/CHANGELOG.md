@@ -347,3 +347,7 @@ Compressed the equipment-query and onward-correction sequence while preserving t
 ## 2026-12-25 — Section Seven closing compression
 
 Removed the final sentence that repeated Betty's already-stated request for the office to examine both the bench sheet and the log. The section now closes on her physical handling and preservation of the original printout, without restating the request. No evidence, chronology, source boundary, or outcome changed. The broader Sections 3–8 integration and remaining book-level critique gates remain open; this local compression is not a handoff or merge gate.
+
+## 2026-12-25 — Section Six evidence-limit compression
+
+Tightened the battery-test conclusion to reduce repeated negation while preserving the historical uncertainty, the distinct test conditions, and the original-file preservation. No evidence or outcome changed.
