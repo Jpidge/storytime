@@ -372,3 +372,8 @@ Compressed the controlled battery-test conclusion and removed an abstract closin
 ## 2026-12-26 — Section Five dispatch/depot handoff compression
 
 Further compressed repeated service-routing setup and handoff narration. Preserved the distinct visit, dispatch, depot, equipment, and household records; the address and plate correction; the supervisor release boundary; the monitor discovery and collection; and Betty's timed zero-at-disconnection observation. Betty's independent actions and the final domestic return remain. No evidence, date, measurement, authority, or outcome changed. The larger middle-section braid and whole-book review remain open.
+
+
+## 2026-12-26 — Section Twenty inspector re-entry
+
+Gave the inspector a concrete, self-directed next choice after delivery: revisit the yard as a visitor, without an inspection assignment, and ask whether the previously offered accompaniment remains available. Sarah does not decide for Frank or schedule it. The inspector's future remains its own; the wider character and whole-book review remains open.
