@@ -378,3 +378,8 @@ Further compressed repeated service-routing setup and handoff narration. Preserv
 
 Gave the inspector a concrete, self-directed next choice after delivery: revisit the yard as a visitor, without an inspection assignment, and ask whether the previously offered accompaniment remains available. Sarah does not decide for Frank or schedule it. The inspector's future remains its own; the wider character and whole-book review remains open.
 - 2026-12-26: Compressed Section Four’s repeated visit-record narration while preserving the separate references, unresolved site identity, unsigned completion state, and Betty’s independent access evidence. Integrated Sections 3–8 and all remaining book-level critique gates remain open.
+
+
+## 2026-12-26 — Section Eight correction-chain compression
+
+Shortened the equipment-query and correction sequence without collapsing the monitor's separate bench observations, evidence sources, references, or recipient records. Retained the distinct gate-access thread, Sarah's still-limited access, the inspector's independent choices, and Betty's final return to her own table. The integrated Sections 3–8 braid and whole-book revision gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
