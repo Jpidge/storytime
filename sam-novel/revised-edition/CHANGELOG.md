@@ -377,3 +377,4 @@ Further compressed repeated service-routing setup and handoff narration. Preserv
 ## 2026-12-26 — Section Twenty inspector re-entry
 
 Gave the inspector a concrete, self-directed next choice after delivery: revisit the yard as a visitor, without an inspection assignment, and ask whether the previously offered accompaniment remains available. Sarah does not decide for Frank or schedule it. The inspector's future remains its own; the wider character and whole-book review remains open.
+- 2026-12-26: Compressed Section Four’s repeated visit-record narration while preserving the separate references, unresolved site identity, unsigned completion state, and Betty’s independent access evidence. Integrated Sections 3–8 and all remaining book-level critique gates remain open.
