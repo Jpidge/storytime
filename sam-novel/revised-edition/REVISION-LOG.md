@@ -464,3 +464,8 @@ Verified the current manuscript against Rowan’s signature/permission concern. 
 ## 2026-12-27 — Section Four reference-chain compression
 
 Tightened the contractor-account, incomplete-attachment, delivery-box, and site-verification handoffs. The visit, equipment, and site identifiers remain distinct; the job’s false completion status, unavailable attachment, Bill’s unmade signature, empty kit cutout, Betty’s own card confirmation, and the independent Pier Six/South Gate lookup remain intact. The repaired bag’s spoon test and unresolved key test remain distinct. No date, evidence, source, authority, or outcome changed. This is a bounded prose compression only; the Sections 3–8 braid and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-27 — Section Five source comparison
+
+Compared the compressed Section Five directly with serial Chapters 33–42. The key/bag test, Ruth’s limited screen view, the address and entrance correction, dispatch read-back, the visitor’s printed sheet, the separate collection and depot records, the reversed return address, the equipment plate, the supervisor’s release boundary, the plug-monitor identification, and Jo’s final collection are retained in their source order. The revision compresses repeated calls and form handling without converting a message receipt into a completed action or a displayed reading into a historical account. No unsupported causal claim or changed outcome was found. This is a bounded provenance result only; the larger integrated middle-section and whole-book gates remain open.
