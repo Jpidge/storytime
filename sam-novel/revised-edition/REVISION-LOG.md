@@ -469,3 +469,8 @@ Tightened the contractor-account, incomplete-attachment, delivery-box, and site-
 ## 2026-12-27 — Section Five source comparison
 
 Compared the compressed Section Five directly with serial Chapters 33–42. The key/bag test, Ruth’s limited screen view, the address and entrance correction, dispatch read-back, the visitor’s printed sheet, the separate collection and depot records, the reversed return address, the equipment plate, the supervisor’s release boundary, the plug-monitor identification, and Jo’s final collection are retained in their source order. The revision compresses repeated calls and form handling without converting a message receipt into a completed action or a displayed reading into a historical account. No unsupported causal claim or changed outcome was found. This is a bounded provenance result only; the larger integrated middle-section and whole-book gates remain open.
+
+
+## 2026-12-27 — Section Eight administrative-tail compression
+
+Tightened the equipment-query and correction-routing sequence. The revision preserves the independent wall-meter comparison, the distinction between the brief display and the saved log, the equipment office's limited authority, Betty's rejection of an unsupported conclusion, the earlier recipient's correction, and the allocator's acknowledgment. Sarah's access decision and the inspector's accommodation remain in the same chronology; Betty's final choice remains the section's endpoint. This local pass does not close the integrated Sections 3–8 read or any whole-book gate.
