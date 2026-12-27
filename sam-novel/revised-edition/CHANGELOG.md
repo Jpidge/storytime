@@ -425,3 +425,8 @@ Tightened the contractor-account, incomplete-attachment, delivery-box, and site-
 ## 2026-12-27 — Section Five source-traceability checkpoint
 
 Completed a bounded comparison of revised Section Five against serial Chapters 33–42. Repeated service calls and routing are compressed, while Betty’s direct choices, the separate reference/address/collection records, the depot authority boundary, the 12 November plug-monitor note, and Jo’s timed collection observations remain visible. No source fact, measurement, date, identifier, or outcome required a manuscript correction. The integrated Sections 3–8 read and independent whole-book gates remain open.
+
+
+## 2026-12-27 — Section Eight compression
+
+Compressed repeated equipment-query and correction-routing handoffs while preserving evidence provenance, Betty's control of the correction, Sarah's separate access outcome, and the inspector's limited accommodation. The integrated middle-section and independent whole-book gates remain open.
