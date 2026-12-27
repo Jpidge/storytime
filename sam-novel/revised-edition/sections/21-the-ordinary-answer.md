@@ -30,6 +30,10 @@ The child worked at the fold, turned the cloth around, and laid it with the roug
 
 “There,” Sarah answered.
 
+She built a fork in the road, set the cup where it divided, and pushed it along one arm. It tipped. She brought it back, changed the slope of the other arm, and tried again. This time it crossed. She left the failed arm in place.
+
+Sarah watched the pause before the next try. She recognized something in it and could not say whether the resemblance came from her, David, or the child herself. The child chose the route again without looking at either of them. David lowered himself to the floor. Sarah sat beside him, and they watched.
+
 Later David found the wooden cup on the windowsill with a small stone inside. The stone was ordinary, picked up outside and washed after the child had put it in her mouth.
 
 “Should I put this with the blocks?” he asked.
