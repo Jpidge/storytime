@@ -438,3 +438,8 @@ Revised the existing reader-test sequence to let the physical actions carry more
 ## 2026-12-26 — Section Six timer-test coda compression
 
 Removed the duplicated transcription of the grey monitor and bench-meter readings from Anne’s pad. The dated pad retains separate readings; the one-minute unplugged interval and unchanged timer mark remain visible, and Anne records the elapsed minute once. No result or inference changed. This is a local compression only; the Sections 3–8 integration and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Section Twenty-One child-distinctiveness scene
+
+Added a brief child-led problem-solving beat to the block-road scene. The child tests one route, changes the other, and chooses again; Sarah recognizes a resemblance without assigning it a source or turning it into a claim about inherited memory. The parents follow the child's perspective rather than directing or diagnosing her. No mechanism capability, forecast, or clinical conclusion is added. This is a local scene addition only; the distinctiveness and complete-agency gates remain open pending the independent 21-section read. Rowan's critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
