@@ -393,3 +393,8 @@ Aligned the planning rule with the manuscript's separation of confidential clini
 ## 2026-12-26 — Section Four reader-test scene pass
 
 Reworked the old-reader and replacement-reader sequence so Betty's physical access test carries the distinction between a green indication and an actual card-operated release. Reduced repeated audit-style explanation while retaining the site mismatch, unsigned completion state, all identifiers, and Betty's control of her card. The integrated middle-section braid and book-level critique gates remain open.
+
+
+## 2026-12-26 — Section Six timer-test coda compression
+
+Removed the duplicated transcription of the grey monitor and bench-meter readings from Anne’s pad. The dated pad retains separate readings; the one-minute unplugged interval and unchanged timer mark remain visible, and Anne records the elapsed minute once. No result or inference changed. This is a local compression only; the Sections 3–8 integration and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
