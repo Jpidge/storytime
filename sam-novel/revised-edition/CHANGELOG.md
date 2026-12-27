@@ -411,3 +411,8 @@ Tightened the opening bridge between Sarah’s pending appeal and Betty’s sepa
 ## 2026-12-27 — Section Six monitor-test compression
 
 Tightened the repeated night-light and timer-test staging while preserving the separate measurements and limits of each comparison. No result or inference changed; the larger Sections 3–8 integration remains open.
+
+
+## 2026-12-27 — Section Seven submission-sequence compression
+
+Tightened the statement-submission and receipt opening while preserving Betty’s authorship and control, the supporting source sheet, the message-versus-visit distinction, and the separate depot-file route. The larger Sections 3–8 integration and independent whole-book gates remain open.
