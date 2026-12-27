@@ -447,3 +447,7 @@ Added a brief child-led problem-solving beat to the block-road scene. The child 
 ## 2026-12-27 — Section Four transition integration
 
 Replaced the comparative explanation at the section opening with a tighter link between Sarah’s still-live appeal and Betty’s distinct access test. The inspector’s paused collection, Monday appeal, and Sarah’s restricted access remain explicit; Betty’s gate is not equated with Sarah’s case. The transition now carries Sarah’s reason for being present into the physical reader test without repeating the previous section’s gatehouse call. No event, date, evidence, authority, or outcome changed. The larger Sections 3–8 braid and independent whole-book gates remain open; PR #168 is not ready for Rowan’s handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+## 2026-12-27 — Section Six monitor-test compression
+
+Compressed repeated staging in the night-light and timer comparisons while retaining both night-light observations, the 1.8 W result, the distinction between Bill’s model and Jo’s monitor, the timer’s independent movement, the monitor’s zero reading, the separate 0.32 W bench-meter reading, and the one-minute unplugged interval. No measurement, source attribution, or inference changed. This is a local prose compression only; the Sections 3–8 integration and independent whole-book gates remain open. PR #168 is not ready for Rowan’s handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
