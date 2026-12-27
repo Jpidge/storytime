@@ -398,3 +398,8 @@ Reworked the old-reader and replacement-reader sequence so Betty's physical acce
 ## 2026-12-26 — Section Six timer-test coda compression
 
 Removed the duplicated transcription of the grey monitor and bench-meter readings from Anne’s pad. The dated pad retains separate readings; the one-minute unplugged interval and unchanged timer mark remain visible, and Anne records the elapsed minute once. No result or inference changed. This is a local compression only; the Sections 3–8 integration and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Section Twenty-One child-distinctiveness scene
+
+Added a small child-led problem-solving moment that makes her own developing choices visible without treating resemblance as inherited memory or a diagnostic result. The independent whole-book and complete-agency gates remain open.
