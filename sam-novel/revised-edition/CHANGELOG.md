@@ -407,3 +407,7 @@ Added a small child-led problem-solving moment that makes her own developing cho
 ## 2026-12-27 — Section Four transition integration
 
 Tightened the opening bridge between Sarah’s pending appeal and Betty’s separate gate-access test. The live inspector and appeal stakes remain visible without comparing or conflating the two cases. No source event or outcome changed; the integrated middle-section and whole-book gates remain open.
+
+## 2026-12-27 — Section Six monitor-test compression
+
+Tightened the repeated night-light and timer-test staging while preserving the separate measurements and limits of each comparison. No result or inference changed; the larger Sections 3–8 integration remains open.
