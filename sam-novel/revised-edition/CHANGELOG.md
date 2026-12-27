@@ -403,3 +403,7 @@ Removed the duplicated transcription of the grey monitor and bench-meter reading
 ## 2026-12-26 — Section Twenty-One child-distinctiveness scene
 
 Added a small child-led problem-solving moment that makes her own developing choices visible without treating resemblance as inherited memory or a diagnostic result. The independent whole-book and complete-agency gates remain open.
+
+## 2026-12-27 — Section Four transition integration
+
+Tightened the opening bridge between Sarah’s pending appeal and Betty’s separate gate-access test. The live inspector and appeal stakes remain visible without comparing or conflating the two cases. No source event or outcome changed; the integrated middle-section and whole-book gates remain open.
