@@ -416,3 +416,7 @@ Tightened the repeated night-light and timer-test staging while preserving the s
 ## 2026-12-27 — Section Seven submission-sequence compression
 
 Tightened the statement-submission and receipt opening while preserving Betty’s authorship and control, the supporting source sheet, the message-versus-visit distinction, and the separate depot-file route. The larger Sections 3–8 integration and independent whole-book gates remain open.
+
+## 2026-12-27 — Section Four reference-chain compression
+
+Tightened the contractor-account, incomplete-attachment, delivery-box, and site-verification sequence while preserving every distinct identifier and unresolved status. Betty’s card confirmation and the separate Pier Six/South Gate lookup remain intact. No evidence or outcome changed; the larger Sections 3–8 integration remains open.
