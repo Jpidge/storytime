@@ -420,3 +420,8 @@ Tightened the statement-submission and receipt opening while preserving Betty’
 ## 2026-12-27 — Section Four reference-chain compression
 
 Tightened the contractor-account, incomplete-attachment, delivery-box, and site-verification sequence while preserving every distinct identifier and unresolved status. Betty’s card confirmation and the separate Pier Six/South Gate lookup remain intact. No evidence or outcome changed; the larger Sections 3–8 integration remains open.
+
+
+## 2026-12-27 — Section Five source-traceability checkpoint
+
+Completed a bounded comparison of revised Section Five against serial Chapters 33–42. Repeated service calls and routing are compressed, while Betty’s direct choices, the separate reference/address/collection records, the depot authority boundary, the 12 November plug-monitor note, and Jo’s timed collection observations remain visible. No source fact, measurement, date, identifier, or outcome required a manuscript correction. The integrated Sections 3–8 read and independent whole-book gates remain open.
