@@ -433,3 +433,8 @@ Aligned the architecture's public-release rule with the revised Section Nineteen
 ## 2026-12-26 — Section Four scene-level compression and reader-test dramatization
 
 Revised the existing reader-test sequence to let the physical actions carry more of the evidentiary distinction. The old card's successful passage, its wet-corner retry, and the replacement reader's green indication without a card-operated release now read as a continuous sequence; the tablet's premature success state remains visible and is corrected in the installer’s wording. Reduced repeated explanatory negations and made Betty's return through the old gate the closing physical test. Preserved all source-supported events, identifiers, site mismatch, timestamps, references, unsigned completion state, Betty's retained card, and the unresolved replacement access. No new event, evidence, authority, or outcome was introduced. This is a local prose/scene pass, not completion of the Sections 3–8 braid, the wider character/institutional review, or the independent 21-section read. Rowan's critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+
+## 2026-12-26 — Section Six timer-test coda compression
+
+Removed the duplicated transcription of the grey monitor and bench-meter readings from Anne’s pad. The dated pad retains separate readings; the one-minute unplugged interval and unchanged timer mark remain visible, and Anne records the elapsed minute once. No result or inference changed. This is a local compression only; the Sections 3–8 integration and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
