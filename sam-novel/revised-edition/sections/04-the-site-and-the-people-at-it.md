@@ -2,7 +2,7 @@
 
 Betty lived at the gate the contractor was meant to test; the reader was how she got in and out. If the job stayed marked complete, Bill said, the office would have a record of a successful visit and no reason to send the installer back. Betty would still have a gate that had not admitted her card, and a later request could be treated as a duplicate. She needed the entrance to work, and the record to say whether it did.
 
-The pause on the inspector’s collection had bought time, not a decision. Monday’s appeal was still ahead, and Sarah’s access remained restricted. Betty’s problem was smaller in scale but immediate in the same way: a completed status could become the only version anyone acted on, even when the door would not admit her. Sarah kept the cases separate.
+Sarah had seen how a status could outlast the event it described. The inspector’s collection had been paused, not canceled; Monday’s appeal remained ahead, and her own access was still restricted. Betty’s gate was a different case, and Sarah had come to help her establish what the reader actually did.
 
 The gatehouse was lower than Sarah expected, its roof almost level with the grass. Bill came out carrying the book. A white van stood beside the steps; the installer had arrived before the agreed time.
 
