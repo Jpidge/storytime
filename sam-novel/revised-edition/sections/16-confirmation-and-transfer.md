@@ -51,3 +51,5 @@ Sarah's receipt from breakfast two days earlier slipped from her bag as the nurs
 “I'll try again,” she said.
 
 The continuing medication had helped. Its maintenance course had failed. Transfer was a way to keep caring without pretending either fact had disappeared. They prepared to go with the child.
+
+By late afternoon, the receiving service asked them to hold departure while the Authority considered whether the local-only arrangement could operate under containment. The crew stayed with the unit overnight. The child remained in the chamber under the existing support plan; the delay did not add reserve or extend the authorization.
