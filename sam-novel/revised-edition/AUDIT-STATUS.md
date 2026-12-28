@@ -557,3 +557,7 @@ The final receiving-care escalation was compressed against Rowan's repetition cr
 ## 2026-12-28 — Section Twenty closing-reading compression
 
 Removed a repeated statement that support remained in place after the preceding paragraph had already established the child's continuing need for support. The final eleven-minute check now records the independent verification and agreement without repeating the support status. No measurement, timing, care decision, or outcome changed. This is a local prose compression only; the integrated whole-book and remaining critique gates stay open.
+
+## 2026-12-28 — Sections Five–Six transition integration
+
+Moved the pending appeal and paused inspector collection status into Section Five, where the distinct case threads can remain visible alongside Betty’s dispatch/depot correction. Removed the duplicate status paragraph at the start of Section Six; Ellen’s urgent request remains carried forward. No chronology, authority, or outcome changed. This closes only a repeated transition beat, not the full Sections 3–8 integration or independent whole-book gates. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
