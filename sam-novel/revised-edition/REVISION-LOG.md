@@ -474,3 +474,8 @@ Compared the compressed Section Five directly with serial Chapters 33–42. The 
 ## 2026-12-27 — Section Eight administrative-tail compression
 
 Tightened the equipment-query and correction-routing sequence. The revision preserves the independent wall-meter comparison, the distinction between the brief display and the saved log, the equipment office's limited authority, Betty's rejection of an unsupported conclusion, the earlier recipient's correction, and the allocator's acknowledgment. Sarah's access decision and the inspector's accommodation remain in the same chronology; Betty's final choice remains the section's endpoint. This local pass does not close the integrated Sections 3–8 read or any whole-book gate.
+
+
+## 2026-12-27 — Section Seven repetition and evidence-chain compression
+
+Reworked Section Seven to reduce repeated qualification around the visits record, monitor file, startup observations, and the follow-up empty-socket run. Betty still selects, signs, and sends her own statement; the message number and collection visit number remain distinct; the preliminary display observation remains separate from the saved log; the follow-up preserves both clocks, stopwatch timings, Startup row, thirty zero-valued samples, and the full-file transmission before the bench was reused. No historical household event is inferred from the later depot test. This is a bounded prose compression, not completion of the Sections 3–8 structural braid or independent whole-book read. Rowan’s critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
