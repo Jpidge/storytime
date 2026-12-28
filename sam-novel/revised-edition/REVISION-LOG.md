@@ -515,3 +515,7 @@ Removed a repeated statement that support remained in place after the preceding 
 ## 2026-12-28 — Sections Five–Six concurrent-thread integration
 
 Moved the concise status of Sarah’s still-pending Monday appeal and the inspector’s separately paused collection into Section Five’s account of the distinct dispatch and depot states. Section Six now carries Ellen’s urgent request forward without restating the same status at the opening. The two cases remain separate; no decision, authority, date, or outcome changed. This is a bounded transition/integration pass, not completion of the larger Sections 3–8 braid or the independent whole-book gates. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-28 — Section Thirteen closing-coda compression
+
+The Section Thirteen closing coda is shortened after the preceding scene has already established the bounded assay result and the limits of what membrane samples can say. Removed the repeated interpretive summary and retained the continuing measured support and next recorded appointment. No clinical finding, causal claim, or care decision changed. This is a local prose compression only; the integrated Sections 3–8 braid, remaining character/relationship, institutional, mechanism, chronology, and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
