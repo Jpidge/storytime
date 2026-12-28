@@ -448,3 +448,7 @@ Clarified that Bill's final answer gives Betty's outing time but does not answer
 ## 2026-12-27 — Section Six timer-measurement clarification
 
 Clarified that the 0.32 W timer reading came from the separate bench meter, while Bill's grey monitor recorded zero on its own line. The front-socket timer test and the bench-meter measurement are now distinct; neither is treated as evidence about Jo's monitor's earlier household reading.
+
+## 2026-12-28 — Section Six audit-voice compression
+
+Compressed three repeated instrument/limitation explanations in Section Six against source Chapter 47. The timer's front-socket dial test remains distinct from the bench-meter measurement; the grey monitor's zero and the bench meter's 0.32 W remain separate observations. The restart flag remains a status, not an explanation of the earlier interruption, and the old/replacement battery comparison retains its controlled result and its limits. No inference about Jo's household event was added. This is a local prose pass only; the integrated Sections 3–8 braid and all remaining book-level gates stay open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
