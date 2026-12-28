@@ -62,6 +62,6 @@ Betty and Anne brought food and clean clothes, after asking what would help. Ann
 
 The child still needed support. The Authority's restriction remained. The public filing could not be made private again. The inspector had chosen what it would not do next, while keeping its future work for itself. Sarah and David had not repaired everything between them, but they had stopped treating care as a debt one could pay by deciding for the other.
 
-The next reading was due in eleven minutes. They waited for the nurse. She checked the local line, read the value aloud, and asked another nurse to verify it. The second reading agreed. The support remained in place.
+Eleven minutes later, the nurse read the local value aloud; another nurse verified it. The readings agreed.
 
 Tomorrow would require another set of choices. For tonight, they stayed.
