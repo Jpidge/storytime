@@ -552,3 +552,8 @@ Added a source-consistent late-afternoon hold request and overnight wait at the 
 ## 2026-12-28 — Section 19 repetition checkpoint
 
 The final receiving-care escalation was compressed against Rowan's repetition critique. The retained sequence preserves two independent readings, rising demand, reserve use, the receiving service's delivery preparation, the prepared diversion contingency, and the parents' informed confirmation. This closes only the local repeated-restatement point. The broader integrated and independent whole-book gates remain open; no readiness or merge claim is made.
+
+
+## 2026-12-28 — Section Twenty closing-reading compression
+
+Removed a repeated statement that support remained in place after the preceding paragraph had already established the child's continuing need for support. The final eleven-minute check now records the independent verification and agreement without repeating the support status. No measurement, timing, care decision, or outcome changed. This is a local prose compression only; the integrated whole-book and remaining critique gates stay open.
