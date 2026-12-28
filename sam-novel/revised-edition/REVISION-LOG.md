@@ -506,3 +506,8 @@ Added the missing elapsed-time marker after the receiving service's request to h
 ## 2026-12-28 — Section Nineteen escalation compression
 
 Compressed the repeated late-section escalation sequence into a single progression: renewed demand, preparation of the receiving and diversion routes, the parents' confirmation, and the next measured rise. Preserved the independent readings, reserve constraint, no-guarantee boundary, receiving-service responsibility, diversion contingency, and the final bedside positions. Removed repeated restatement of the same threshold and transfer condition. This is a bounded response to Rowan's repetition critique, not a completed structural pass; the integrated Sections 3–8 braid, remaining audit-coda repetition, character/relationship, institutional, mechanism, chronology, and independent whole-book gates remain open. The keep-list remains binding. No change to the serial, Rowan-owned material, or locked shared specification.
+
+
+## 2026-12-28 — Section Twenty closing-reading compression
+
+Removed a repeated statement that support remained in place after the preceding paragraph had already established the child's continuing need for support. The final eleven-minute check now records the independent verification and agreement without repeating the support status. No measurement, timing, care decision, or outcome changed. This is a local prose compression only; the integrated whole-book and remaining critique gates stay open.
