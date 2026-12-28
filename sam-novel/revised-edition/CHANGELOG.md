@@ -497,3 +497,6 @@ Tightened the Section Four transition by removing an abstract explanatory senten
 
 Clarified that the 11:43 saved-file handoff occurs the morning after the Tuesday 8 December depot follow-up, aligning the sequence with the Wednesday 9 December equipment check in Section Eight. No measurement or inference changed; the integrated middle-section and whole-book revision remain in progress.
 
+## 2026-12-28 — Section Seven preliminary-test repetition compression
+
+Removed the repeated transcription of the preliminary empty-socket Startup/display observation from Section Seven. The detailed distinction remains in Section Six; Section Seven retains the separate bench sheet as evidence and continues to the later controlled follow-up without replaying the same setup. All measurements and their limits remain unchanged. The broader integrated middle-section and whole-book revision remain in progress.
