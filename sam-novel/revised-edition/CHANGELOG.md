@@ -459,3 +459,5 @@ Implemented the bounded compression in the Section Six manuscript, reducing repe
 ## 2026-12-28
 
 - Clarified the late-afternoon hold request and overnight wait at the end of Section Sixteen, making the authorization-clock transition into Section Seventeen explicit without changing the clinical or regulatory outcome.
+
+- 2026-12-28: Compressed the repeated escalation and contingency restatements in Section Nineteen while retaining the measured demand rise, reserve constraint, receiving-care plan, diversion contingency, and bedside action.
