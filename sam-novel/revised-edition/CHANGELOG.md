@@ -470,3 +470,7 @@ Removed a repeated statement that support remained in place after the preceding 
 ## 2026-12-28 — Sections Five–Six concurrent-thread integration
 
 Integrated the still-live appeal and inspector collection pause into Section Five’s account of Betty’s separate dispatch/depot states, then removed the repeated status paragraph from Section Six while retaining the forward reference to Ellen’s urgent request. The two cases remain distinct; no outcome or authority changed. The broader Sections 3–8 structural braid and all remaining whole-book gates remain open.
+
+## 2026-12-28
+
+- Compressed the Section Thirteen closing coda, retaining the continuing measured support and next appointment while removing a repeated interpretive summary. No clinical finding or care decision changed.
