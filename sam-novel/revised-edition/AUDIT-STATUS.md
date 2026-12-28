@@ -565,3 +565,8 @@ Moved the pending appeal and paused inspector collection status into Section Fiv
 ## 2026-12-28 — Section Thirteen closing-coda compression
 
 The Section Thirteen closing coda is shortened after the preceding scene has already established the bounded assay result and the limits of what membrane samples can say. Removed the repeated interpretive summary and retained the continuing measured support and next recorded appointment. No clinical finding, causal claim, or care decision changed. This is a local prose compression only; the integrated Sections 3–8 braid, remaining character/relationship, institutional, mechanism, chronology, and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-28 — Section Seventeen municipal-response compression
+
+The three municipal responses remain individually identified, but the dialogue no longer re-explains the first two immediately after their states have been confirmed. The pending operator response and Sarah's observation about reduced Authority visibility remain. This closes only a local repetition point; the integrated Sections 3–8 braid, character/agency, institutional, mechanism-validation, chronology, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
