@@ -430,3 +430,8 @@ Completed a bounded comparison of revised Section Five against serial Chapters 3
 ## 2026-12-27 — Section Eight compression
 
 Compressed repeated equipment-query and correction-routing handoffs while preserving evidence provenance, Betty's control of the correction, Sarah's separate access outcome, and the inspector's limited accommodation. The integrated middle-section and independent whole-book gates remain open.
+
+
+## 2026-12-27 — Section Seven repetition compression
+
+Tightened the visits-submission and follow-up monitor-test sequence. Betty’s signed statement, direct send, distinct message and collection numbers, preliminary display versus saved log, paired-clock/stopwatch observations, thirty zero-valued samples, and pre-noon full-file preservation remain intact. The later test is not treated as proof of what happened at the household socket.
