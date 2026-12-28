@@ -4,7 +4,7 @@ After lunch Sarah opened a message to the visits address. Betty chose the statem
 
 The reply confirmed receipt and supplied a message number, not a visit number. The visits record held the places and people; the depot’s full monitor file held the readings. Neither filled the gaps in the other.
 
-Mo had also sent a bench sheet from the preliminary empty-socket observation on Friday the fourth of December. Betty kept it beside the file, not inside it. The first log line was marked Startup, with a blank watts field; the next, a minute later, showed zero. Before that first logged minute, the fitter had seen 0.4 watts and then zero. A stopwatch measured the interval. The empty field was not a zero, and the display observation was not a logged sample.
+Mo had also sent the preliminary empty-socket bench sheet from Friday the fourth of December. Betty kept it beside the file, not inside it. It preserved the fitter’s timed display observation separately from the monitor’s saved Startup line.
 
 Betty asked whether the file could show what had happened at her house. The monitor had been used more than once. A timestamp could not say where it had been, who was present, or what was plugged into it. Mo could send the full file to visits and the morning’s rows directly to Betty; earlier rows had to go through visits because the depot could not assign each one to a place.
 
