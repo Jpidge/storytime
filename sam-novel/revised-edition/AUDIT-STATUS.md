@@ -547,3 +547,8 @@ The Section Six prose compression is now present in the manuscript, not merely d
 ## 2026-12-28 — Section Sixteen authorization-clock continuity correction
 
 Added a source-consistent late-afternoon hold request and overnight wait at the end of Section Sixteen. This accounts for the elapsed day between the roughly thirty-two hours remaining at the Section Sixteen morning assessment and the roughly eight hours remaining at 7:10 the following morning in Section Seventeen. The child remains under the existing chamber support plan; the delay neither extends authorization nor creates additional reserve. This closes only the bounded clock-gap ambiguity. The integrated Sections 3–8 braid, broader repetition, character/agency, mechanism, institutional, and independent 21-section gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-28 — Section 19 repetition checkpoint
+
+The final receiving-care escalation was compressed against Rowan's repetition critique. The retained sequence preserves two independent readings, rising demand, reserve use, the receiving service's delivery preparation, the prepared diversion contingency, and the parents' informed confirmation. This closes only the local repeated-restatement point. The broader integrated and independent whole-book gates remain open; no readiness or merge claim is made.
