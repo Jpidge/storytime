@@ -537,3 +537,8 @@ Removed the abstract sentence that interpreted how a status can outlast an event
 ## 2026-12-28 — Section Five dispatch/depot summary compression
 
 Removed a sentence that restated the dispatch-hold versus depot-collection distinction already established in the preceding lines. The actual states remain explicit, and the inspector's separate paused collection, Ellen's urgent undertaking request, and Sarah's Monday appeal remain in the same paragraph. No identifier, authority, chronology, or outcome changed. This is a local repetition correction only; the integrated Sections 3–8 braid and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-28 — Section Seven chronology clarification
+
+Inserted an explicit overnight transition before Mo’s 11:43 file-preservation call. The depot follow-up test occurs on Tuesday 8 December; the saved-file handoff is the following morning, Wednesday 9 December, before the bench is reused. This aligns the compressed section with the source sequence and Section Eight’s dated Wednesday check. No evidence, measurement, or conclusion changed. The larger Sections 3–8 braid and independent whole-book gates remain open; Rowan’s critique remains active and PR #168 is not ready for handoff or merge.
+
