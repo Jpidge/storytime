@@ -1,3 +1,7 @@
+## 2026-12-28 — Section Four closing-coda compression
+
+Removed a final explanatory sentence repeating the gate-test result already established in the scene. The section now ends on Betty's retained card and action. No source fact, access outcome, or chronology changed; the integrated middle-section and whole-book revision remain in progress.
+
 ## 2026-12-17 — Section 6 residual claim-level checkpoint
 
 Recorded the targeted Section Six / serial Chapters 43–52 claim-level comparison in EVIDENCE-PROVENANCE.md and INTEGRATED-READ-2026-12-06.md. No manuscript edit was warranted. This is a bounded checkpoint only; the all-section residual traceability, full chronology/character-knowledge reconciliation, and independent whole-book gates remain open. No serial, Rowan-owned material, shared specification, or publication state changed.
