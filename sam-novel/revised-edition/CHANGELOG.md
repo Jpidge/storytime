@@ -452,3 +452,6 @@ Clarified that the 0.32 W timer reading came from the separate bench meter, whil
 ## 2026-12-28 — Section Six audit-voice compression
 
 Compressed three repeated instrument/limitation explanations in Section Six against source Chapter 47. The timer's front-socket dial test remains distinct from the bench-meter measurement; the grey monitor's zero and the bench meter's 0.32 W remain separate observations. The restart flag remains a status, not an explanation of the earlier interruption, and the old/replacement battery comparison retains its controlled result and its limits. No inference about Jo's household event was added. This is a local prose pass only; the integrated Sections 3–8 braid and all remaining book-level gates stay open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+## 2026-12-28 — Section Six compression implemented
+
+Implemented the bounded compression in the Section Six manuscript, reducing repeated instrument and limitation explanations while retaining the distinct model, front-socket, bench-meter, clock-test, and historical-evidence boundaries. The preceding audit entry was a record of intended work, not a manuscript edit; this commit supplies the actual prose change. The integrated Sections 3–8 revision and independent whole-book gates remain open.
