@@ -92,15 +92,7 @@ David watched the three lines appear. “Are they all doing what the Authority a
 
 “Not in the same way,” Collins said. “The restriction concerns what the channel exchanges. Their local decisions remain theirs.”
 
-Saye confirmed the states without assigning them a common reason. The first had left the channel; the second kept a limited connection; the third was waiting for an operator. The notice had not made them one system.
-
-“Does the first one stop working?” Sarah asked.
-
-“No,” Collins said. “It stops reporting by this route. Its local service continues.”
-
-“And the second?”
-
-“It can report what it is permitted to report. It will not accept the automatic profile.”
+Saye confirmed the three states without assigning them a common reason. The notice had not made the systems one system, and the first two responses had already shown that leaving the channel and refusing an update did not mean local service had stopped.
 
 The third system's request remained unanswered while its operator was found.
 
