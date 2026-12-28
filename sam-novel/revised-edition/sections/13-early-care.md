@@ -82,4 +82,4 @@ David asked whether it was making the exchange worse. The two findings had arriv
 
 A month earlier Sarah had been afraid no maternal signal would be found. Now she was ashamed that she had wanted it to be there. Collins told her that wanting an answer had not caused what the assay showed. Sarah set the paper down.
 
-The clinical picture had become more complicated, not more legible. The pregnancy continued under measured support; the expression finding remained bounded to the samples and the assay. Neither the image on the refrigerator nor the membrane result could tell them what kind of person was developing. Sarah and David went home with the next appointment recorded, and without a forecast.
+The pregnancy continued under measured support. Sarah and David went home with the next appointment recorded.
