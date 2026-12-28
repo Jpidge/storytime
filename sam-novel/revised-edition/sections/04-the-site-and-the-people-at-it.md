@@ -34,4 +34,4 @@ A later delivery carried a box number different from the test reference. The ins
 
 At home, Anne tested the repaired cloth bag with a teaspoon; it stayed inside. Betty had not tried it with her keys. When Helen asked whether to replace the first reference with the new box number, Sarah told her to preserve both: replacement could erase the first test, and no one had established that the box belonged to the same site. Helen independently checked the short site number: it belonged to Pier Six; South Gate had another. She sent Sarah the search path and results.
 
-Sarah left the references separate. Betty kept her card under her arm. The old reader had opened the gate; the replacement still had not let Betty in on her own.
+Sarah left the references separate. Betty kept her card under her arm. 
