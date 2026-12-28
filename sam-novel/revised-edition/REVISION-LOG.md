@@ -545,3 +545,8 @@ Inserted an explicit overnight transition before Mo’s 11:43 file-preservation 
 ## 2026-12-28 — Section Seven preliminary-test repetition compression
 
 Reduced the repeated description of the preliminary empty-socket observation in Section Seven. The detailed Startup-row, timed display and sampling distinction remains established in Section Six; Section Seven now identifies the separate bench sheet and preserves its role as contemporaneous paper evidence without replaying the same measurements. The later December 8 follow-up, stopwatch observations, thirty zero-valued rows, and full-file handoff remain unchanged. No evidence, measurement, date, or inference changed. This is a local repetition correction only; the integrated Sections 3–8 braid and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-28 — Section Six limitation-coda compression
+
+Compressed the battery-test conclusion so the two controlled outcomes and the historical uncertainty are stated once. The old battery's one-minute loss and the replacement's stable result remain distinct; neither is used to infer Wednesday's household interruption or the unobserved socket draw. The original readings attachment remains preserved. This is a local prose correction, not completion of the Sections 3–8 braid or the independent whole-book gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
