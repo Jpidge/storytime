@@ -528,3 +528,8 @@ Removed the second explanation of the first two municipal systems' responses aft
 ## 2026-12-28 — Section Four concurrent-stakes compression
 
 Removed the abstract sentence that interpreted how a status can outlast an event. Kept the concrete state of the inspector's paused collection, Sarah's pending Monday appeal and restricted access, and the explicit distinction between her case and Betty's gate. This is a local prose compression that reduces a narrator's explanatory gloss without resolving either case or changing chronology, authority, or outcome. The integrated Sections 3–8 braid and independent whole-book gates remain open; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-28 — Section Five dispatch/depot summary compression
+
+Removed a sentence that restated the dispatch-hold versus depot-collection distinction already established in the preceding lines. The actual states remain explicit, and the inspector's separate paused collection, Ellen's urgent undertaking request, and Sarah's Monday appeal remain in the same paragraph. No identifier, authority, chronology, or outcome changed. This is a local repetition correction only; the integrated Sections 3–8 braid and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
