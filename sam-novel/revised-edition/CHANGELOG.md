@@ -492,3 +492,8 @@ Tightened the Section Four transition by removing an abstract explanatory senten
 ## 2026-12-28 — Section Five
 
 - Removed a repeated summary of the dispatch hold and depot collection state; both underlying states remain explicit, alongside the inspector's separate paused collection and Sarah's pending appeal. No chronology or outcome changed.
+
+## 2026-12-28 — Section Seven overnight transition
+
+Clarified that the 11:43 saved-file handoff occurs the morning after the Tuesday 8 December depot follow-up, aligning the sequence with the Wednesday 9 December equipment check in Section Eight. No measurement or inference changed; the integrated middle-section and whole-book revision remain in progress.
+
