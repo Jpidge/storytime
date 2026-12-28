@@ -511,3 +511,7 @@ Compressed the repeated late-section escalation sequence into a single progressi
 ## 2026-12-28 — Section Twenty closing-reading compression
 
 Removed a repeated statement that support remained in place after the preceding paragraph had already established the child's continuing need for support. The final eleven-minute check now records the independent verification and agreement without repeating the support status. No measurement, timing, care decision, or outcome changed. This is a local prose compression only; the integrated whole-book and remaining critique gates stay open.
+
+## 2026-12-28 — Sections Five–Six concurrent-thread integration
+
+Moved the concise status of Sarah’s still-pending Monday appeal and the inspector’s separately paused collection into Section Five’s account of the distinct dispatch and depot states. Section Six now carries Ellen’s urgent request forward without restating the same status at the opening. The two cases remain separate; no decision, authority, date, or outcome changed. This is a bounded transition/integration pass, not completion of the larger Sections 3–8 braid or the independent whole-book gates. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
