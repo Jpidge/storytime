@@ -175,3 +175,5 @@ Downstairs, David had left the front door open for them. On the step Sarah calle
 For a second she thought he hadn’t heard.
 
 “At two,” he said, “she goes out to look at the grass.”
+
+He had told her when Betty went out, not whether the new reader would let her back in.
