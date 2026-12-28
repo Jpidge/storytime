@@ -1,3 +1,7 @@
+## 2026-12-28 — Section Four closing-coda compression
+
+Removed a redundant concluding explanation after the old-reader and replacement-reader outcomes had already been shown. The concrete ending remains Betty keeping her card. No access outcome or source claim changed. This closes one local repetition point only; the integrated Sections 3–8 structure, chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
 ## 2026-12-17 — Section 6 residual claim-level checkpoint
 
 A targeted comparison of revised Section Six against serial Chapters 43–52 is recorded in EVIDENCE-PROVENANCE.md and INTEGRATED-READ-2026-12-06.md. The sample/load boundary, different-model limits, restart flag, clock/battery chronology, controlled comparison, original-file preservation, Betty's independent recollection, and source/recipient distinctions remain supported. No manuscript correction was justified. This closes only the bounded Section Six cluster; all-section residual claim traceability and the integrated chronology/character-knowledge and independent whole-book gates remain open. The 84/84 source-retention dispositions and 21 bounded provenance validations remain complete and were not repeated. Next: continue residual claim-level traceability in Section Seven, without reopening completed source accounting.
