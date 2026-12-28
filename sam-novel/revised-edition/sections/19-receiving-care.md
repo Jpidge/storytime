@@ -74,18 +74,12 @@ Saye asked whether Sarah intended to make the material public later.
 
 The review ended without restoration or agreement. The team had not won the network, and the Authority had not taken control of the hospital’s care. No public filing had been made.
 
-A later clinical assessment showed demand rising again. Two independent readings agreed. The local supply could meet the present demand, but only by using more reserve than before. The clinician called Collins in and said they must prepare the delivery room and keep independent support ready. She would not give them a clock the measurements had not earned.
+A later clinical assessment showed demand rising again. Two independent readings agreed. The local supply could meet the present demand, but only by using more reserve than before. The clinician called Collins in. They began preparing the delivery room and checking independent support equipment; the prepared diversion service remained a contingency if the stop threshold was crossed, not the route into this room. She would not give them a clock the measurements had not earned.
 
-The old profile could not answer the demand in front of them. Its target would push the measurements toward a reference, not establish what this patient needed. The team would continue support that worked, assess any new harm, and refuse to suppress an adaptive response merely to make the chart resemble a certificate.
+The old profile could not answer the demand in front of them. Its target would move the readings toward a reference, not establish what this patient needed. The team would continue support that worked, assess any new harm, and refuse to suppress an adaptive response merely to make the chart resemble a certificate.
 
-Sarah and David read the contingency together. They had wanted a plan that would make uncertainty smaller. Instead they had a team that would keep measuring, a route that might still be needed, and the possibility of a public record bearing their names if they later chose to make one.
+Sarah and David read the contingency together. They had wanted a plan that would make uncertainty smaller. Instead they had a team that would keep measuring, a route that might still be needed, and the possibility of a public record bearing their names if they later chose to make one. They confirmed that they understood. The receiving service would not transfer the child unless the measurements required it.
 
-They confirmed that they understood. The receiving service began preparing its delivery room and checking the independent support equipment. The prepared diversion service remained a contingency if the stop threshold was crossed; it was not the route into this room. They would not transfer the child unless the measurements required it.
-
-The demand rose by a small amount. The second reading confirmed it. The clinician called for another check. The nurse moved to the supply controls. Collins opened the route plan.
-
-Sarah stayed beside the bed. David stood close enough to hear each number and far enough back to let the team work.
+At the next check, demand had risen by a small amount. A second reading confirmed it. The clinician called for another check; the nurse moved to the supply controls, and Collins opened the route plan. Sarah stayed beside the bed. David stood close enough to hear each number and far enough back to let the team work.
 
 The child was still supported. The margin was smaller. The next decision would be made from the measurements in front of them.
-
-No one reached for the old target.
