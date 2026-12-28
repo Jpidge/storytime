@@ -483,3 +483,8 @@ Removed repeated dialogue re-explaining two municipal response states already es
 ## 2026-12-28 — Section Four concurrent-stakes compression
 
 Tightened the Section Four transition by removing an abstract explanatory sentence while retaining the inspector's paused collection, Sarah's pending appeal and restricted access, and the separation from Betty's gate problem. No event, authority, or outcome changed. The integrated Sections 3–8 and whole-book revision remain in progress.
+
+
+## 2026-12-28 — Section Five
+
+- Removed a repeated summary of the dispatch hold and depot collection state; both underlying states remain explicit, alongside the inspector's separate paused collection and Sarah's pending appeal. No chronology or outcome changed.
