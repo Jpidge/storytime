@@ -474,3 +474,8 @@ Integrated the still-live appeal and inspector collection pause into Section Fiv
 ## 2026-12-28
 
 - Compressed the Section Thirteen closing coda, retaining the continuing measured support and next appointment while removing a repeated interpretive summary. No clinical finding or care decision changed.
+
+
+## 2026-12-28 — Section Seventeen municipal-response compression
+
+Removed repeated dialogue re-explaining two municipal response states already established in the preceding list. Kept the third system's pending operator confirmation and Sarah's point about the limits of Authority visibility. No system behavior or outcome changed; the broader book-level revision remains in progress.
