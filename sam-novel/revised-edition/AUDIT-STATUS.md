@@ -583,3 +583,8 @@ Removed the abstract sentence that interpreted how a status can outlast an event
 ## 2026-12-28 — Section Five dispatch/depot repetition correction
 
 Removed a sentence that repeated the dispatch-hold versus depot-collection distinction already stated immediately before it. The dispatch acknowledgment and still-open depot entry remain explicit; the inspector's separate paused collection, urgent undertaking request, and Monday appeal remain visible. This closes one local prose-repetition point only. It does not close the integrated Sections 3–8 braid, cross-section chronology/character-knowledge reconciliation, or independent whole-book gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge. No serial, Rowan-owned material, shared specification, or publication state changed.
+
+## 2026-12-28 — Section Seven overnight handoff marker
+
+Added the missing day transition between the Tuesday 8 December depot follow-up and Mo’s 11:43 call about preserving the full file before the monitor returned to stores. The source sequence places the file-preservation call on Wednesday 9 December, the same day as the subsequent empty-socket check in Section Eight. The added “following morning” marker makes that interval explicit without changing a measurement, test, or inference. The integrated Sections 3–8 braid, chronology/character-knowledge reconciliation beyond this bounded gap, and the remaining character, institutional, mechanism, and independent whole-book gates remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
+
