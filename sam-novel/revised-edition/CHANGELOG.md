@@ -461,3 +461,8 @@ Implemented the bounded compression in the Section Six manuscript, reducing repe
 - Clarified the late-afternoon hold request and overnight wait at the end of Section Sixteen, making the authorization-clock transition into Section Seventeen explicit without changing the clinical or regulatory outcome.
 
 - 2026-12-28: Compressed the repeated escalation and contingency restatements in Section Nineteen while retaining the measured demand rise, reserve constraint, receiving-care plan, diversion contingency, and bedside action.
+
+
+## 2026-12-28 — Section Twenty closing-reading compression
+
+Removed a repeated statement that support remained in place after the preceding paragraph had already established the child's continuing need for support. The final eleven-minute check now records the independent verification and agreement without repeating the support status. No measurement, timing, care decision, or outcome changed. This is a local prose compression only; the integrated whole-book and remaining critique gates stay open.
