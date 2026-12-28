@@ -455,3 +455,7 @@ Compressed three repeated instrument/limitation explanations in Section Six agai
 ## 2026-12-28 — Section Six compression implemented
 
 Implemented the bounded compression in the Section Six manuscript, reducing repeated instrument and limitation explanations while retaining the distinct model, front-socket, bench-meter, clock-test, and historical-evidence boundaries. The preceding audit entry was a record of intended work, not a manuscript edit; this commit supplies the actual prose change. The integrated Sections 3–8 revision and independent whole-book gates remain open.
+
+## 2026-12-28
+
+- Clarified the late-afternoon hold request and overnight wait at the end of Section Sixteen, making the authorization-clock transition into Section Seventeen explicit without changing the clinical or regulatory outcome.
