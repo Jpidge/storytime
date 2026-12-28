@@ -444,3 +444,7 @@ Compressed the repeated equipment-query and onward-routing explanation while ret
 ## 2026-12-27 — Section Three access-question transition
 
 Clarified that Bill's final answer gives Betty's outing time but does not answer whether the changed reader will admit her on return. The unresolved question now leads cleanly into Section Four's gate visit. No source event or access outcome changed; the integrated middle-section and whole-book gates remain open.
+
+## 2026-12-27 — Section Six timer-measurement clarification
+
+Clarified that the 0.32 W timer reading came from the separate bench meter, while Bill's grey monitor recorded zero on its own line. The front-socket timer test and the bench-meter measurement are now distinct; neither is treated as evidence about Jo's monitor's earlier household reading.
