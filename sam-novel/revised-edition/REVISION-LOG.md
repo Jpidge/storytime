@@ -1,3 +1,7 @@
+## 2026-12-28 — Section Four closing-coda compression
+
+Removed the final sentence that restated the gate result already demonstrated in the preceding test: the old reader's successful release and the replacement's failure to admit Betty independently. The section now ends on Betty retaining her own card, keeping the physical choice in the scene rather than repeating its interpretation. No access result, site identity, chronology, or authority changed. This is a local prose correction, not completion of the Sections 3–8 braid or any whole-book gate; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
+
 # The Inheritance Problem — full-book revision log
 
 Status: in progress. This branch is the separate full-book edition; the 84-chapter serial on main remains the historical record and must not be rewritten.
