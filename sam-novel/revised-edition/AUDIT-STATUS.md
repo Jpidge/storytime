@@ -591,3 +591,8 @@ Added the missing day transition between the Tuesday 8 December depot follow-up 
 ## 2026-12-28 — Section Seven repeated preliminary observation
 
 Compared Sections Six and Seven. Section Six already gives the preliminary empty-socket observation, including the blank Startup field, the fitter’s timed 0.4 W-to-zero display, and the distinction between a display observation and a saved sample. Section Seven repeated that same sequence before moving to the later December 8 follow-up. The duplicate explanation is now compressed to identify the separate bench sheet and its evidentiary role. The later follow-up, clock comparison, thirty zero-valued samples, and full-file preservation remain. This closes one local repetition point only; it does not complete the integrated Sections 3–8 braid, broader repetition, chronology/character-knowledge, character/agency, institutional, mechanism-validation, or independent 21-section read. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-28 — Section Six repeated limitation statement
+
+Removed a repeated limitation sentence after the controlled battery comparison. The text still distinguishes the depot test from the unobserved household event and preserves the missing interval between samples. No measurement, date, source, or inference changed. This closes one local repetition point only; the integrated Sections 3–8 structure and remaining book-level gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
