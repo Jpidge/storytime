@@ -435,3 +435,8 @@ Compressed repeated equipment-query and correction-routing handoffs while preser
 ## 2026-12-27 — Section Seven repetition compression
 
 Tightened the visits-submission and follow-up monitor-test sequence. Betty’s signed statement, direct send, distinct message and collection numbers, preliminary display versus saved log, paired-clock/stopwatch observations, thirty zero-valued samples, and pre-noon full-file preservation remain intact. The later test is not treated as proof of what happened at the household socket.
+
+
+## 2026-12-27 — Section Eight compression and agency pass
+
+Compressed the repeated equipment-query and onward-routing explanation while retaining the distinct equipment and visit records, the source correction, the allocator's receipt of the correction, Betty's refusal to overstate what the test established, and her independent decision about the gate. Tightened the return to Sarah's access outcome and the inspector's bounded accommodation without collapsing the Authority hold, employer field restriction, visitor access, and separate research consent into one status. Preserved the one-month commitment and its cost, and the final domestic action. This is a local response to Rowan's concern that Section Eight's administrative tail buries Betty's movement. It does not complete the Sections 3–8 braid, resolve the remaining mechanism/character/institutional questions, or satisfy the independent integrated read; PR #168 remains open and not ready for handoff.
