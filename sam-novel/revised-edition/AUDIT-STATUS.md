@@ -570,3 +570,7 @@ The Section Thirteen closing coda is shortened after the preceding scene has alr
 ## 2026-12-28 — Section Seventeen municipal-response compression
 
 The three municipal responses remain individually identified, but the dialogue no longer re-explains the first two immediately after their states have been confirmed. The pending operator response and Sarah's observation about reduced Authority visibility remain. This closes only a local repetition point; the integrated Sections 3–8 braid, character/agency, institutional, mechanism-validation, chronology, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-28 — Section Four concurrent-stakes compression
+
+Removed the abstract sentence that interpreted how a status can outlast an event. Kept the concrete state of the inspector's paused collection, Sarah's pending Monday appeal and restricted access, and the explicit distinction between her case and Betty's gate. This is a local prose compression that reduces a narrator's explanatory gloss without resolving either case or changing chronology, authority, or outcome. The integrated Sections 3–8 braid and independent whole-book gates remain open; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
