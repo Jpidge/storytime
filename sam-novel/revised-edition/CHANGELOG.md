@@ -500,3 +500,8 @@ Clarified that the 11:43 saved-file handoff occurs the morning after the Tuesday
 ## 2026-12-28 — Section Seven preliminary-test repetition compression
 
 Removed the repeated transcription of the preliminary empty-socket Startup/display observation from Section Seven. The detailed distinction remains in Section Six; Section Seven retains the separate bench sheet as evidence and continues to the later controlled follow-up without replaying the same setup. All measurements and their limits remain unchanged. The broader integrated middle-section and whole-book revision remain in progress.
+
+
+## 2026-12-28 — Section Six
+
+Compressed the battery-test conclusion to avoid stating the same evidentiary limitation twice. Preserved the old/replacement battery comparison, the absence of evidence about Wednesday's household interruption, and the unobserved socket interval. No measurement or inference changed; the integrated middle-section and whole-book revision remain in progress.
