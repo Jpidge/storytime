@@ -126,6 +126,10 @@ There were two places to sign: one for fitting and growing the tissue, another f
 
 They settled what would happen to unused tissue and samples if Sarah withdrew: no onward research use without a separate request, no transfer to another patient, and disposition under her instructions. Sarah read the terms until she could explain them without looking down. Then she signed the first permission only.
 
+The fitting was a separate appointment. Sarah went alone. The specialist put the shallow housing beside the diagram and asked her to show where she understood it would sit. Sarah marked the side of her waist. They measured the curve there, then brought the shell against her body. It was cooler than the skin around it. When she sat, one edge pressed; when she stood, it shifted. She asked them to stop. The specialist lifted it away, changed the angle, and let her try again. This time she could sit, turn, and reach without the edge catching.
+
+The specialist showed her where the living translator tissue would grow within the housing and where the bounded link would meet the interface. The fitting did not test coupling or establish that the tissue would work. It made a place for the next stage, with the same limits they had agreed. Sarah asked to see the removal instructions and the signs of inflammation or failure that should bring her back. The specialist showed her the written plan and asked whether she wanted to continue. Sarah checked the edge once more with her fingers, then said yes. The housing was secured for the growth and monitoring period. She left aware of its weight whenever she turned, not of any new ability it had given her.
+
 When she came out, David stood too quickly and dropped the book he had not been reading. Sarah picked it up.
 
 “What did you decide?”
