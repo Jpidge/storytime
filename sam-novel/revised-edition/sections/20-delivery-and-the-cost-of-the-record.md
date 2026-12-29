@@ -60,7 +60,7 @@ The inspector also asked to speak. It called from the laboratory, where the room
 
 Betty and Anne brought food and clean clothes, after asking what would help. Anne copied the names and contact numbers the nurse requested for the next-shift note, then checked them with Betty. Their help remained a visit, a meal, and a correctly copied list—not a contribution owed to the research.
 
-The child still needed support. The Authority's restriction remained. The public filing could not be made private again. The inspector had chosen what it would not do next, while keeping its future work for itself. Sarah and David had not repaired everything between them, but they had stopped treating care as a debt one could pay by deciding for the other.
+The child still needed support. The Authority's restriction remained. The inspector had chosen what it would not do next, while keeping its future work for itself. Sarah and David had not repaired everything between them, but they had stopped treating care as a debt one could pay by deciding for the other.
 
 Eleven minutes later, the nurse read the local value aloud; another nurse verified it. The readings agreed.
 
