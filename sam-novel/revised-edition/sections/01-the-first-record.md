@@ -174,9 +174,11 @@ David asked what restoration would remove.
 
 “The certificate doesn’t separate them.”
 
+At noon, Joan took over supervision of the room. She counted the sockets, recorded the power deadline and stayed beside the inspector.
+
 At three forty-two the Authority sent an interview waiver. Sarah declined the interview. The form allowed twenty-six characters for a reason. She entered: *No useful consent remains.*
 
-Earlier that day, at noon, Joan had taken over supervision of the room. She counted the sockets, recorded the power deadline and stayed beside the inspector. When the transfer team arrived, its restraint kit did not fit Sarah’s body. The order carried forty-two in the interface field. Sarah’s architecture series was forty-two; her body was thirty-eight. Anne checked the embodiment schedule against the label beneath Sarah’s wrist and confirmed that the certificate’s body entry was thirty-eight. The standard forty-series kit could not verify her condition, so Anne closed the case and requested the correct schedule.
+When the transfer team arrived, its restraint kit did not fit Sarah’s body. The order carried forty-two in the interface field. Sarah’s architecture series was forty-two; her body was thirty-eight. Anne checked the embodiment schedule against the label beneath Sarah’s wrist and confirmed that the certificate’s body entry was thirty-eight. The standard forty-series kit could not verify her condition, so Anne closed the case and requested the correct schedule.
 
 Sarah read the route record before leaving. The destination was North Assessment. A linked Midwest service ticket already said *restore certified condition*, assigned to a bay. It had been opened before the Authority’s interview and before the transfer order.
 
