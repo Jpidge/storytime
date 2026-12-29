@@ -565,3 +565,8 @@ Removed the closing claim that a public filing could not be made private again. 
 
 ## 2026-12-29 — Restore the inspector's physical choice in Section Eight
 Replaced the compressed account of the inspector's first trip outside with a short, source-checked scene from Chapter 69. The inspector tests the wet ramp, chooses its own route, watches the public space beyond the fence, and states that it will ask whoever is on duty before requesting another trip. The route remains conditional on stopping vehicles; the one-month room agreement and its cost are unchanged. This restores physical presence and the inspector's agency rather than merely certifying the accommodation. The broader Sections 3–8 braid and whole-book revision remain in progress.
+
+
+## 2026-12-29 — Make the earlier Sarah/David connection legible
+
+Revised the first-meeting setup to establish that their calls continued after the technical questions were answered and that Sarah had begun to look forward to them before David arrived at the laboratory. This grounds the later account of her attraction in the opening rather than asking the reader to infer an omitted prior relationship. No new meeting, event, or shared history was invented; the existing calls and David's attentive questioning remain the basis. The wider relationship arc and independent whole-book gates remain open.
