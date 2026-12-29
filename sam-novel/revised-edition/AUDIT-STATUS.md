@@ -616,3 +616,8 @@ Compared Section Eight with source Chapter 69. Restored a concise physical scene
 ## 2026-12-29 — Section One relationship-continuity correction
 
 Added a concise emotional beat to the already-established pre-arrival calls: Sarah had begun to look forward to them before David came to the laboratory. This gives the later Section Nine reflection a visible foundation while preserving the actual chronology and avoiding an invented off-page relationship. This closes one local continuity concern only; the integrated structural, character, mechanism, institutional, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-29 — Clarify maternal substrate provenance in Section Ten
+
+Revised the substrate explanation against locked shared mechanism v2 and Rowan’s book-level critique. The maternal contribution is now identified as a complete compatible chromosome set built on Sarah’s otherwise viable maternal genome, with synthesized regulatory variants incorporated into it; the egg supplies cytoplasm, mitochondria, and the initial molecular environment. The clinic prepares and tests the contribution but does not supply a donor ancestry or manufacture Sarah’s developmental history. This resolves the local ambiguity about whose genome and cellular substrate are involved without changing the locked mechanism, adding a donor, selecting a trait, or claiming a successful future embryo. The wider mechanism, consent, chronology, character, institutional, and independent whole-book gates remain open.
+
