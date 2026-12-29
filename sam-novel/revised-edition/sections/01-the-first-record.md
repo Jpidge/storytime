@@ -44,6 +44,8 @@ The door glass darkened. A man in a wet jacket stood outside, trying to read the
 
 “David Bennett?”
 
+She knew his voice from calls that had continued after the questions were answered. He was one of the few people who asked what she meant before telling her what the data meant.
+
 “If someone else is coming, I’m happy to let him go first.”
 
 He held up a paper sack gone translucent at the bottom. Reception had taken his sandwich and allowed him to keep the bag.
