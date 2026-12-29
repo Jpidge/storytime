@@ -606,3 +606,8 @@ Section One now establishes a prior pattern of conversations that continued beyo
 ## 2026-12-28 — Section Twenty public-filing continuity
 
 Verified Sections Nineteen and Twenty together. Section Nineteen records confidential clinical disclosure, an unsigned public schedule, and no public filing. Section Twenty had retained a sentence stating that the public filing could not be made private again, contradicting that sequence. The sentence is removed; the unauthorized quotation remains a separate disclosure incident involving an older internal draft. This closes the bounded public-filing continuity slip. It does not resolve the open substrate-provenance question or complete the integrated Sections 3–8, character/agency, institutional, mechanism-validation, or independent 21-section gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+
+## 2026-12-29 — Restore the inspector's physical choice in Section Eight
+Compared Section Eight with source Chapter 69. Restored a concise physical scene for the inspector's first trip beyond the loading door: the held route, its independent approach across the wet ramp, its decision to look through the fence, and its stated intention to ask whoever is on duty before coming out again. The prior summary preserved the permission boundary but reduced the inspector's choice to a report. This restores embodied agency without changing the one-month accommodation, its cost, or the source-supported limits. It closes one local scene/agency gap only; the integrated Sections 3–8 braid, Anne's independent agency, remaining character and institutional work, mechanism and whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
