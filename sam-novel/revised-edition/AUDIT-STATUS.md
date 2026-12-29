@@ -611,3 +611,8 @@ Verified Sections Nineteen and Twenty together. Section Nineteen records confide
 
 ## 2026-12-29 — Restore the inspector's physical choice in Section Eight
 Compared Section Eight with source Chapter 69. Restored a concise physical scene for the inspector's first trip beyond the loading door: the held route, its independent approach across the wet ramp, its decision to look through the fence, and its stated intention to ask whoever is on duty before coming out again. The prior summary preserved the permission boundary but reduced the inspector's choice to a report. This restores embodied agency without changing the one-month accommodation, its cost, or the source-supported limits. It closes one local scene/agency gap only; the integrated Sections 3–8 braid, Anne's independent agency, remaining character and institutional work, mechanism and whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-29 — Section One relationship-continuity correction
+
+Added a concise emotional beat to the already-established pre-arrival calls: Sarah had begun to look forward to them before David came to the laboratory. This gives the later Section Nine reflection a visible foundation while preserving the actual chronology and avoiding an invented off-page relationship. This closes one local continuity concern only; the integrated structural, character, mechanism, institutional, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
