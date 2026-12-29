@@ -533,3 +533,8 @@ Clarified that the compatible maternal chromosome set is built on Sarah’s own 
 ## 2026-12-29 — Section One chronology
 
 Placed Joan’s noon room-supervision handover before the 3:42 p.m. waiver; retained the restraint-kit event at the later transfer-team arrival. No story outcome or authority changed.
+
+
+## 2026-12-29 — Section Ten reciprocal-coupling explanation
+
+Added a concrete account of the two-way feedback that makes reciprocal adaptation necessary: each participant's response changes the conditions of the other's next response, and the translator integrates that ordered history rather than replayable content. The explanation follows locked mechanism v2 and does not alter the shared specification or add a memory channel. The broader revision remains in progress.
