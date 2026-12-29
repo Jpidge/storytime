@@ -80,6 +80,6 @@ The old profile could not answer the demand in front of them. Its target would m
 
 Sarah and David read the contingency together. They had wanted a plan that would make uncertainty smaller. Instead they had a team that would keep measuring, a route that might still be needed, and the possibility of a public record bearing their names if they later chose to make one. They confirmed that they understood. The receiving service would not transfer the child unless the measurements required it.
 
-At the next check, demand had risen by a small amount. A second reading confirmed it. The clinician called for another check; the nurse moved to the supply controls, and Collins opened the route plan. Sarah stayed beside the bed. David stood close enough to hear each number and far enough back to let the team work.
+At the next check, demand had risen by a small amount. The clinician asked for a second reading; the nurse moved to the supply controls, and Collins opened the route plan. Sarah stayed beside the bed. David stood close enough to hear each number and far enough back to let the team work.
 
 The child was still supported. The margin was smaller. The next decision would be made from the measurements in front of them.
