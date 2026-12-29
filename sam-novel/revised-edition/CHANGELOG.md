@@ -529,3 +529,7 @@ Made Sarah's pre-arrival interest in David legible through the calls already est
 ## 2026-12-29 — Section Ten maternal substrate provenance
 
 Clarified that the compatible maternal chromosome set is built on Sarah’s own otherwise viable maternal genome, with synthesized regulatory variants, while her egg supplies cytoplasm, mitochondria, and the initial cellular environment. The clinic prepares and tests the contribution; it does not supply a donor ancestry. This follows locked mechanism v2 and resolves a specific reader-facing ambiguity. No change to the shared specification or the story’s outcome.
+
+## 2026-12-29 — Section One chronology
+
+Placed Joan’s noon room-supervision handover before the 3:42 p.m. waiver; retained the restraint-kit event at the later transfer-team arrival. No story outcome or authority changed.
