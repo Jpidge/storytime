@@ -44,7 +44,7 @@ The door glass darkened. A man in a wet jacket stood outside, trying to read the
 
 “David Bennett?”
 
-She knew his voice from calls that had continued after the questions were answered. He was one of the few people who asked what she meant before telling her what the data meant.
+Their calls had begun with a question and often continued after it was answered. She had begun to look forward to them, though she still described them to herself as work. He was one of the few people who asked what she meant before telling her what the data meant.
 
 “If someone else is coming, I’m happy to let him go first.”
 
