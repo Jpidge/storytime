@@ -550,3 +550,8 @@ Reduced the repeated description of the preliminary empty-socket observation in 
 ## 2026-12-28 — Section Six limitation-coda compression
 
 Compressed the battery-test conclusion so the two controlled outcomes and the historical uncertainty are stated once. The old battery's one-minute loss and the replacement's stable result remain distinct; neither is used to infer Wednesday's household interruption or the unobserved socket draw. The original readings attachment remains preserved. This is a local prose correction, not completion of the Sections 3–8 braid or the independent whole-book gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-29 — Establish the pre-existing Sarah/David connection
+
+Added a brief pre-crisis history of Sarah and David's conversations at their first on-page meeting. Their calls had continued after the technical questions were answered, and the text now establishes the basis for Sarah's later statement that her desire preceded his practical help. The addition supplies relational continuity without importing material from Rowan's book, changing the premise, or making the relationship a reward for David's assistance. This is a bounded response to Rowan's romance/relationship critique; the full relationship arc and independent whole-book gates remain open.
+
