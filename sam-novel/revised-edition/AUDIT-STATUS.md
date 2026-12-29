@@ -621,3 +621,7 @@ Added a concise emotional beat to the already-established pre-arrival calls: Sar
 
 Revised the substrate explanation against locked shared mechanism v2 and Rowan’s book-level critique. The maternal contribution is now identified as a complete compatible chromosome set built on Sarah’s otherwise viable maternal genome, with synthesized regulatory variants incorporated into it; the egg supplies cytoplasm, mitochondria, and the initial molecular environment. The clinic prepares and tests the contribution but does not supply a donor ancestry or manufacture Sarah’s developmental history. This resolves the local ambiguity about whose genome and cellular substrate are involved without changing the locked mechanism, adding a donor, selecting a trait, or claiming a successful future embryo. The wider mechanism, consent, chronology, character, institutional, and independent whole-book gates remain open.
 
+
+## 2026-12-29 — Section One chronology ordering
+
+Reordered the noon supervision handover before the 3:42 p.m. waiver and left the restraint-kit event at the subsequent transfer-team arrival. This removes the unsignaled backward jump identified in Rowan’s review. The carrier/factory-board terminology and Sarah’s release status remain open continuity checks; no whole-book gate is closed by this local correction.
