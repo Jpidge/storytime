@@ -560,3 +560,8 @@ Added a brief pre-crisis history of Sarah and David's conversations at their fir
 ## 2026-12-28 — Section Twenty public-filing continuity
 
 Removed the closing claim that a public filing could not be made private again. Section Nineteen establishes that Sarah did not authorize or submit a public research filing while the child was receiving care; the unauthorized quotation came from a separate older internal draft. Section Twenty now preserves the child's continuing support, the Authority restriction, and the inspector's independent choice without implying a public filing occurred. This closes one bounded cross-section continuity contradiction only. The mechanism-substrate provenance question, integrated Sections 3–8 braid, remaining character/agency and institutional work, and independent whole-book read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+
+## 2026-12-29 — Restore the inspector's physical choice in Section Eight
+Replaced the compressed account of the inspector's first trip outside with a short, source-checked scene from Chapter 69. The inspector tests the wet ramp, chooses its own route, watches the public space beyond the fence, and states that it will ask whoever is on duty before requesting another trip. The route remains conditional on stopping vehicles; the one-month room agreement and its cost are unchanged. This restores physical presence and the inspector's agency rather than merely certifying the accommodation. The broader Sections 3–8 braid and whole-book revision remain in progress.
