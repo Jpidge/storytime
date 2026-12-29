@@ -555,3 +555,8 @@ Compressed the battery-test conclusion so the two controlled outcomes and the hi
 
 Added a brief pre-crisis history of Sarah and David's conversations at their first on-page meeting. Their calls had continued after the technical questions were answered, and the text now establishes the basis for Sarah's later statement that her desire preceded his practical help. The addition supplies relational continuity without importing material from Rowan's book, changing the premise, or making the relationship a reward for David's assistance. This is a bounded response to Rowan's romance/relationship critique; the full relationship arc and independent whole-book gates remain open.
 
+
+
+## 2026-12-28 — Section Twenty public-filing continuity
+
+Removed the closing claim that a public filing could not be made private again. Section Nineteen establishes that Sarah did not authorize or submit a public research filing while the child was receiving care; the unauthorized quotation came from a separate older internal draft. Section Twenty now preserves the child's continuing support, the Authority restriction, and the inspector's independent choice without implying a public filing occurred. This closes one bounded cross-section continuity contradiction only. The mechanism-substrate provenance question, integrated Sections 3–8 braid, remaining character/agency and institutional work, and independent whole-book read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
