@@ -510,3 +510,8 @@ Compressed the battery-test conclusion to avoid stating the same evidentiary lim
 
 - Added a concise pre-existing Sarah/David connection in Section One to support the later statement that Sarah's desire preceded his practical assistance. No plot outcome or shared-specification change.
 
+
+
+## 2026-12-28 — Section Twenty public-filing continuity
+
+Removed a sentence implying a public research filing had been made and could not be withdrawn. Section Nineteen explicitly leaves the public schedule unsigned; the later unauthorized quotation is from a separate internal draft. The closing sequence now retains only the established support, Authority restriction, and inspector decision.
