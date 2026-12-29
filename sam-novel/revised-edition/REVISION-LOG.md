@@ -579,3 +579,8 @@ Revised the substrate explanation against locked shared mechanism v2 and Rowan�
 ## 2026-12-29 — Section One chronology ordering
 
 Moved Joan’s noon assumption of room supervision ahead of the 3:42 p.m. interview waiver, then kept the restraint-kit fitting with the later transfer-team arrival. This puts the source-supported events in chronological order rather than relying on a late “earlier that day” flashback. No custody, consent, equipment, or transfer outcome changed. The remaining carrier/factory-board distinction and Sarah’s release-status clarity still require separate source-level review; this is not a full Section One continuity sign-off.
+
+
+## 2026-12-29 — Make reciprocal coupling mechanically legible
+
+Revised Section Ten to show the feedback sequence required by locked mechanism v2: each participant's response changes the conditions of the other's next response, and the translator integrates that ordered two-way adaptation rather than an input, memory, or replay. This makes the causal requirement more thinkable without adding a new mechanism or changing the shared specification. The larger mechanism, relationship, institutional, chronology, and independent whole-book gates remain open.
