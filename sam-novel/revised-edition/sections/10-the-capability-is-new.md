@@ -244,7 +244,7 @@ In October Collins laid three sets of results on her desk. The projection had pa
 
 Those were necessary conditions. They were not a child.
 
-The translator’s output would be sampled stochastically during the coupled state, drawing from distributions rather than producing a preferred specification. The living interface required a history of reciprocal change: Sarah responding to David and being changed by his response while the coupling itself changed what each did next. A saved state could not stand in for that history. The clinic could not make the tissue fertile by replaying a recording of their affection.
+The translator’s output would be sampled stochastically during the coupled state, drawing from distributions rather than producing a preferred specification. The living interface required a history of reciprocal change. During coupling, each response altered the conditions of the next: Sarah changed what she did in answer to David; he changed his response to that change; her next response began from a state neither had brought into the room. The translator integrated that ordered, two-way adaptation, not the words, memories, or content of the exchange. A recording could repeat an input but could not recreate the changes that occurred because each participant had already been changed by the other. The clinic could not make the tissue fertile by replaying a recording of their affection.
 
 “And if it doesn’t happen?” Sarah asked.
 
