@@ -515,3 +515,8 @@ Compressed the battery-test conclusion to avoid stating the same evidentiary lim
 ## 2026-12-28 — Section Twenty public-filing continuity
 
 Removed a sentence implying a public research filing had been made and could not be withdrawn. Section Nineteen explicitly leaves the public schedule unsigned; the later unauthorized quotation is from a separate internal draft. The closing sequence now retains only the established support, Authority restriction, and inspector decision.
+
+
+
+## 2026-12-29 — Restore the inspector's physical choice in Section Eight
+Restored the inspector's source-supported first trip into the yard as an embodied choice rather than a summary. The wet-ramp approach, independent route choice, view through the fence, and conditional request for future access are retained. No access promise or accommodation term changed.
