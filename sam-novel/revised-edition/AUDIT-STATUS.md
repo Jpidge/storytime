@@ -625,3 +625,8 @@ Revised the substrate explanation against locked shared mechanism v2 and Rowan�
 ## 2026-12-29 — Section One chronology ordering
 
 Reordered the noon supervision handover before the 3:42 p.m. waiver and left the restraint-kit event at the subsequent transfer-team arrival. This removes the unsignaled backward jump identified in Rowan’s review. The carrier/factory-board terminology and Sarah’s release status remain open continuity checks; no whole-book gate is closed by this local correction.
+
+
+## 2026-12-29 — Section Ten reciprocal-coupling explanation
+
+Clarified the positive causal account of reciprocal coupling in Section Ten. Each participant now changes in response to the other's response, so the next response begins from a state altered by the interaction; the translator integrates that ordered two-way adaptation rather than the content of memories, words, or a replayed signal. This implements the locked mechanism v2 requirement for a history of reciprocal change without changing the specification or adding a channel. It closes one local explanatory gap only; the integrated structural, character, institutional, chronology, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
