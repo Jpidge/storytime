@@ -54,7 +54,7 @@ She smiled and went without him.
 
 Collins and a tissue specialist separated established clinical work from the things that would have to be demonstrated for Sarah. Growing egg-supporting tissue was not the new part. Deriving a bounded set of developmental controls from Sarah’s changing architecture, and establishing that those controls could function inside a complete compatible maternal chromosome set, were.
 
-There could be no viable egg made from a handful of regulatory fragments. There had to be chromosomes, cytoplasm, mitochondria and the cellular machinery that let development begin. The clinic could provide a biological substrate; it could not provide the ancestry Sarah was asking about.
+There could be no viable egg made from a handful of regulatory fragments. The maternal contribution had to remain a complete, compatible chromosome set built on Sarah’s own otherwise viable maternal genome, with the synthesized regulatory variants incorporated into it. Her egg would supply the cytoplasm, mitochondria and first molecular environment in which development began. The clinic could prepare and test that contribution; it could not substitute a donor’s ancestry or manufacture the history from which the regulatory distribution came.
 
 “If we can’t establish compatibility?” Sarah asked.
 
