@@ -505,3 +505,8 @@ Removed the repeated transcription of the preliminary empty-socket Startup/displ
 ## 2026-12-28 — Section Six
 
 Compressed the battery-test conclusion to avoid stating the same evidentiary limitation twice. Preserved the old/replacement battery comparison, the absence of evidence about Wednesday's household interruption, and the unobserved socket interval. No measurement or inference changed; the integrated middle-section and whole-book revision remain in progress.
+
+## 2026-12-29
+
+- Added a concise pre-existing Sarah/David connection in Section One to support the later statement that Sarah's desire preceded his practical assistance. No plot outcome or shared-specification change.
+
