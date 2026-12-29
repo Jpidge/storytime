@@ -575,3 +575,7 @@ Revised the first-meeting setup to establish that their calls continued after th
 
 Revised the substrate explanation against locked shared mechanism v2 and Rowan’s book-level critique. The maternal contribution is now identified as a complete compatible chromosome set built on Sarah’s otherwise viable maternal genome, with synthesized regulatory variants incorporated into it; the egg supplies cytoplasm, mitochondria, and the initial molecular environment. The clinic prepares and tests the contribution but does not supply a donor ancestry or manufacture Sarah’s developmental history. This resolves the local ambiguity about whose genome and cellular substrate are involved without changing the locked mechanism, adding a donor, selecting a trait, or claiming a successful future embryo. The wider mechanism, consent, chronology, character, institutional, and independent whole-book gates remain open.
 
+
+## 2026-12-29 — Section One chronology ordering
+
+Moved Joan’s noon assumption of room supervision ahead of the 3:42 p.m. interview waiver, then kept the restraint-kit fitting with the later transfer-team arrival. This puts the source-supported events in chronological order rather than relying on a late “earlier that day” flashback. No custody, consent, equipment, or transfer outcome changed. The remaining carrier/factory-board distinction and Sarah’s release-status clarity still require separate source-level review; this is not a full Section One continuity sign-off.
