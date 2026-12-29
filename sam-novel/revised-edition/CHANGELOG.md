@@ -520,3 +520,8 @@ Removed a sentence implying a public research filing had been made and could not
 
 ## 2026-12-29 — Restore the inspector's physical choice in Section Eight
 Restored the inspector's source-supported first trip into the yard as an embodied choice rather than a summary. The wet-ramp approach, independent route choice, view through the fence, and conditional request for future access are retained. No access promise or accommodation term changed.
+
+
+## 2026-12-29 — Section One relationship-continuity correction
+
+Made Sarah's pre-arrival interest in David legible through the calls already established in the opening. No new encounter or history was added. The broader relationship arc and whole-book revision remain in progress.
