@@ -601,3 +601,8 @@ Removed a repeated limitation sentence after the controlled battery comparison. 
 
 Section One now establishes a prior pattern of conversations that continued beyond their technical purpose, giving the later expression of Sarah's pre-existing desire a textual foundation. This addresses one specific continuity concern from Rowan's book-level critique; it does not close the romance/relationship or complete-agency gate. David's independent desire and the relationship's development still require integrated whole-book assessment. PR #168 remains in revision and is not ready for handoff or merge.
 
+
+
+## 2026-12-28 — Section Twenty public-filing continuity
+
+Verified Sections Nineteen and Twenty together. Section Nineteen records confidential clinical disclosure, an unsigned public schedule, and no public filing. Section Twenty had retained a sentence stating that the public filing could not be made private again, contradicting that sequence. The sentence is removed; the unauthorized quotation remains a separate disclosure incident involving an older internal draft. This closes the bounded public-filing continuity slip. It does not resolve the open substrate-provenance question or complete the integrated Sections 3–8, character/agency, institutional, mechanism-validation, or independent 21-section gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
