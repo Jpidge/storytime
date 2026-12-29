@@ -630,3 +630,8 @@ Reordered the noon supervision handover before the 3:42 p.m. waiver and left the
 ## 2026-12-29 — Section Ten reciprocal-coupling explanation
 
 Clarified the positive causal account of reciprocal coupling in Section Ten. Each participant now changes in response to the other's response, so the next response begins from a state altered by the interaction; the translator integrates that ordered two-way adaptation rather than the content of memories, words, or a replayed signal. This implements the locked mechanism v2 requirement for a history of reciprocal change without changing the specification or adding a channel. It closes one local explanatory gap only; the integrated structural, character, institutional, chronology, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-29 — Section Ten interface fitting
+
+Added a bounded physical scene for the already-authorized housing fit between permission and the later coupling assessment. Sarah attends alone, tests the fit through ordinary movement, stops when an edge presses, and chooses to continue after adjustment and review of removal/inflammation instructions. The scene does not add a capability, change the locked mechanism, or claim that fitting establishes coupling or fertility. This addresses the reader-facing gap between the consent decision and the housing already present in Section Eleven. The integrated structural, prose, character, institutional, chronology and independent whole-book gates remain open; PR #168 is not ready for handoff or merge.
