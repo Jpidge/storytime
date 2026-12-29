@@ -596,3 +596,8 @@ Compared Sections Six and Seven. Section Six already gives the preliminary empty
 ## 2026-12-28 — Section Six repeated limitation statement
 
 Removed a repeated limitation sentence after the controlled battery comparison. The text still distinguishes the depot test from the unobserved household event and preserves the missing interval between samples. No measurement, date, source, or inference changed. This closes one local repetition point only; the integrated Sections 3–8 structure and remaining book-level gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-29 — Sarah/David relationship continuity
+
+Section One now establishes a prior pattern of conversations that continued beyond their technical purpose, giving the later expression of Sarah's pre-existing desire a textual foundation. This addresses one specific continuity concern from Rowan's book-level critique; it does not close the romance/relationship or complete-agency gate. David's independent desire and the relationship's development still require integrated whole-book assessment. PR #168 remains in revision and is not ready for handoff or merge.
+
