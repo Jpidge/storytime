@@ -538,3 +538,8 @@ Placed Joan’s noon room-supervision handover before the 3:42 p.m. waiver; reta
 ## 2026-12-29 — Section Ten reciprocal-coupling explanation
 
 Added a concrete account of the two-way feedback that makes reciprocal adaptation necessary: each participant's response changes the conditions of the other's next response, and the translator integrates that ordered history rather than replayable content. The explanation follows locked mechanism v2 and does not alter the shared specification or add a memory channel. The broader revision remains in progress.
+
+
+## 2026-12-29 — Section Ten interface fitting
+
+Added a bounded physical scene for the already-authorized housing fit between permission and the later coupling assessment. Sarah attends alone, tests the fit through ordinary movement, stops when an edge presses, and chooses to continue after adjustment and review of removal/inflammation instructions. The scene does not add a capability, change the locked mechanism, or claim that fitting establishes coupling or fertility. This addresses the reader-facing gap between the consent decision and the housing already present in Section Eleven. The integrated structural, prose, character, institutional, chronology and independent whole-book gates remain open; PR #168 is not ready for handoff or merge.
