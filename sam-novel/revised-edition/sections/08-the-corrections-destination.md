@@ -24,8 +24,7 @@ A delivery van waited with its engine off. The inspector crossed to the rough gr
 
 Sarah signed for one month, not indefinitely. The weekly charge meant the independent equipment she had hoped to hire would have to wait. She recorded the cost rather than passing it to David. He offered half. She told him she wanted to decide what she was taking on before he did.
 
-The bench terms required no connected examination and no new capture of the inspector’s architecture. Existing preservation obligations remained; any new research procedure required separate agreement from whoever took part. Sarah signed for a later session with David to examine the installation sheets and the failed comparison. She moved a chair so the inspector could pass without catching its charging lead. David drew another chair beside hers. The agreement made room for him without making him responsible for her decision or the inspector’s future.
-
+The bench terms required no connected examination and no new capture of the inspector’s architecture. Existing preservation obligations remained; any new research procedure required separate agreement from whoever took part. Sarah signed for a later session with David to examine the installation sheets and the failed comparison. She moved a chair so the inspector could pass without catching its charging lead. David drew another chair beside hers. 
 Betty went to the kitchen. The table still stood a little way from the wall, enough for the pencil to fall behind it and be fetched again. She untied the string from the leg. The knot had tightened where Anne had pulled it to write.
 
 “Do you want help?”
