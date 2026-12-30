@@ -598,3 +598,7 @@ Removed a duplicated confirmation at the end of Section Nineteen. The receiving 
 ## 2026-12-29 — Section Eighteen operational handover clarification
 
 Revised the manual-route handover paragraph so the receiving team's sheet assigns operational responsibilities and the crew confirms the briefing, while the parents' transfer consent remains the single authorization already signed in Section Sixteen. Removed the ambiguous implication that David signed again beneath Sarah's name. The choice, route, stop threshold, and clinical responsibilities are unchanged. This is a bounded continuity correction, not completion of the late-section structural pass or Rowan's book-level critique.
+
+## 2026-12-30 — Section Twelve maternal-substrate provenance alignment
+
+Revised the Section Twelve provenance paragraph to match Section Ten and locked shared mechanism v2: the prepared egg is built on Sarah’s own otherwise viable maternal genome; reference sequences check and prepare the compatible scaffold but do not supply donor ancestry; synthesized regulatory variants are incorporated into Sarah’s genome; and the prepared egg supplies the cytoplasm, mitochondria and initial cellular machinery. This closes the local Section Ten/Section Twelve wording mismatch without changing the mechanism, adding a donor, or making a claim about developmental outcome. The wider book-level revision remains in progress.
