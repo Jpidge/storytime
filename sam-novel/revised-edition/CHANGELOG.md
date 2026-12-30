@@ -547,3 +547,8 @@ Added a bounded physical scene for the already-authorized housing fit between pe
 ## 2026-12-29 — Section Nineteen-to-Twenty escalation handoff
 
 Removed a duplicated confirmation at the end of Section Nineteen. The receiving team now orders the second reading there; Section Twenty opens with that reading confirming the rise, followed by the independent-line check and the smaller margin. This preserves the existing measurements, sequence, care decision, and route while making the escalation continuous rather than replayed. It closes one local repetition/staging point only. The broader Sections 3–8 structure, remaining prose compression, character/relationship, institutional, mechanism, chronology, and independent integrated-read gates remain open. Rowan's book-level critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-29 — Section Eighteen handover clarification
+
+Clarified the distinction between the operational handover briefing and the parents' existing transfer consent. No new authorization or clinical decision was introduced.
