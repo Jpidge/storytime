@@ -602,3 +602,8 @@ Revised the manual-route handover paragraph so the receiving team's sheet assign
 ## 2026-12-30 — Section Twelve maternal-substrate provenance alignment
 
 Revised the Section Twelve provenance paragraph to match Section Ten and locked shared mechanism v2: the prepared egg is built on Sarah’s own otherwise viable maternal genome; reference sequences check and prepare the compatible scaffold but do not supply donor ancestry; synthesized regulatory variants are incorporated into Sarah’s genome; and the prepared egg supplies the cytoplasm, mitochondria and initial cellular machinery. This closes the local Section Ten/Section Twelve wording mismatch without changing the mechanism, adding a donor, or making a claim about developmental outcome. The wider book-level revision remains in progress.
+
+
+## 2026-12-30 — Section Nineteen receiving-care compression
+
+Compressed repeated explanation after the clinical handoff and confidential/public disclosure distinction were established. Preserved Sarah's limited clinical disclosure, her decision not to authorize public release during acute care, David's separate decision over his analysis, the continuing Authority restriction, and the rising-demand escalation into Section Twenty. No consent scope, clinical threshold, or mechanism changed. This is one local prose pass; the integrated manuscript remains under revision.
