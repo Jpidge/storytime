@@ -16,7 +16,7 @@ Saye warned that direct instructions outside the Authority channel were not cove
 
 Collins asked whether they should wait for another assessment at the chamber. David considered it. The authorization clock would continue, and the same containment would remain. Sarah looked at the prepared unit. The equipment was not the uncertainty. The uncertainty lay in a classifier built to recognize a safe pattern when the measured condition did not fit that pattern.
 
-They chose to keep the route, using direct readings and the existing stop threshold. The receiving team confirmed the manual arrangement. Its new handover sheet recorded who would read, compare, and act at each changeover. It did not replace the transfer consent already given. David signed beneath Sarah's name.
+The receiving team confirmed the manual arrangement. Its handover sheet assigned who would read, compare, and act at each changeover. David read the assignments back to the crew; the nurse marked the briefing complete. Their transfer consent remained the one they had signed at the chamber. The operational sheet did not ask either parent to authorize the transfer a second time.
 
 The first reading arrived late. The crew waited while a second person checked it against the local display. The delay was short, but no shared screen could make it disappear.
 
