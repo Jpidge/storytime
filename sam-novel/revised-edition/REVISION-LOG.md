@@ -1,3 +1,7 @@
+## 2026-12-30 — Section Six test-sequence compression
+
+Recorded the Section Six prose compression already present in the manuscript and changelog. Repeated explanations around the monitor/timer tests were tightened while preserving the model distinction, test setup, clock/battery chronology, bench-observation versus saved-reading boundary, and Betty's independently authored account. No source claim or causal conclusion changed. This is a local prose correction only; it does not close the integrated Sections 3–8 pass or any whole-book gate. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
 ## 2026-12-28 — Section Four closing-coda compression
 
 Removed the final sentence that restated the gate result already demonstrated in the preceding test: the old reader's successful release and the replacement's failure to admit Betty independently. The section now ends on Betty retaining her own card, keeping the physical choice in the scene rather than repeating its interpretation. No access result, site identity, chronology, or authority changed. This is a local prose correction, not completion of the Sections 3–8 braid or any whole-book gate; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
