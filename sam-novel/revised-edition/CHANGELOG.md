@@ -567,3 +567,7 @@ Aligned Section Twelve’s maternal-substrate description with Section Ten and l
 Compressed repeated care-boundary and disclosure explanations while preserving the local clinical handoff, limited confidential disclosure, separate deferred public decision, and rising-demand escalation into Section Twenty. No clinical or consent decision changed. Whole-book revision remains in progress.
 
 - 2026-12-30: Removed the final interpretive coda in Section Eight; the scene now ends on the characters’ actions. No decision or outcome changed. The integrated book revision remains in progress.
+
+## 2026-12-30 — Section Six test-sequence compression
+
+Tightened repeated explanations in the monitor and timer tests while preserving measurement scope, clock/battery chronology, the distinction between bench observations and saved readings, and Betty's independently submitted account. No source claim, causal conclusion, or story outcome changed. The full-book revision remains in progress.
