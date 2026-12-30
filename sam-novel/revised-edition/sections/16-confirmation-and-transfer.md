@@ -4,7 +4,7 @@ The transport test finished before breakfast.
 
 The unit had held the simulated load through connection and changeover, including the point of greatest demand. It had not failed. It had consumed more reserve than the earlier assessment had allowed.
 
-Collins set the report between Sarah and David. The receiving service could accept the pregnancy and support its present load, but could not promise the same margin if the membrane changed again during the journey. The route was assessed, not routine. The chamber could continue for the moment; Saye's temporary authorization had roughly thirty-two hours left, and no new basis for extending it had been offered.
+At 7:10 that morning, Collins set the report between Sarah and David. The receiving service could accept the pregnancy and support its present load, but could not promise the same margin if the membrane changed again during the journey. The route was assessed, not routine. The chamber could continue for the moment; Saye's temporary authorization had roughly thirty-two hours left, and no new basis for extending it had been offered.
 
 The independent team had begun before Sarah and David arrived. It had received coded samples and the protocol without being told the first result. Three matched preparations from the pregnancy-derived material had been compared: one under the active growth-control profile, one under inactive vehicle, and one with the same response pathway interrupted by a different, reversible method at a lower level. The team measured oxygen at the tissue, active exchange surface, and recovery over time. Reference material ran alongside them.
 
