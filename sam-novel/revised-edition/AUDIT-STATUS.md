@@ -676,3 +676,8 @@ Removed the final interpretive sentence after Sarah moves the chair and David ta
 ## 2026-12-30 — Section Six test-sequence compression
 
 Compressed repeated explanatory transitions in the bounded monitor inquiry. Verified that the edit preserves the different monitor identity, front-socket scope, sampling interval, original-download Startup state, clock/battery chronology, both controlled clock comparisons, Betty's distinct recollection and signed account, and the dispatch/visits recipient distinction. No causal claim about the household reading was added; the bench sheet, monitor log, collection record, and Betty's statement remain separate. This is a local prose pass only. The integrated Sections 3–8 structure, remaining chronology/character-knowledge reconciliation, character and institutional work, mechanism validation, and independent 21-section read remain open. Rowan's review remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-30 — Section Five transition de-duplication
+
+Removed a repeated card-presence beat across the Section Four/Five boundary; Section Five now begins with Betty's separate cloth-bag/key action. This is a local transition cleanup only. Betty's card continuity, visit evidence, Sarah's live appeal, the inspector's paused collection, and all source distinctions remain unchanged. It closes no structural or claim-validation gate. The integrated Sections 3–8 braid, chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
