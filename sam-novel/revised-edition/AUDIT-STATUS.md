@@ -644,3 +644,8 @@ Removed a duplicated confirmation at the end of Section Nineteen. The receiving 
 ## 2026-12-29 — Section Eighteen operational handover clarification
 
 Clarified that the manual-route sheet assigns operational read/compare/act responsibilities and records a briefing; it does not repeat or replace the parents' already-signed transfer consent. This removes an apparent second-consent/signature event after Section Seventeen has already recorded the parents' transfer decision. No clinical threshold, route, authorization, or parent decision changed. This is a local continuity and consent-document distinction only; the full §§15–20 repetition/chronology pass, integrated character and institutional review, and independent 21-section read remain open. Rowan's book-level critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-29 — Section Sixteen authorization-clock anchor
+
+Added the 7:10 a.m. anchor to the Section Sixteen report meeting. This makes the roughly thirty-two hours remaining there, the next morning's 7:10 a.m. reading in Section Seventeen (roughly eight hours remaining), the 12:10 p.m. three-hour point, and the 35-minute transfer/2:25 remaining in Section Eighteen one explicit elapsed-time chain. No authorization duration, clinical event, decision, or route changed. This is a bounded chronology clarification; the full Sections 15–20 and 21-section integrated chronology/character-knowledge reads remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
