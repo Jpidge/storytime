@@ -56,11 +56,7 @@ The Authority’s response arrived before the evening review. Saye had not accep
 
 Saye asked whether Sarah intended to make the material public later.
 
-“Not while the child is being treated,” Sarah said. “The people responsible for her care have what they need. I will decide separately what, if anything, belongs in a public research record.”
-
-“You cannot control what readers infer.”
-
-“I know. That is why it will be a separate decision.”
+“I have not decided,” Sarah said.
 
 The review ended without restoration or agreement. The team had not won the network, and the Authority had not taken control of the hospital’s care. No public filing had been made.
 
