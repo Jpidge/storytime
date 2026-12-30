@@ -617,3 +617,7 @@ Reduced a repeated exchange about whether Sarah would later publish research mat
 ## 2026-12-30 — Section Eight closing-coda compression
 
 Removed the final interpretive sentence after Sarah moves the chair and David takes the adjacent seat. The scene now ends on their physical placement rather than a narrator’s explanation of the agreement. No access boundary, financial commitment, character decision, or outcome changed. The integrated Sections 3–8 braid and remaining whole-book critique gates remain open.
+
+## 2026-12-30 — Section Six test-sequence compression
+
+Compressed repeated explanations across the monitor, timer, battery, and clock tests while retaining the separate device identities, the front-socket measurement boundary, the one-minute sampling limit, the Startup flag's lack of cause, both controlled battery comparisons, Betty's independent recollection, and her own statement/recipient distinction. The revision does not infer what happened at the household socket or merge the bench observations with the saved log. The broader Sections 3–8 integration and whole-book gates remain open.
