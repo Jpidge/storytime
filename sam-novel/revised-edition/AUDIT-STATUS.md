@@ -658,3 +658,8 @@ Aligned Section Twelve with the Section Ten and locked mechanism v2 account of m
 ## 2026-12-30 — Section Nineteen receiving-care compression
 
 Compressed repeated restatement of the local-care boundary, handover responsibility, and clinical-versus-public disclosure distinction in Section Nineteen. The revision keeps the first measured changeover correction, local acceptance and continuing Authority restriction, Sarah's limited clinical disclosure, her deferral of public release, David's separate authorship/decision, and the later rise that leads into Section Twenty. It removes explanatory restatement after the scene has established the distinction. No clinical threshold, consent scope, public filing, or mechanism changed. This is a local prose/repetition pass only; the integrated §§3–8 structural pass, remaining middle/late repetition, character agency and relationship arcs, institutional friction, full chronology/knowledge reconciliation, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-30 — Section Nineteen public-release dialogue compression
+
+Removed a repeated exchange that restated Sarah's already-established decision to defer public research release during acute care. The later Authority review now records only that she has not decided whether to publish; it does not change her consent, the clinical record, the Authority restriction, or the status of any filing. The integrated manuscript and remaining book-level gates remain open; PR #168 is not ready for handoff or merge.
