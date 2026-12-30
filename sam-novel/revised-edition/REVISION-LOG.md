@@ -625,3 +625,8 @@ Removed the final interpretive sentence after Sarah moves the chair and David ta
 ## 2026-12-30 — Section Six test-sequence compression
 
 Compressed repeated explanations across the monitor, timer, battery, and clock tests while retaining the separate device identities, the front-socket measurement boundary, the one-minute sampling limit, the Startup flag's lack of cause, both controlled battery comparisons, Betty's independent recollection, and her own statement/recipient distinction. The revision does not infer what happened at the household socket or merge the bench observations with the saved log. The broader Sections 3–8 integration and whole-book gates remain open.
+
+
+## 2026-12-30 — Section Five transition de-duplication
+
+Removed the repeated mention of Betty's card at the Section Four/Five boundary. Section Four already ends with her keeping it under her arm; Section Five now opens on the distinct cloth-bag/key action, preserving the continuity beat without replaying the card's presence. No evidence, access outcome, character choice, or chronology changed. The integrated Sections 3–8 braid and whole-book gates remain open.
