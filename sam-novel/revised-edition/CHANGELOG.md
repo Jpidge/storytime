@@ -556,3 +556,7 @@ Clarified the distinction between the operational handover briefing and the pare
 ## 2026-12-29 — Section Sixteen authorization-clock anchor
 
 Added the 7:10 a.m. anchor to the Section Sixteen report meeting. This makes the roughly thirty-two hours remaining there, the next morning's 7:10 a.m. reading in Section Seventeen (roughly eight hours remaining), the 12:10 p.m. three-hour point, and the 35-minute transfer/2:25 remaining in Section Eighteen one explicit elapsed-time chain. No authorization duration, clinical event, decision, or route changed. This is a bounded chronology clarification; the full Sections 15–20 and 21-section integrated chronology/character-knowledge reads remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2026-12-30 — Section Twelve maternal-substrate provenance alignment
+
+Aligned Section Twelve’s maternal-substrate description with Section Ten and locked mechanism v2. Sarah’s own otherwise viable maternal genome is the substrate; reference sequences are used for checking/preparation, not as donor ancestry; synthesized regulatory variants are incorporated into that genome. No shared-specification or story-outcome change.
