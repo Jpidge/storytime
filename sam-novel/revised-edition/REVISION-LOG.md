@@ -607,3 +607,8 @@ Revised the Section Twelve provenance paragraph to match Section Ten and locked 
 ## 2026-12-30 — Section Nineteen receiving-care compression
 
 Compressed repeated explanation after the clinical handoff and confidential/public disclosure distinction were established. Preserved Sarah's limited clinical disclosure, her decision not to authorize public release during acute care, David's separate decision over his analysis, the continuing Authority restriction, and the rising-demand escalation into Section Twenty. No consent scope, clinical threshold, or mechanism changed. This is one local prose pass; the integrated manuscript remains under revision.
+
+
+## 2026-12-30 — Section Nineteen public-release dialogue compression
+
+Reduced a repeated exchange about whether Sarah would later publish research material. Her earlier scene already establishes that public release is optional, separately scoped, and not authorized during acute care; the later exchange now preserves her undecided position without restating the disclosure terms or the reader-inference warning. The Authority review remains unresolved, and no public filing is implied. Clinical disclosure, David's separate authorship decision, and the child's separate clinical record remain intact. This is a local prose compression only; the integrated manuscript and remaining structural, character, institutional, mechanism, and independent whole-book gates remain open.
