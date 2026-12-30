@@ -571,3 +571,8 @@ Compressed repeated care-boundary and disclosure explanations while preserving t
 ## 2026-12-30 — Section Six test-sequence compression
 
 Tightened repeated explanations in the monitor and timer tests while preserving measurement scope, clock/battery chronology, the distinction between bench observations and saved readings, and Betty's independently submitted account. No source claim, causal conclusion, or story outcome changed. The full-book revision remains in progress.
+
+
+## 2026-12-30 — Section Five transition de-duplication
+
+Removed the repeated mention of Betty's card at the Section Four/Five boundary; Section Five now opens on the distinct cloth-bag/key action. No story outcome or evidence changed. The integrated full-book revision remains in progress.
