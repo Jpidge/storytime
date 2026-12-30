@@ -565,3 +565,5 @@ Aligned Section Twelve’s maternal-substrate description with Section Ten and l
 ## 2026-12-30 — Section Nineteen receiving-care compression
 
 Compressed repeated care-boundary and disclosure explanations while preserving the local clinical handoff, limited confidential disclosure, separate deferred public decision, and rising-demand escalation into Section Twenty. No clinical or consent decision changed. Whole-book revision remains in progress.
+
+- 2026-12-30: Removed the final interpretive coda in Section Eight; the scene now ends on the characters’ actions. No decision or outcome changed. The integrated book revision remains in progress.
