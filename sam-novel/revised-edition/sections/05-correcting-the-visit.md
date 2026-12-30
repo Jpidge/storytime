@@ -1,6 +1,6 @@
 # Section Five — Correcting the Visit
 
-Betty came round with her card and keys, carrying the little cloth bag Anne had made. After they adjusted its string, she could find the small back-door key by touch.
+Betty came round carrying the little cloth bag Anne had made. After they adjusted its string, she could find the small back-door key by touch.
 
 Helen had a new service reference but did not know what it replaced. Sarah asked her to keep the original visit number in the subject and put the new one in the question; the test, delivery, and site needed separate entries. The screen behind the question said Pier Six. Ruth at the help desk could identify the screen and read its number, but not say where the visit was booked. Helen checked the original appointment: Betty's road, side entrance.
 
