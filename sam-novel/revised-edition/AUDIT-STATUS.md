@@ -663,3 +663,8 @@ Compressed repeated restatement of the local-care boundary, handover responsibil
 ## 2026-12-30 — Section Nineteen public-release dialogue compression
 
 Removed a repeated exchange that restated Sarah's already-established decision to defer public research release during acute care. The later Authority review now records only that she has not decided whether to publish; it does not change her consent, the clinical record, the Authority restriction, or the status of any filing. The integrated manuscript and remaining book-level gates remain open; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-30 — Section Eight closing-coda compression
+
+Removed the final interpretive sentence after Sarah moves the chair and David takes the adjacent seat. Their actions now carry the distinction between companionship and taking responsibility for Sarah’s decision or the inspector’s future, rather than restating it. The inspector’s access boundary, Sarah’s one-month commitment and its cost, and the final Betty scene remain unchanged. This is one local prose compression only; the integrated Sections 3–8 braid, remaining character/relationship and institutional work, chronology reconciliation, and independent 21-section read remain open. Rowan’s critique remains active; PR #168 is not ready for handoff or merge.
