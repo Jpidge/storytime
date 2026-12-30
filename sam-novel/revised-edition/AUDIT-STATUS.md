@@ -1,3 +1,7 @@
+## 2026-12-30 — Section Six test-sequence compression
+
+Recorded the bounded prose compression committed in Section Six. Repeated explanation around the monitor/timer tests was tightened while preserving the model distinction, test setup, clock/battery chronology, bench-observation versus saved-reading boundary, and Betty's independently authored account. This is a local prose revision, not a new evidentiary finding or causal explanation; the existing source-provenance dispositions remain controlling. It closes no additional claim-validation or whole-book gate. The integrated Sections 3–8 structure, chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
 ## 2026-12-28 — Section Four closing-coda compression
 
 Removed a redundant concluding explanation after the old-reader and replacement-reader outcomes had already been shown. The concrete ending remains Betty keeping her card. No access outcome or source claim changed. This closes one local repetition point only; the integrated Sections 3–8 structure, chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
