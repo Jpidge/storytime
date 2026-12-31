@@ -589,3 +589,7 @@ Removed the repeated mention of Betty's card at the Section Four/Five boundary; 
 ## 2026-12-31 — Section Five card/key continuity
 
 Clarified that Betty's gate card travels with her in the cloth bag introduced at the Section Four/Five transition, while the back-door key remains separately findable by touch. This resolves the review's noted shift from card to keys without replaying the card-presence beat or changing any access, evidence, or visit outcome. The integrated Sections 3–8 braid and all remaining whole-book gates remain open; PR #168 is not ready for handoff or merge.
+
+## 2026-12-31 — Section Six parallel-stakes continuity
+
+Restored a brief reminder that Sarah’s appeal remains pending and the inspector’s collection remains separately paused as the monitor inquiry opens. This keeps the administrative middle connected to the live stakes established in Section Three without merging authorities or changing an outcome. The integrated Sections 3–8 braid and whole-book revision remain in progress.
