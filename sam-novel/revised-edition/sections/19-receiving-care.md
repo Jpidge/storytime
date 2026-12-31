@@ -1,6 +1,6 @@
 # Section 19 — Receiving Care
 
-The receiving service accepted the handover under the measured limits and contingencies. The clinician checked the original transport measurements against the crew's manual record before signing. The temporary transfer authorization was spent on that handoff; the containment notice remained in force for Authority-connected systems. Sarah read the signature line, which named her as the child's mother and as a person whose consent was required in her own right—not as a device, research source, or proxy. She and David signed the care plan.
+The first scheduled care-plan review began with the crew's manual record beside the receiving service's local trace. The clinician checked the original transport measurements before asking Sarah and David to sign the care plan. Sarah read the signature line, which named her as the child's mother and as a person whose consent was required in her own right—not as a device, research source, or proxy. The temporary transfer authorization had been spent on the completed handoff; the containment notice remained in force for Authority-connected systems.
 
 At the first scheduled local changeover reading, before the transport supply was replaced by the service's own schedule, the local measurement stopped the changeover. A second reading agreed. The transport monitor showed the demand; the supply schedule had not advanced with it.
 
