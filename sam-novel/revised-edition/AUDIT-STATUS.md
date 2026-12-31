@@ -703,3 +703,6 @@ Added one source-supported status clause at the opening of Section Six: the insp
 
 Clarified the positive mechanism in the conception scene: the translator integrates the accumulated effect of reciprocal adaptation during coupling, rather than reading words, retaining movements, or sampling a static state. The added sentence makes the closed-loop history legible while staying within locked mechanism v2. No new channel, sequence-writing capability, memory transfer, or causal promise was added. This is a local reader-facing clarification; the wider character, institutional, structural, chronology, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
 
+## 2026-12-31 — Section Five service-sequence compression
+
+A local prose compression reduced repeated service-record narration while retaining the separate references and dates, wrong-address sequence, connected-unit instruction, Betty's direct correction, and Jo's collection record. No claim-validation or chronology gate is closed by this edit. The integrated Sections 3–8 braid, complete chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
