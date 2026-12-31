@@ -698,3 +698,8 @@ Clarified that Betty's gate card travels with her in the cloth bag introduced at
 ## 2026-12-31 — Section Six appeal-thread continuity
 
 Added one source-supported status clause at the opening of Section Six: the inspector’s collection remains paused under its separate reference and Sarah’s appeal remains pending while the monitor inquiry proceeds. This keeps the two stakes visible across the administrative middle without merging their authorities or implying an appeal outcome. No event, evidence, access decision, or chronology changed. The integrated Sections 3–8 braid and all remaining whole-book gates remain open; PR #168 is not ready for handoff or merge.
+
+## 2026-12-31 — Section Twelve reciprocal-coupling explanation
+
+Clarified the positive mechanism in the conception scene: the translator integrates the accumulated effect of reciprocal adaptation during coupling, rather than reading words, retaining movements, or sampling a static state. The added sentence makes the closed-loop history legible while staying within locked mechanism v2. No new channel, sequence-writing capability, memory transfer, or causal promise was added. This is a local reader-facing clarification; the wider character, institutional, structural, chronology, and independent whole-book gates remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
