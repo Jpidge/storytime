@@ -1,3 +1,7 @@
+## 2026-12-30 — Section Four explanatory-summary trim
+
+Removed one abstract summary of the visit/reference/site mismatch after the scene had already shown it. The distinct identifiers and unresolved site question remain in the records and subsequent lookup. No evidence or outcome changed; the integrated middle-section and whole-book revision remain in progress.
+
 ## 2026-12-29 — Section Seven, Ten and Sixteen bounded corrections
 
 Recorded the Section Seven date anchor, the Section Sixteen 7:10 a.m. authorization-clock anchor, and the Section Ten embodied fitting and positive reciprocal-coupling explanation. The changes clarify chronology and make already-established mechanism and consent boundaries legible without changing the locked specification, the clinical decisions, or the story's causal claims. The integrated structural and whole-book revision remains in progress.
