@@ -26,7 +26,7 @@ The job named Pier Six. The gatehouse book named South Gate. The number was vali
 
 The installer read the revised note aloud, keeping both site names visible and the location unresolved. Bill would not sign a statement that recorded his presence without saying where he had been. Sarah wrote down the job number; the installer could not confirm whether it would survive a site-name correction. Betty asked for a return visit after she had been out to the water. She chose half past two, allowing for the longer route if the water was up, and Bill entered the request in the gatehouse book.
 
-The visit reference, equipment number, and site identifier had been treated as interchangeable. Sarah called Helen at Hale Marine Services. Helen could see the contractor’s account, not the physical visit; she requested the complete visit sheet and kept the original visit, test, and proposed replacement under separate references.
+Sarah called Helen at Hale Marine Services. Helen could see the contractor’s account, not the physical visit; she requested the complete visit sheet and kept the original visit, test, and proposed replacement under separate references.
 
 The job changed to complete although Betty’s card had not released the latch and the site question remained open. The signature field held a dash; an attachment existed, but its contents were unavailable. Bill placed his account beside Sarah’s photograph: his book said two, the image showed a later moment, and neither recorded his words. He joined Pier Six and South Gate with a question mark. The visit sheet still asked him to certify a signature he had not made, so release remained blocked.
 
