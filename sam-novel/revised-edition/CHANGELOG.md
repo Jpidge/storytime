@@ -584,3 +584,8 @@ Tightened repeated explanations in the monitor and timer tests while preserving 
 ## 2026-12-30 — Section Five transition de-duplication
 
 Removed the repeated mention of Betty's card at the Section Four/Five boundary; Section Five now opens on the distinct cloth-bag/key action. No story outcome or evidence changed. The integrated full-book revision remains in progress.
+
+
+## 2026-12-31 — Section Five card/key continuity
+
+Clarified that Betty's gate card travels with her in the cloth bag introduced at the Section Four/Five transition, while the back-door key remains separately findable by touch. This resolves the review's noted shift from card to keys without replaying the card-presence beat or changing any access, evidence, or visit outcome. The integrated Sections 3–8 braid and all remaining whole-book gates remain open; PR #168 is not ready for handoff or merge.
