@@ -647,3 +647,8 @@ Clarified that Betty's gate card travels with her in the cloth bag introduced at
 ## 2026-12-31 — Carry the live appeal through Section Six
 
 Added a concise continuity stitch at the opening of Section Six to keep Sarah’s unresolved appeal and the inspector’s separately paused collection visible as the monitor inquiry begins. The two matters remain distinct from Betty’s equipment evidence and from one another; no new event or decision was introduced. This is a bounded structural continuity adjustment, not completion of the integrated Sections 3–8 pass or any whole-book gate.
+
+## 2026-12-31 — Section Twelve reciprocal-coupling explanation
+
+Made the coupling mechanism more concrete in the conception scene. The translator integrates the accumulated effect of reciprocal adaptation: each participant changes in response to the other, changing the conditions of the next response. It does not read dialogue, retain movements, or sample a static state. This follows locked mechanism v2 and adds no memory or content channel. The broader whole-book revision remains in progress.
+
