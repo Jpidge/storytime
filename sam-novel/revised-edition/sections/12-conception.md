@@ -32,7 +32,7 @@ This time he did. They undressed without making the fitting the centre of every 
 
 They made love without treating the fitting as an instruction sheet. Sarah asked him to slow down, then changed her mind; David followed the change rather than waiting for a signal that would settle every next movement. She drew him back when he stopped to check her face. Their bodies did not perform a protocol. They made a series of choices, some spoken and some answered by movement, and each changed what the other did next.
 
-The translator could use the accumulated change in that coupling. It could not recover the joke about the curtain or the words Sarah spoke against his neck. No saved state of her, however complete, could supply the responses they had just made possible in one another.
+The translator did not read their words or retain the sequence of movements. Its tissue integrated the accumulated effect of reciprocal adaptation: Sarah changed in response to David, David changed in response to Sarah, and each change altered what the next response could be. The output was sampled from that lived trajectory, not from a still state or a record of acts. It could not recover the joke about the curtain or the words Sarah spoke against his neck. No saved state of her, however complete, could supply the responses they had just made possible in one another.
 
 Afterward she stayed beside him until they wanted the nurse to return.
 
