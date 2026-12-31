@@ -593,3 +593,8 @@ Clarified that Betty's gate card travels with her in the cloth bag introduced at
 ## 2026-12-31 — Section Six parallel-stakes continuity
 
 Restored a brief reminder that Sarah’s appeal remains pending and the inspector’s collection remains separately paused as the monitor inquiry opens. This keeps the administrative middle connected to the live stakes established in Section Three without merging authorities or changing an outcome. The integrated Sections 3–8 braid and whole-book revision remain in progress.
+
+## 2026-12-31 — Section Twelve reciprocal-coupling explanation
+
+Clarified the positive mechanism in the conception scene as an accumulated closed-loop history of mutual adaptation, not a stored state or replayable record. The change follows locked mechanism v2 and does not alter the mechanism, consent, or story outcome. Independent whole-book gates remain open.
+
