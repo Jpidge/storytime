@@ -689,3 +689,8 @@ Compressed repeated explanatory transitions in the bounded monitor inquiry. Veri
 ## 2026-12-30 — Section Five transition de-duplication
 
 Removed a repeated card-presence beat across the Section Four/Five boundary; Section Five now begins with Betty's separate cloth-bag/key action. This is a local transition cleanup only. Betty's card continuity, visit evidence, Sarah's live appeal, the inspector's paused collection, and all source distinctions remain unchanged. It closes no structural or claim-validation gate. The integrated Sections 3–8 braid, chronology/character-knowledge reconciliation, character/agency, institutional, mechanism, and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2026-12-31 — Section Five card/key continuity
+
+Clarified that Betty's gate card travels with her in the cloth bag introduced at the Section Four/Five transition, while the back-door key remains separately findable by touch. This resolves the review's noted shift from card to keys without replaying the card-presence beat or changing any access, evidence, or visit outcome. The integrated Sections 3–8 braid and all remaining whole-book gates remain open; PR #168 is not ready for handoff or merge.
