@@ -652,3 +652,6 @@ Added a concise continuity stitch at the opening of Section Six to keep Sarah’
 
 Made the coupling mechanism more concrete in the conception scene. The translator integrates the accumulated effect of reciprocal adaptation: each participant changes in response to the other, changing the conditions of the next response. It does not read dialogue, retain movements, or sample a static state. This follows locked mechanism v2 and adds no memory or content channel. The broader whole-book revision remains in progress.
 
+## 2026-12-31 — Section Five service-sequence compression
+
+Compressed repeated dispatch and depot narration while preserving the distinct visit, collection, and equipment references; the incorrect address and its correction; the connected-unit instruction; Betty's direct call and request; and the later two-item collection and zero-at-disconnection observation. This is a prose pass only. No evidence, causal conclusion, access outcome, or chronology changed. The integrated Sections 3–8 braid and independent whole-book gates remain open; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
