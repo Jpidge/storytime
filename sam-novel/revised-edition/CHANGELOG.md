@@ -598,3 +598,6 @@ Restored a brief reminder that Sarah’s appeal remains pending and the inspecto
 
 Clarified the positive mechanism in the conception scene as an accumulated closed-loop history of mutual adaptation, not a stored state or replayable record. The change follows locked mechanism v2 and does not alter the mechanism, consent, or story outcome. Independent whole-book gates remain open.
 
+## 2026-12-31 — Section Five service-sequence compression
+
+Tightened repeated dispatch/depot explanation while retaining the source distinctions, corrected address, connected-unit handling, Betty's intervention, and collection record. No evidence or story outcome changed. Integrated structure and whole-book review remain in progress.
