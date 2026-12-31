@@ -32,7 +32,7 @@ David read the care plan and asked what choices remained and what each intervent
 
 “Then keep the care plan as written,” he said.
 
-At the receiving service, the team connected the unit to local supply and copied the full trace into the clinical record. The clinician checked the original measurements against the transport team's manual log before accepting the handover. The child remained supported; the margin was narrow, and the local system had less reserve than the chamber.
+The team connected the unit to local supply and copied the full trace into the clinical record. The clinician compared it with the transport team's manual log. The child remained supported; the margin was narrow, and the local system had less reserve than the chamber.
 
 *
 
