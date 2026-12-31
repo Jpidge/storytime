@@ -1,10 +1,8 @@
 # Section Five — Correcting the Visit
 
-The little cloth bag Anne had repaired was now hanging from Betty's wrist. Her gate card lay flat against the inside seam; she could find the small back-door key by touch.
+The little cloth bag Anne had repaired hung from Betty's wrist, her gate card flat against its inside seam and the small back-door key easy to find by touch.
 
-Helen had a new service reference but did not know what it replaced. Sarah asked her to keep the original visit number in the subject and put the new one in the question. The screen said Pier Six; the original appointment said Betty's road, side entrance. Ruth at the help desk could identify the screen, not the place.
-
-There was no side entrance from the road. The passage and back door belonged to the neighbouring property. Betty wanted the visitor at the front door, to ring once and wait. Helen entered the instruction and dispatch read it back. Anne wrote the time on the envelope. The bell sounded inside. Betty opened the door with the small key still in her hand. A working bell did not correct the address.
+Helen had a new service reference but could not tell what it replaced. The screen said Pier Six; the original appointment said Betty's road, side entrance. Ruth at the help desk could identify the screen, not the place. There was no side entrance from the road: the passage and back door belonged to the neighbouring property. Betty wanted the visitor at the front door, to ring once and wait. Helen entered the instruction and dispatch read it back. Anne wrote the time on the envelope. The bell sounded inside, and Betty opened the door with the small key still in her hand. A working bell did not correct the address.
 
 The man who arrived rang once, then knocked before Betty could reach the door. His sheet named the front door but carried the original reference. It had been printed at 8:12, after dispatch read back the correction; the replacement number was absent. Before signing, Betty asked what it would say he had done. He wrote the test and what he had left in place on the back and gave her a copy. It named no date for removing the test unit. He said somebody would ring.
 
