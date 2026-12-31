@@ -1,8 +1,3 @@
-## 2026-12-31 — Section Nineteen receiving-handoff sequence
+## 2026-12-31 — Section Five opening service-routing compression
 
-Reordered the receiving-service acceptance so responsibility transfers once, before the first local changeover reading. Removed the later repeated acceptance language while retaining the manual trace comparison and the distinct clinical/public-record decisions. This is a local sequence and repetition correction; it does not resolve the broader Sections 15–20 timeline, institutional, agency, or independent whole-book gates. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
-
-
-## 2026-12-31 — Section Nineteen opening handoff de-duplication
-
-Replaced the repeated statement that the receiving service accepted the handover with the first scheduled care-plan review. The section now begins after the responsibility transfer already completed at the end of Section Eighteen; the parents' signatures remain attached to the care plan, not a second transfer. The first local changeover follows under that plan. This closes the specific arrival/handoff replay point; the broader Sections 15–20 spatial and timeline pass remains open.
+Compressed the opening service-routing setup by combining the address mismatch, entrance instruction, and failed arrival into a tighter sequence. Retained the distinction between a working bell and a corrected address, the visitor's breach of the ring-once instruction, and the original/replacement reference discrepancy. No evidence, date, equipment state, or inference changed. This is a local prose pass only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
