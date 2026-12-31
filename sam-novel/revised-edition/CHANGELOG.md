@@ -1,3 +1,7 @@
+## 2026-12-29 — Section Seven, Ten and Sixteen bounded corrections
+
+Recorded the Section Seven date anchor, the Section Sixteen 7:10 a.m. authorization-clock anchor, and the Section Ten embodied fitting and positive reciprocal-coupling explanation. The changes clarify chronology and make already-established mechanism and consent boundaries legible without changing the locked specification, the clinical decisions, or the story's causal claims. The integrated structural and whole-book revision remains in progress.
+
 ## 2026-12-28 — Section Four closing-coda compression
 
 Removed a final explanatory sentence repeating the gate-test result already established in the scene. The section now ends on Betty's retained card and action. No source fact, access outcome, or chronology changed; the integrated middle-section and whole-book revision remain in progress.
