@@ -1,3 +1,7 @@
+## 2026-12-31 — Rowan critique disposition checkpoint
+
+Recorded the current response to Rowan's 2026-12-22 book-level review in `checkpoints/2026-12-31-rowan-critique-disposition.md`. The checkpoint distinguishes issues materially addressed in the current sections from work that remains partial or open. It does not declare the critique satisfied: the integrated Sections 3–8 braid, whole-book repetition/prose pass, independent chronology and knowledge read, and final 21-section read remain outstanding. No serial, Rowan manuscript, or shared-spec file was changed.
+
 ## 2026-12-31 — Section Four site-visit compression
 
 Compressed the gatehouse visit into a tighter sequence while preserving Betty's concrete access and record stakes, the bent card, reed marker, chosen return time, observed reader behavior, unresolved site identity, blocked sign-off, separate references, and the later kit discrepancy. No test result, timestamp, record status, or inference was changed. This is a bounded prose pass, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
