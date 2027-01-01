@@ -52,3 +52,8 @@ Removed the sentence that restated the old-battery/replacement result immediatel
 ## 2027-01-01 — Corrected Sections 6–7 structural plan against source ledger
 
 Withdrew the proposed Sarah/inspector cross-cut in Sections 6–7 after checking the source chapters: serial Chapters 43–60 contain no concurrent event to support it. The next pass will compress the Betty evidence sequence without inventing a beat or advancing the Section 8 resolution. No manuscript or shared specification change.
+
+
+## 2027-01-01 — Section Six evidence-limit compression
+
+Removed a repeated summary of what the depot note and failed battery test could establish; the subsequent controlled comparison states the narrower evidentiary limits. No event, date, measurement, or inference changed.
