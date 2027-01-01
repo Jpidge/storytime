@@ -59,3 +59,8 @@ Rechecked the detailed source-to-revision ledger for serial Chapters 43–60 aga
 ## 2027-01-01 — Section Six evidence-limit compression
 
 Removed the sentence repeating that the depot note and failed battery test did not establish Wednesday's event. The later controlled comparison states the more precise limits, including the unknown interruption and unobserved socket draw between samples. No evidence, date, measurement, or inference changed. The larger Sections 6–7 compression remains unfinished; Rowan's critique remains active.
+
+
+## 2027-01-01 — Section Seven timestamp-provenance compression
+
+In Section Seven, combined the repeated-use fact and the timestamp's limits into one sentence while retaining the three distinct unknowns: location, who was present, and what was connected. No source fact, reading, date, or inference changed. This is a local compression, not completion of the larger Sections 6–7 run or the whole-book pass. Rowan's critique remains active; no handoff or merge is claimed.
