@@ -1,3 +1,7 @@
+## 2027-01-01 — Section Eighteen/ Nineteen arrival transition
+
+Removed the repeated handoff/arrival statement at the end of Section 18. Section 18 now ends with the unresolved request for research material; Section 19 carries the receiving service's first care-plan review and responsibility. This addresses Rowan's specific duplicate-arrival staging note without changing the transport duration, clinical handoff, measurements, or disclosure decision. The full Sections 15–20 spatial and chronology read remains open; Rowan's review is not satisfied and PR #168 is not ready for handoff or merge.
+
 ## 2026-12-31 — Rowan critique disposition checkpoint
 
 Recorded the current response to Rowan's 2026-12-22 book-level review in `checkpoints/2026-12-31-rowan-critique-disposition.md`. The checkpoint distinguishes issues materially addressed in the current sections from work that remains partial or open. It does not declare the critique satisfied: the integrated Sections 3–8 braid, whole-book repetition/prose pass, independent chronology and knowledge read, and final 21-section read remain outstanding. No serial, Rowan manuscript, or shared-spec file was changed.
