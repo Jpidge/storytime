@@ -42,3 +42,8 @@ Clarified Sarah's present-tense choice in the first domestic intimacy passage, r
 ## 2027-01-01 — Section Five bag continuity
 
 Made the existing transition from the repaired bag's test to Betty carrying her card and key explicit. No scene or underlying event changed.
+
+
+## 2027-01-01 — Section Six clock-test summary compression
+
+Removed the sentence that restated the old-battery/replacement result immediately after the controlled test had already shown both clock readings. The test sequence, one-minute offset, replacement result, source attribution, and explicit limits on what the test establishes remain in the preceding account. This is a local repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
