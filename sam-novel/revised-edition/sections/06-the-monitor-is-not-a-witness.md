@@ -20,7 +20,7 @@ The monitor took its time from the depot’s bench computer at download and reli
 
 Betty asked for a test separating the monitor’s clock from the bench clock. At the depot on Monday the thirtieth, Mo and the fitter synchronized them at 9:10. With the old battery still installed, Mo disconnected the monitor from power, left the computer lead on the bench, and powered it again after one minute. The bench clock showed 9:11; the monitor still showed 9:10. They synchronized both clocks again at 9:20, installed the new battery, and repeated the disconnection. After one minute, both showed 9:21. The signed sheet recorded plate 4173, both sets of times, and the fitter’s initials.
 
-The old battery lost a minute; the replacement did not. The controlled test identified neither Wednesday’s interruption nor what the socket drew between samples. Mo preserved the original readings attachment with Thursday’s download. Betty wanted her first copy unchanged, so she could show where six fourteen came from.
+The controlled test identified neither Wednesday’s interruption nor what the socket drew between samples. Mo preserved the original readings attachment with Thursday’s download. Betty wanted her first copy unchanged, so she could show where six fourteen came from.
 
 Sarah turned over the page where she had written her questions. The back was blank.
 
