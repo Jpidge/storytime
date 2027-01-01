@@ -20,3 +20,7 @@ Compressed the opening service-routing setup by combining the address mismatch, 
 ## 2026-12-31 — Sections Nineteen–Twenty authorization terminology
 
 Aligned the receiving-care and delivery sections with the actual Section Fifteen decision: the forty-eight-hour temporary authorization concerned continued operation of the chamber for stabilization and transfer planning, not the receiving service's local treatment. The two later references now distinguish that chamber authorization from the continuing Authority containment notice. No clinical threshold, transfer decision, or containment scope changed. This closes a terminology ambiguity only; the integrated Sections 15–20 timeline and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2027-01-01 — Section Eight correction-routing compression
+
+Tightened the opening correction-routing sequence while preserving the monitor's exact test readings, the distinction between fitter's paper and saved log, the limits of the test, the separate equipment and visit references, Betty's signed account, and the allocator's acknowledgement. No event, date, measurement, record status, or inference changed. This is a bounded local pass; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
