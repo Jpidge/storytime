@@ -55,3 +55,8 @@ Removed the sentence that restated the old-battery/replacement result immediatel
 ## 2027-01-01 — Section Seven monitor-test explanation compression
 
 Removed a repeated explanation of what the earlier clock test could not establish. The scene now moves from Bill's refusal to infer the household draw from a bench test directly to Betty's request for a bounded empty-socket follow-up. The test conditions, timed observations, saved-log distinction, and limits on inference remain explicit in the test that follows. This is a local repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Section Seven timestamp-provenance compression
+
+Compressed the repeated explanation of what the monitor timestamps cannot identify into one sentence. It still distinguishes the monitor's repeated use from any claim about location, who was present, or what was connected. No reading, date, source, or inference changed. This is a local repetition cut within the Sections 6–7 evidence run; the broader integrated compression and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
