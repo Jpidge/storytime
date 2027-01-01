@@ -1,3 +1,6 @@
 ## 2026-12-31 — Section Five opening service-routing compression
 
 Compressed the opening service-routing setup by combining the address mismatch, entrance instruction, and failed arrival into a tighter sequence. Retained the distinction between a working bell and a corrected address, the visitor's breach of the ring-once instruction, and the original/replacement reference discrepancy. No evidence, date, equipment state, or inference changed. This is a local prose pass only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+## 2026-12-31 — Sections Nineteen–Twenty authorization terminology
+
+Aligned the receiving-care and delivery sections with the actual Section Fifteen decision: the forty-eight-hour temporary authorization concerned continued operation of the chamber for stabilization and transfer planning, not the receiving service's local treatment. The two later references now distinguish that chamber authorization from the continuing Authority containment notice. No clinical threshold, transfer decision, or containment scope changed. This closes a terminology ambiguity only; the integrated Sections 15–20 timeline and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
