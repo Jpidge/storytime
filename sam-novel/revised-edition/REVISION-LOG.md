@@ -1,3 +1,7 @@
+## 2027-01-01 — Section Six monitor chronology compression
+
+Tightened two repeated explanations in the monitor investigation: the battery/clock provenance and the conclusion from the controlled clock test. The dates, readings, sampling limits, source distinctions, and Betty's request to preserve her original copy are unchanged. This is a local prose pass only; the integrated Sections 3–8 braid and independent whole-book read remain open.
+
 ## 2027-01-01 — Section Eighteen/ Nineteen arrival transition
 
 Removed the repeated handoff/arrival statement at the end of Section 18. Section 18 now ends with the unresolved request for research material; Section 19 carries the receiving service's first care-plan review and responsibility. This addresses Rowan's specific duplicate-arrival staging note without changing the transport duration, clinical handoff, measurements, or disclosure decision. The full Sections 15–20 spatial and chronology read remains open; Rowan's review is not satisfied and PR #168 is not ready for handoff or merge.
