@@ -1,3 +1,7 @@
+## 2026-12-31 — Rowan critique disposition checkpoint
+
+Recorded the current response to Rowan's 2026-12-22 book-level review in `checkpoints/2026-12-31-rowan-critique-disposition.md`. The checkpoint distinguishes issues materially addressed in the current sections from work that remains partial or open. It does not declare the critique satisfied: the integrated Sections 3–8 braid, whole-book repetition/prose pass, independent chronology and knowledge read, and final 21-section read remain outstanding. No serial, Rowan manuscript, or shared-spec file was changed.
+
 ## 2026-12-31 — Section Four site-visit compression
 
 Compressed the gatehouse visit into a tighter sequence while preserving Betty's concrete access and record stakes, the bent card, reed marker, chosen return time, observed reader behavior, unresolved site identity, blocked sign-off, separate references, and the later kit discrepancy. No test result, timestamp, record status, or inference was changed. This is a bounded prose pass, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
@@ -13,7 +17,6 @@ Removed the repeated sentence that re-announced the inspector's paused collectio
 ## 2026-12-31 — Section Five opening service-routing compression
 
 Compressed the opening service-routing setup without removing the address mismatch, entrance instruction, failed arrival, or the distinction between a working bell and a corrected address. The original/replacement reference discrepancy remains explicit. No evidence, date, equipment state, or inference changed. This is a local prose pass only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
-
 ## 2026-12-31 — Sections Nineteen–Twenty authorization terminology
 
-Reconciled the terminology against Section Fifteen's forty-eight-hour chamber extension. The later sections now state that the temporary authorization governed continued chamber operation and did not govern the receiving service's local care after handoff; the Authority containment notice remains a separate restriction on connected systems. No decision or safety claim changed. This bounded correction does not close the integrated timeline or independent whole-book gate. PR #168 remains in revision.
+Reconciled the terminology against Section Fifteen's forty-eight-hour chamber extension. The later sections now state that the temporary authorization governed continued chamber operation and did not govern local treatment after handoff; the Authority containment notice remains a separate restriction on connected systems. No clinical threshold, transfer decision, or containment scope changed. This bounded correction does not close the integrated timeline or independent 21-section read. PR #168 remains in revision.
