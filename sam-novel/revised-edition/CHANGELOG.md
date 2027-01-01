@@ -57,3 +57,6 @@ Withdrew the proposed Sarah/inspector cross-cut in Sections 6–7 after checking
 ## 2027-01-01 — Section Six evidence-limit compression
 
 Removed a repeated summary of what the depot note and failed battery test could establish; the subsequent controlled comparison states the narrower evidentiary limits. No event, date, measurement, or inference changed.
+
+
+- 2027-01-01: Section Seven timestamp-provenance explanation compressed without changing the three evidentiary limits. Larger Sections 6–7 and whole-book passes remain open.
