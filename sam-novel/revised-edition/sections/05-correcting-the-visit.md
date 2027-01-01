@@ -1,6 +1,6 @@
 # Section Five — Correcting the Visit
 
-The little cloth bag Anne had repaired hung from Betty's wrist, her gate card flat against its inside seam and the small back-door key easy to find by touch.
+By Thursday, the little cloth bag Anne had repaired hung from Betty's wrist, her gate card flat against its inside seam and the small back-door key easy to find by touch.
 
 Helen had a new service reference but could not tell what it replaced. The screen said Pier Six; the original appointment said Betty's road, side entrance. Ruth at the help desk could identify the screen, not the place. There was no side entrance from the road: the passage and back door belonged to the neighbouring property. Betty wanted the visitor at the front door, to ring once and wait. Helen entered the instruction and dispatch read it back. Anne wrote the time on the envelope. The bell sounded inside, and Betty opened the door with the small key still in her hand. A working bell did not correct the address.
 
