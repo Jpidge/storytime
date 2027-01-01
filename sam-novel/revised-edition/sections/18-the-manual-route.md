@@ -36,4 +36,3 @@ At the receiving service, the clinician asked for the full research record behin
 
 The request changed what had to happen next. The receiving team needed evidence it could examine, not a reassuring label borrowed from the Authority's system. Sarah and David would have to decide what they were prepared to make available, and what must remain outside that record.
 
-The transport handoff was complete. The receiving service had accepted responsibility for the patient and the local measurements. Its first scheduled local changeover reading would be taken under the care plan it now controlled. The separate question of what research material Sarah might make public had not yet been decided.
