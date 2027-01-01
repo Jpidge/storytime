@@ -8,7 +8,7 @@ The clinician kept the present support in place and asked for the independent li
 
 The contingency had been written into the care plan before the readings reached it. Collins confirmed the route and the independent supply at the destination. The clinician asked for a second confirmation. The first check was not enough.
 
-David asked whether the Authority had to release anything. The temporary transfer authorization had ended with the receiving service's acceptance of the handover. The containment notice still governed Authority-connected systems; it did not govern this local treatment decision. The restriction remained. So did the care.
+David asked whether the Authority had to release anything. That temporary authorization concerned continued chamber operation, not the receiving service's local treatment. The containment notice still governed Authority-connected systems; it did not govern this local treatment decision. The restriction remained. So did the care.
 
 Saye called. The Authority could not attest to the receiving service’s local delivery-room equipment, and the connected support channel would remain restricted. The clinician sent the independent readings and limits statement to the review record without delaying the transfer. Saye did not certify the arrangement. No one asked her to.
 
