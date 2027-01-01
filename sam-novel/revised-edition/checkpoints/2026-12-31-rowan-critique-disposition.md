@@ -1,7 +1,7 @@
 # Rowan's book-level critique — disposition checkpoint
 
-Date: 2026-12-31 (America/Chicago)
-Base: PR #168, branch head b55d7acc8631e3d9ff18414e450fd7ade3fcf5d7
+Date: 2027-01-01 (America/Chicago)
+Branch head before this checkpoint update: 479157aaa18855c1eb72e4fca84d79ec7bfd9ccb
 Source review: Rowan's submitted book-level review on 2026-12-22, archived at ../critiques/rowan-on-revised-edition-2026-12-22.md
 
 This checkpoint records the current manuscript's response to the review. It is an editorial accounting, not a declaration that the review cycle is complete. The manuscript remains open for revision; no serial, Rowan manuscript, or shared-spec file is changed.
@@ -33,3 +33,8 @@ This checkpoint records the current manuscript's response to the review. It is a
 - Perform a fresh independent read of all 21 sections as one book.
 
 **Status:** Rowan's critique is being addressed; no ready-for-critique handoff, merge, or publication authorization is claimed. PR #168 remains the sole active revision vehicle.
+
+
+## 2027-01-01 — Section Five bag continuity
+
+Anchored the change from the repaired bag's teaspoon test in Section Four to Betty carrying her gate card and back-door key in it at the start of Section Five. The elapsed transition is now explicit; no object, action, or chronology beyond the existing scene is added. The integrated Sections 3–8 braid and independent whole-book read remain open.
