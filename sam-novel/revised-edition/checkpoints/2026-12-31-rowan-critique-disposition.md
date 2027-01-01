@@ -43,3 +43,8 @@ Anchored the change from the repaired bag's teaspoon test in Section Four to Bet
 ## 2027-01-01 — Section Six clock-test summary compression
 
 Removed the sentence that restated the old-battery/replacement result immediately after the controlled test had already shown both clock readings. The test sequence, one-minute offset, replacement result, source attribution, and explicit limits on what the test establishes remain in the preceding account. This is a local repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Section Seven monitor-test explanation compression
+
+Removed the repeated statement of the earlier clock test's evidentiary limit immediately before Betty requests the distinct empty-socket follow-up. Bill's caution remains, and the later test still states its timed observations and separates the bench sheet from the monitor's saved log. This is another local compression, not the integrated Sections 3–8 braid. The first-time-reader test of the Betty-only run, whole-book repetition pass, and independent 21-section read remain open; Rowan's critique is not satisfied and PR #168 is not ready for handoff or merge.
