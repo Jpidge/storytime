@@ -1,3 +1,7 @@
+## 2026-12-31 — Section Seven request-sequence compression
+
+Removed the repeated second request to save the complete log. Betty's request for both sheets and the log before the monitor left stores remains explicit; the noon bench deadline and the following morning's 11:43 confirmation remain in chronological order. No evidence, date, reading, provenance, or inference changed. This is a bounded repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
+
 ## 2026-12-31 — Section Six status-reminder compression
 
 Removed the repeated sentence that re-announced the inspector's paused collection and Sarah's pending appeal at the start of Section Six. Section Four already establishes those live stakes and Section Five carries the separate-reference reminder at the point where Betty's collection is introduced; Section Six now enters directly on the depot receipt and the anomalous sample. No event, date, status, evidence, or inference changed. This is a bounded repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
