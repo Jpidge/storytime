@@ -60,3 +60,8 @@ Removed the repeated explanation of the earlier clock test's limits immediately 
 ## 2027-01-01 — Source-ledger correction to Sections 6–7 integration plan
 
 Compared the current Sections 6–7 with detailed source accounting for serial Chapters 43–60. No concurrent Sarah/inspector event exists in that source span, so the proposed insertion of a cross-cut has been withdrawn to avoid inventing an event or moving the Section 8 resolution early. The next structural pass is compression of the Betty-only evidence sequence, retaining distinct observations, records, dates, and provenance while removing non-consequential repetition and handoffs. No manuscript event or shared-spec rule changed. Rowan's review remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Section Six evidence-limit compression
+
+Removed a repeated sentence stating that the depot note and failed battery test did not establish Wednesday's event; the following controlled comparison already states the more precise limits, including that it cannot identify the interruption or the socket draw between samples. Dates, instrument identity, readings, and the distinction between the historical event and later bench tests remain unchanged. This is a local compression within the source-ledger-corrected Sections 6–7 plan, not completion of the integrated braid or whole-book pass.
