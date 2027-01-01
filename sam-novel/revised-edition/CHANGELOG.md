@@ -37,3 +37,8 @@ Revised the first domestic intimacy passage in Section Two so Sarah's choice is 
 ## 2027-01-01 — Section Two present-choice clarification
 
 Clarified Sarah's present-tense choice in the first domestic intimacy passage, removing the unsupported implication that her attraction predated David's help. No prior relationship was invented; the wider relationship arc remains open.
+
+
+## 2027-01-01 — Section Five bag continuity
+
+Made the existing transition from the repaired bag's test to Betty carrying her card and key explicit. No scene or underlying event changed.
