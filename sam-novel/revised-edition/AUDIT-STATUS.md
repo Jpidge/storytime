@@ -20,3 +20,7 @@ Compressed the opening service-routing setup without removing the address mismat
 ## 2026-12-31 — Sections Nineteen–Twenty authorization terminology
 
 Reconciled the terminology against Section Fifteen's forty-eight-hour chamber extension. The later sections now state that the temporary authorization governed continued chamber operation and did not govern local treatment after handoff; the Authority containment notice remains a separate restriction on connected systems. No clinical threshold, transfer decision, or containment scope changed. This bounded correction does not close the integrated timeline or independent 21-section read. PR #168 remains in revision.
+
+## 2027-01-01 — Section Eight correction-routing compression
+
+The opening correction-routing sequence was tightened. Rechecked the stated readings (0.4 W transient; 6 W monitor and inline meter; 6.4 W wall meter), the timed Startup row, the fitter's separate paper observation, the visit/equipment reference distinction, and the allocator acknowledgement. No inference about the earlier household connection was added. The integrated Sections 3–8 braid and independent 21-section read remain open; Rowan's critique is not yet satisfied.
