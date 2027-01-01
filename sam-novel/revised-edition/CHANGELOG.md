@@ -1,3 +1,7 @@
+## 2026-12-31 — Section Four site-visit compression
+
+Compressed the gatehouse visit into a tighter sequence while preserving Betty's concrete access and record stakes, the bent card, reed marker, chosen return time, observed reader behavior, unresolved site identity, blocked sign-off, separate references, and the later kit discrepancy. No test result, timestamp, record status, or inference was changed. This is a bounded prose pass, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
+
 ## 2026-12-31 — Section Seven request-sequence compression
 
 Removed a repeated request in the file-transfer sequence while preserving the records requested, the bench deadline, and the following-morning confirmation. No evidence or chronology changed.
