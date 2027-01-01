@@ -54,3 +54,8 @@ Read the current six-section sequence continuously against the revised architect
 ## 2027-01-01 — Source-ledger check corrects the Sections 6–7 structural task
 
 Rechecked the detailed source-to-revision ledger for serial Chapters 43–60 against Sections 6–7. Those source chapters contain Betty's monitor inquiry and record submission; they do not contain a concurrent Sarah/inspector event suitable for insertion. Withdraw the earlier suggestion to add a source-supported cross-cut in Sections 6–7. That would invent an event or advance the appeal/accommodation outcome ahead of its source chronology. The correct structural remedy is to compress the Betty-only evidence run as a continuous sequence, preserving distinct observations, dates, records, and provenance while removing repeated explanations and handoffs that do not change evidence or agency. Section 8 remains the supported return/resolution point. Rowan's critique remains active; no handoff or merge is claimed.
+
+
+## 2027-01-01 — Section Six evidence-limit compression
+
+Removed the sentence repeating that the depot note and failed battery test did not establish Wednesday's event. The later controlled comparison states the more precise limits, including the unknown interruption and unobserved socket draw between samples. No evidence, date, measurement, or inference changed. The larger Sections 6–7 compression remains unfinished; Rowan's critique remains active.
