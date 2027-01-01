@@ -38,3 +38,8 @@ This checkpoint records the current manuscript's response to the review. It is a
 ## 2027-01-01 — Section Five bag continuity
 
 Anchored the change from the repaired bag's teaspoon test in Section Four to Betty carrying her gate card and back-door key in it at the start of Section Five. The elapsed transition is now explicit; no object, action, or chronology beyond the existing scene is added. The integrated Sections 3–8 braid and independent whole-book read remain open.
+
+
+## 2027-01-01 — Section Six clock-test summary compression
+
+Removed the sentence that restated the old-battery/replacement result immediately after the controlled test had already shown both clock readings. The test sequence, one-minute offset, replacement result, source attribution, and explicit limits on what the test establishes remain in the preceding account. This is a local repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
