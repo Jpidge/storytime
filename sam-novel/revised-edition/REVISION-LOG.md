@@ -40,3 +40,8 @@ Revised the first domestic intimacy passage in Section Two so Sarah's choice is 
 ## 2027-01-01 — Section Two present-choice clarification
 
 Corrected the domestic intimacy passage so Sarah states a present-tense choice rather than asserting an unsupported attraction predating David's help. The scene retains his concern about obligation and her independent decision. This closes the specific causal wording slip only; the larger relationship arc remains open. Rowan's review remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Section Five bag continuity
+
+Anchored the change from the repaired bag's teaspoon test in Section Four to Betty carrying her gate card and back-door key in it at the start of Section Five. The elapsed transition is now explicit; no object, action, or chronology beyond the existing scene is added. The integrated Sections 3–8 braid and independent whole-book read remain open.
