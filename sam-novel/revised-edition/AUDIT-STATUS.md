@@ -28,3 +28,7 @@ The opening correction-routing sequence was tightened. Rechecked the stated read
 ## 2027-01-01 — Relationship chronology and agency clarification
 
 Revised the first domestic intimacy passage in Section Two so Sarah's choice is stated in the present rather than relying on an unsupported claim of attraction before David's help. Section Nine now grounds her account of what she values in David in specific observed choices: his requests for ordinary records, his willingness to question an attractive explanation, and his ability to withdraw a claim he still wants to be true. This corrects the chronology/causality of the romance without inventing a prior relationship or treating assistance as the source of desire. It is a bounded correction, not closure of the whole-book relationship arc; Sarah's affirmative agency and David's independent emotional development still require an integrated read. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+## 2027-01-01 — Section Two present-choice clarification
+
+Corrected the domestic intimacy passage so Sarah states a present-tense choice rather than asserting an unsupported attraction predating David's help. The scene retains David's concern about obligation and Sarah's independent decision. This closes the specific causal wording slip only; Sarah's affirmative agency and David's independent emotional development still require an integrated read. Rowan's review remains active; PR #168 is not ready for handoff or merge.
