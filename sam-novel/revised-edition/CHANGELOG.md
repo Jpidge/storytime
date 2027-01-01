@@ -17,3 +17,7 @@ Tightened the opening service-routing setup while preserving the address mismatc
 ## 2026-12-31 — Sections Nineteen–Twenty authorization terminology
 
 Clarified that the temporary authorization covered continued chamber operation, while the Authority containment notice governed connected-system restrictions after handoff. No clinical or regulatory decision changed.
+
+## 2027-01-01 — Section Eight correction-routing compression
+
+Tightened the opening correction-routing sequence while retaining the exact readings, provenance distinction, separate references, signed account, and recipient acknowledgement. No evidence or chronology changed. This does not close the integrated Sections 3–8 braid or the independent whole-book read.
