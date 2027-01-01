@@ -16,11 +16,11 @@ With the timer’s outlet empty, its dial advanced while Bill’s monitor stayed
 
 Sarah asked Mo at the depot to explain the Wednesday row. Mo opened the original download, not the export. A grey strip marked the 6:14 sample *Startup*; the preceding row was 6:13. There was no stop time or cause. The flag named a state, not an interruption.
 
-The monitor took its time from the depot’s bench computer during download and relied on a battery between readings. A failed battery could leave it restarting with the wrong time. The depot book recorded Jo’s connection at 11:23 on Thursday the nineteenth. In an email on Saturday the twenty-eighth, Mo identified the attached slip as the fitter’s note made before the computer reset the clock: *clock slow*, with no amount. The battery test had failed on Friday the twentieth. Mo could not say what had happened on Wednesday.
+The monitor took its time from the depot’s bench computer at download and relied on a battery between readings. A failing battery could leave it restarting against the wrong time. The depot book put Jo’s connection at 11:23 on Thursday the nineteenth. On Saturday the twenty-eighth, Mo identified the attached slip as the fitter’s note, made before the computer reset the clock: *clock slow*, with no amount. The battery test had failed on Friday the twentieth. None of this established what happened on Wednesday.
 
 Betty asked for a test separating the monitor’s clock from the bench clock. At the depot on Monday the thirtieth, Mo and the fitter synchronized them at 9:10. With the old battery still installed, Mo disconnected the monitor from power, left the computer lead on the bench, and powered it again after one minute. The bench clock showed 9:11; the monitor still showed 9:10. They synchronized both clocks again at 9:20, installed the new battery, and repeated the disconnection. After one minute, both showed 9:21. The signed sheet recorded plate 4173, both sets of times, and the fitter’s initials.
 
-The old battery lost a minute in that controlled test; the replacement did not. Neither result identified Wednesday’s interruption or what the socket drew between samples. Mo preserved the original readings attachment with Thursday’s download. Betty wanted the copy she had first read left unchanged, so she could show where six fourteen came from.
+The old battery lost a minute; the replacement did not. The controlled test identified neither Wednesday’s interruption nor what the socket drew between samples. Mo preserved the original readings attachment with Thursday’s download. Betty wanted her first copy unchanged, so she could show where six fourteen came from.
 
 Sarah turned over the page where she had written her questions. The back was blank.
 
