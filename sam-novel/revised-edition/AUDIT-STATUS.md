@@ -55,3 +55,8 @@ Removed the sentence that restated the old-battery/replacement result immediatel
 ## 2027-01-01 — Section Seven monitor-test explanation compression
 
 Removed the repeated explanation of the earlier clock test's limits immediately before Betty requests the separately timed empty-socket follow-up. Bill's evidentiary caution remains, and the follow-up's conditions, timed display, saved-log distinction, and source boundaries remain on the page. This is a bounded prose correction only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique is active; PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Source-ledger correction to Sections 6–7 integration plan
+
+Compared the current Sections 6–7 with detailed source accounting for serial Chapters 43–60. No concurrent Sarah/inspector event exists in that source span, so the proposed insertion of a cross-cut has been withdrawn to avoid inventing an event or moving the Section 8 resolution early. The next structural pass is compression of the Betty-only evidence sequence, retaining distinct observations, records, dates, and provenance while removing non-consequential repetition and handoffs. No manuscript event or shared-spec rule changed. Rowan's review remains active; PR #168 is not ready for handoff or merge.
