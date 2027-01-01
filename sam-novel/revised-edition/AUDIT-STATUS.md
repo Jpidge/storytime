@@ -65,3 +65,8 @@ Compared the current Sections 6–7 with detailed source accounting for serial C
 ## 2027-01-01 — Section Six evidence-limit compression
 
 Removed a repeated sentence stating that the depot note and failed battery test did not establish Wednesday's event; the following controlled comparison already states the more precise limits, including that it cannot identify the interruption or the socket draw between samples. Dates, instrument identity, readings, and the distinction between the historical event and later bench tests remain unchanged. This is a local compression within the source-ledger-corrected Sections 6–7 plan, not completion of the integrated braid or whole-book pass.
+
+
+## 2027-01-01 — Section Seven timestamp-provenance compression
+
+Combined two adjacent statements about the monitor's repeated use and the limits of its timestamps. The revised sentence preserves all three limits: location, persons present, and connected load. No evidence or inference changed. This is a bounded compression only; the integrated Sections 6–7 pass and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
