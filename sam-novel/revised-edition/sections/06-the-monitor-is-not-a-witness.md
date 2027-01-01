@@ -1,8 +1,8 @@
 # Section Six — The Monitor Is Not a Witness
 
-The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file while Betty fetched Jo’s sheet. The plate number matched, and the depot copy carried a *received* stamp. Its last entry was the zero recorded at disconnection on Thursday morning. The inspector’s collection remained paused under its separate reference; Sarah’s appeal was still pending. Farther up the column, among the zeroes, one figure interrupted the sequence.
+The depot’s receipt arrived with the readings on Friday the twentieth. Sarah opened the file while Betty fetched Jo’s sheet. The plate number matched, and the depot copy carried a *received* stamp. Its last entry was the zero recorded at disconnection on Thursday morning. Farther up the column, among the zeroes, one figure interrupted the sequence.
 
-A separate reply, dated Monday the twenty-third, included a photograph of Jo’s collected monitor before it was packed. Sarah clipped it to the printout.
+A separate reply, dated Monday the twenty-third, included a photograph of Jo’s collected monitor before it was packed.
 
 “Six fourteen on Wednesday,” she said. “Zero point four watts.”
 
