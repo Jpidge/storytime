@@ -116,7 +116,7 @@ Anne left for her own place. Sarah asked whether someone would call her. Anne sa
 
 After Anne left, David showed Sarah the rooms. He offered to take the sofa. She asked where he would sleep if she were not there. He said the bed. She told him to start there.
 
-She kissed him. He stopped because he did not want her to feel she owed him for the calls, the room or the help. Sarah told him she had wanted him before he helped her, sometimes even while he was getting in her way. He said what he wanted without turning it into a principle. She listened. They went back to the kitchen only when her phone sounded again.
+She kissed him. He stopped because he did not want her to feel she owed him for the calls, the room or the help. Sarah told him she wanted him, and not because he had helped her. Sometimes, she said, he got in her way. He said what he wanted without turning it into a principle. She listened. They went back to the kitchen only when her phone sounded again.
 
 The message acknowledged her additional-contact address and asked her to preserve all relevant records bearing on the source condition. It did not specify which records.
 
