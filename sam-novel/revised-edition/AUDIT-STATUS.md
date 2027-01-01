@@ -24,3 +24,7 @@ Reconciled the terminology against Section Fifteen's forty-eight-hour chamber ex
 ## 2027-01-01 — Section Eight correction-routing compression
 
 The opening correction-routing sequence was tightened. Rechecked the stated readings (0.4 W transient; 6 W monitor and inline meter; 6.4 W wall meter), the timed Startup row, the fitter's separate paper observation, the visit/equipment reference distinction, and the allocator acknowledgement. No inference about the earlier household connection was added. The integrated Sections 3–8 braid and independent 21-section read remain open; Rowan's critique is not yet satisfied.
+
+## 2027-01-01 — Relationship chronology and agency clarification
+
+Revised the first domestic intimacy passage in Section Two so Sarah's choice is stated in the present rather than relying on an unsupported claim of attraction before David's help. Section Nine now grounds her account of what she values in David in specific observed choices: his requests for ordinary records, his willingness to question an attractive explanation, and his ability to withdraw a claim he still wants to be true. This corrects the chronology/causality of the romance without inventing a prior relationship or treating assistance as the source of desire. It is a bounded correction, not closure of the whole-book relationship arc; Sarah's affirmative agency and David's independent emotional development still require an integrated read. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
