@@ -6,7 +6,7 @@ The reply confirmed receipt and supplied a message number, not a visit number. T
 
 Mo had also sent the preliminary empty-socket bench sheet from Friday the fourth of December. Betty kept it beside the file, not inside it. It preserved the fitter’s timed display observation separately from the monitor’s saved Startup line.
 
-Betty asked whether the file could show what had happened at her house. The monitor had been used more than once. A timestamp could not say where it had been, who was present, or what was plugged into it. Mo could send the full file to visits and the morning’s rows directly to Betty; earlier rows had to go through visits because the depot could not assign each one to a place.
+Betty asked whether the file could show what had happened at her house. Because the monitor had been used more than once, its timestamps could not identify a location, who was present, or what had been plugged into it. Mo could send the full file to visits and the morning’s rows directly to Betty; earlier rows had to go through visits because the depot could not assign each one to a place.
 
 The visits office found two records for the address on the nineteenth. One had been superseded. The woman could see who had closed it, but not who had created it. The completed record was Jo’s collection, equipment number 4173. Betty checked the number against Jo’s sheet and asked the woman to attach her statement to that collection without changing the statement itself. She also asked the office to note that she had confirmed the collection. The office did so and supplied a separate visit number, 6824. Betty wrote it beneath the message number on the envelope: one number for what she had sent, the other for the collection record that now held it.
 
