@@ -1,3 +1,7 @@
+## 2027-01-01 — Section Eighteen/ Nineteen arrival transition
+
+Removed the repeated handoff/arrival statement at the end of Section 18. Section 18 now ends with the unresolved request for research material; Section 19 carries the receiving service's first care-plan review and responsibility. This addresses Rowan's specific duplicate-arrival staging note without changing the transport duration, clinical handoff, measurements, or disclosure decision. The full Sections 15–20 spatial and chronology read remains open; Rowan's review is not satisfied and PR #168 is not ready for handoff or merge.
+
 ## 2026-12-31 — Section Four site-visit compression
 
 Compressed the gatehouse visit into a tighter sequence while preserving Betty's concrete access and record stakes, the bent card, reed marker, chosen return time, observed reader behavior, unresolved site identity, blocked sign-off, separate references, and the later kit discrepancy. No test result, timestamp, record status, or inference was changed. This is a bounded prose pass, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
