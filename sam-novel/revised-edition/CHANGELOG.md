@@ -47,3 +47,8 @@ Made the existing transition from the repaired bag's test to Betty carrying her 
 ## 2027-01-01 — Section Six clock-test summary compression
 
 Removed the sentence that restated the old-battery/replacement result immediately after the controlled test had already shown both clock readings. The test sequence, one-minute offset, replacement result, source attribution, and explicit limits on what the test establishes remain in the preceding account. This is a local repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's critique remains active and PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Corrected Sections 6–7 structural plan against source ledger
+
+Withdrew the proposed Sarah/inspector cross-cut in Sections 6–7 after checking the source chapters: serial Chapters 43–60 contain no concurrent event to support it. The next pass will compress the Betty evidence sequence without inventing a beat or advancing the Section 8 resolution. No manuscript or shared specification change.
