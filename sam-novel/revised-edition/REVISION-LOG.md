@@ -1,3 +1,7 @@
+## 2026-12-31 — Section Six status-reminder compression
+
+Removed the repeated sentence that re-announced the inspector's paused collection and Sarah's pending appeal at the start of Section Six. Section Four already establishes those live stakes and Section Five carries the separate-reference reminder at the point where Betty's collection is introduced; Section Six now enters directly on the depot receipt and the anomalous sample. No event, date, status, evidence, or inference changed. This is a bounded repetition cut, not the integrated Sections 3–8 braid or independent 21-section read; Rowan's review remains active and PR #168 is not ready for handoff or merge.
+
 ## 2026-12-31 — Section Five opening service-routing compression
 
 Compressed the opening service-routing setup by combining the address mismatch, entrance instruction, and failed arrival into a tighter sequence. Retained the distinction between a working bell and a corrected address, the visitor's breach of the ring-once instruction, and the original/replacement reference discrepancy. No evidence, date, equipment state, or inference changed. This is a local prose pass only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
