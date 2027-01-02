@@ -78,3 +78,7 @@ Tightened the final file-transfer sequence and combined the message/visit number
 ## 2027-01-01 — Section Seven message/visit distinction compression
 
 Removed an early summary of the message/visit-number and visits/depot-record distinction because the later office interaction establishes both precisely at the point the visit number is issued. All identifiers, dates, evidence, readings, and provenance remain unchanged. The integrated Sections 3–8 and independent 21-section reads remain open.
+
+## 2027-01-01 — Integrated Sections Six–Seven evidence compression
+
+Compressed the Betty-only monitor evidence chain across Sections 6–7, reducing repeated provenance and timestamp explanations while retaining every date, identifier, reading, timed observation, instrument distinction, and record boundary. The source-supported Section 8 return remains in place; no cross-cut was invented. The Sections 3–8 integrated read and independent whole-book read remain open.
