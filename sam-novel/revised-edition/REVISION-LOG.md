@@ -65,3 +65,7 @@ Compressed the repeated explanation of what the monitor timestamps cannot identi
 ## 2027-01-01 — Source-ledger correction and Section Six repetition cut
 
 Aligned the architecture and remaining-gates wording with the detailed source ledger: serial Chapters 43–60 provide no concurrent Sarah/inspector event for Sections 6–7, so no cross-cut is to be invented or moved forward. Compressed the first mention of Betty's oven-timer recollection in Section Six so the later signed account carries the precise remembered time and action without an early duplicate. The full account, her uncertainty about the clock and socket, and all monitor readings and provenance remain intact. The integrated Sections 3–8 and independent 21-section reads remain open; Rowan's critique is not satisfied and PR #168 is not ready for handoff or merge.
+
+## 2027-01-01 — Section Seven record-boundary compression
+
+Removed two repeated explanations after the visits/depot record distinction and the separate bench-sheet/log distinction had already been established. The message number and visit number remain distinct; the complete log, preliminary and follow-up bench observations, dates, timed readings, and source boundaries remain intact. This is a bounded compression within the Sections 6–7 evidence run, not completion of the integrated braid or whole-book pass. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
