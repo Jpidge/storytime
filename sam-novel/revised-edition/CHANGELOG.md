@@ -1,3 +1,7 @@
+## 2027-01-02 — Section Seventeen compression
+
+Trimmed repeated summaries of the municipal responses and Authority containment boundary while preserving each system's distinct behavior, the authorization clock, local-care responsibility, and the parents' transfer decision. The broader Sections 15–20 repetition and chronology review remains open.
+
 ## 2027-01-01 — Section Six monitor chronology compression
 
 Tightened repeated clock/battery provenance and test-conclusion wording in Section Six. No readings, dates, source distinctions, or inferences changed. The whole-book revision remains in progress.
