@@ -24,7 +24,7 @@ This checkpoint records the current manuscript's response to the review. It is a
 
 ## Remaining gates
 
-- Add the source-supported continuity beat that keeps Sarah's/inspector's live stakes active during the long Sections 6–7 inquiry, then re-read Sections 3–8 without interruption.
+- Compress the Betty-only evidence run in Sections 6–7 as one continuous causal sequence. The source ledger contains no concurrent Sarah/inspector event for this span; do not invent a cross-cut or advance the Section 8 resolution. Then re-read Sections 3–8 without interruption.
 - Complete the whole-book repetition and prose pass, especially the audit-style codas and consent loops.
 - Re-read the reproductive mechanism and coupling explanation for clarity under the locked spec.
 - Check Sarah and David's relationship and agency as continuous arcs, not isolated scenes.
