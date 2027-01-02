@@ -74,3 +74,7 @@ Removed repeated explanations of the distinct visits/depot records and bench-she
 ## 2027-01-01 — Section Seven handoff compression
 
 Tightened the final file-transfer sequence and combined the message/visit number distinction with the record-ownership explanation. Dates, readings, record identifiers, provenance, and Betty's confirmation remain intact. The integrated Sections 3–8 and independent whole-book passes remain open.
+
+## 2027-01-01 — Section Seven message/visit distinction compression
+
+Removed an early summary of the message/visit-number and visits/depot-record distinction because the later office interaction establishes both precisely at the point the visit number is issued. All identifiers, dates, evidence, readings, and provenance remain unchanged. The integrated Sections 3–8 and independent 21-section reads remain open.
