@@ -60,3 +60,8 @@ Removed a repeated summary of what the depot note and failed battery test could 
 
 
 - 2027-01-01: Section Seven timestamp-provenance explanation compressed without changing the three evidentiary limits. Larger Sections 6–7 and whole-book passes remain open.
+
+
+## 2027-01-01 — Source-ledger alignment and Section Six repetition cut
+
+Updated the architecture and remaining-gates wording to reflect the source-ledger finding that no concurrent Sarah/inspector event belongs in Sections 6–7. Compressed the initial oven-timer recollection in Section Six; the later signed account retains the precise time and action. No evidence, date, reading or inference changed. Rowan's critique remains active; no handoff or merge is claimed.
