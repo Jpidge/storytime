@@ -1,3 +1,7 @@
+## 2027-01-02 — Section Twenty interpretive-coda compression
+
+Removed a two-sentence summary that repeated the inspector's stated decision and the couple's immediately preceding exchange. The inspector's choice remains in its own dialogue and action; Sarah and David's changed but unresolved relationship remains in the preceding scene. No clinical status, institutional restriction, chronology, or character decision changed. This is a local repetition cut, not completion of the whole-book prose pass or Rowan's critique. PR #168 remains in revision and is not ready for handoff or merge.
+
 ## 2027-01-02 — Section Seventeen authority-boundary compression
 
 Removed a repeated recap of the first two municipal responses after their distinct operating states had already been stated, and removed the final paragraph that re-certified the same containment boundary and transfer readiness. The three system responses, unresolved operator request, 7:10/12:10 authorization checkpoints, separate local-care and Authority responsibilities, revised parental transfer choice, and final departure beat remain. This is a targeted cut within the whole-book repetition pass; it does not settle the repeated measurement/consent pattern across Sections 15–20 or Rowan's larger critique. No technical scope, clinical threshold, chronology, or character decision changed. PR #168 remains in revision and is not ready for handoff or merge.
