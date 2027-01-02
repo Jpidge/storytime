@@ -75,3 +75,7 @@ Combined two adjacent statements about the monitor's repeated use and the limits
 ## 2027-01-01 — Source-ledger correction and Section Six repetition cut
 
 Reconciled the architecture's compression instruction and the checkpoint's remaining gates with the detailed source ledger for Chapters 43–60. No concurrent Sarah/inspector event exists for Sections 6–7; the proposed cross-cut is withdrawn and must not be invented. Section Six now reserves the precise oven-timer recollection for Betty's later signed account, removing an early duplicate while retaining her uncertainty and all evidence. The broader Sections 6–7 compression and independent 21-section read remain open.
+
+## 2027-01-01 — Section Seven record-boundary compression
+
+Removed two repeated explanatory sentences where the distinction between the visits record and depot readings, and between the fitter's bench observations and the monitor's saved log, had already been stated. The separate records, identifiers, timestamps, readings, and provenance remain explicit. This is a local repetition cut only; the integrated Sections 3–8 braid and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
