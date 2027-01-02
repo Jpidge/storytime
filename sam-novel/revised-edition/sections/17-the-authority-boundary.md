@@ -92,8 +92,6 @@ David watched the three lines appear. “Are they all doing what the Authority a
 
 “Not in the same way,” Collins said. “The restriction concerns what the channel exchanges. Their local decisions remain theirs.”
 
-Saye confirmed the three states without assigning them a common reason. The notice had not made the systems one system, and the first two responses had already shown that leaving the channel and refusing an update did not mean local service had stopped.
-
 The third system's request remained unanswered while its operator was found.
 
 “It also limits what you can see,” Sarah said to Saye.
@@ -131,7 +129,5 @@ Collins recorded their confirmation under the revised conditions and verified th
 The nurse began the final checks. On the display, one municipal system remained outside the channel, another sent its limited report, and the third still waited for its operator. No one called that agreement.
 
 Sarah put on her coat. David picked up the bag.
-
-They had one route, tested and accepted, with more direct responsibility and fewer shared assurances. The Authority had contained what it could control. It had not disabled local care, settled the independent systems' choices, or made the clinical decision for them.
 
 They went to prepare for the transfer.
