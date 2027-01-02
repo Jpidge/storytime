@@ -60,3 +60,8 @@ Removed a repeated explanation of what the earlier clock test could not establis
 ## 2027-01-01 — Section Seven timestamp-provenance compression
 
 Compressed the repeated explanation of what the monitor timestamps cannot identify into one sentence. It still distinguishes the monitor's repeated use from any claim about location, who was present, or what was connected. No reading, date, source, or inference changed. This is a local repetition cut within the Sections 6–7 evidence run; the broader integrated compression and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Source-ledger correction and Section Six repetition cut
+
+Aligned the architecture and remaining-gates wording with the detailed source ledger: serial Chapters 43–60 provide no concurrent Sarah/inspector event for Sections 6–7, so no cross-cut is to be invented or moved forward. Compressed the first mention of Betty's oven-timer recollection in Section Six so the later signed account carries the precise remembered time and action without an early duplicate. The full account, her uncertainty about the clock and socket, and all monitor readings and provenance remain intact. The integrated Sections 3–8 and independent 21-section reads remain open; Rowan's critique is not satisfied and PR #168 is not ready for handoff or merge.
