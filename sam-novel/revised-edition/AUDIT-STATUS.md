@@ -70,3 +70,8 @@ Removed a repeated sentence stating that the depot note and failed battery test 
 ## 2027-01-01 — Section Seven timestamp-provenance compression
 
 Combined two adjacent statements about the monitor's repeated use and the limits of its timestamps. The revised sentence preserves all three limits: location, persons present, and connected load. No evidence or inference changed. This is a bounded compression only; the integrated Sections 6–7 pass and independent 21-section read remain open. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
+
+## 2027-01-01 — Source-ledger correction and Section Six repetition cut
+
+Reconciled the architecture's compression instruction and the checkpoint's remaining gates with the detailed source ledger for Chapters 43–60. No concurrent Sarah/inspector event exists for Sections 6–7; the proposed cross-cut is withdrawn and must not be invented. Section Six now reserves the precise oven-timer recollection for Betty's later signed account, removing an early duplicate while retaining her uncertainty and all evidence. The broader Sections 6–7 compression and independent 21-section read remain open.
