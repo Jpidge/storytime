@@ -73,3 +73,8 @@ Removed two repeated explanatory sentences after the distinct visits/depot recor
 ## 2027-01-01 — Section Seven handoff compression
 
 Tightened the final file-transfer sequence and combined the message-number/visit-number distinction with the explanation of which office holds which record. The request, noon deadline, 11:43 following-morning call, 10:41 Startup entry, collection number 6824, both dates, accompanying bench sheet, and Betty's wait for confirmation remain explicit. This is a bounded prose cut, not completion of the larger Sections 6–7 compression or the integrated Sections 3–8 braid. Rowan's critique remains active; no handoff or merge is claimed.
+
+
+## 2027-01-01 — Section Seven message/visit distinction compression
+
+Removed the early summary of the message-number/visit-number and visits/depot-record distinction. The later office interaction now establishes the two identifiers at the moment visit number 6824 is issued and Betty records it beneath the message number. The full-log routing and distinct evidence sources remain explicit. No identifier, date, reading, or inference changed. This is a local repetition cut, not completion of the Sections 6–7 sequence, the integrated Sections 3–8 braid, or the independent 21-section read. Rowan's critique remains active; no handoff or merge is claimed.
