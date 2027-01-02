@@ -64,3 +64,7 @@ Removed the sentence repeating that the depot note and failed battery test did n
 ## 2027-01-01 — Section Seven timestamp-provenance compression
 
 In Section Seven, combined the repeated-use fact and the timestamp's limits into one sentence while retaining the three distinct unknowns: location, who was present, and what was connected. No source fact, reading, date, or inference changed. This is a local compression, not completion of the larger Sections 6–7 run or the whole-book pass. Rowan's critique remains active; no handoff or merge is claimed.
+
+## 2027-01-01 — Section Seven record-boundary compression
+
+Removed two repeated explanatory sentences after the distinct visits/depot record boundary and bench-sheet/saved-log boundary were already clear. Betty's message number and the collection visit number remain distinct; the timed observations, readings, dates, and source provenance are retained. This is a local compression only. The larger Sections 6–7 sequence still needs an uninterrupted first-time-reader pass; the integrated Sections 3–8 braid, whole-book prose pass, and independent 21-section read remain open. Rowan's critique remains active; no handoff or merge is claimed.
