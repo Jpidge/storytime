@@ -8,7 +8,7 @@ A separate reply, dated Monday the twenty-third, included a photograph of Jo’s
 
 Betty remembered the oven timer. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; the file could not show what happened between readings.
 
-The figure came from the front socket on the block, not the block’s own supply. Sarah sent the depot a question and printed the row with its column heading visible. Betty asked her to keep the original receipt with it.
+The figure came from the block’s front socket, not the block’s own supply. Sarah sent the depot a question, printed the row with its column heading visible, and kept the original receipt at Betty’s request.
 
 Bill brought a night-light and a timer to test his own grey, dial-faced monitor. Its last two identifying letters differed from Jo’s unit. It could show how that model behaved, not what Jo’s had done. With its front socket empty, it settled at zero. Anne plugged in the night-light; the light came on before the display reached 1.8 watts. A second run showed the same order, sooner, but neither run established when the light’s draw had settled.
 
