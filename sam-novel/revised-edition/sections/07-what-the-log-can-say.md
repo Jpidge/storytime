@@ -2,7 +2,6 @@
 
 On Tuesday the eighth of December, after lunch, Sarah opened a message to the visits address. Betty chose the statement bearing her name. The first photograph was too pale to read, so she held its corners flat at the window while Sarah took another. Betty checked the headings on the sideways depot sheet and the row from the monitor file. Sarah used the date in Mo’s photograph of the depot book for the subject: *Statement for visit to number 26, Thursday 19 November*. She left out the replacement reference; it belonged to the dispatch email, not Jo’s sheet. Betty read the message, required her name in the first line, and pressed Send herself.
 
-The reply confirmed receipt with a message number, not a visit number; the visits record held places and people, while the depot’s full monitor file held readings.
 
 Mo had also sent the preliminary empty-socket bench sheet from Friday the fourth of December. Betty kept it beside the file, not inside it. It preserved the fitter’s timed display observation separately from the monitor’s saved Startup line.
 
