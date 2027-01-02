@@ -1,3 +1,7 @@
+## 2027-01-02 — Section Twenty closing-coda compression
+
+Removed a repeated two-sentence status recap immediately before the final relationship beat. The child's continuing support and the Authority restriction are already established in the preceding care and delivery sequence; the inspector's independent choice and Sarah/David's unresolved but changed relationship remain. No clinical status, institutional restriction, character decision, or chronology changed. This is a bounded prose cut, not completion of the whole-book repetition pass or independent 21-section read. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
+
 ## 2027-01-01 — Section Six monitor chronology compression
 
 Tightened two repeated explanations in the monitor investigation: the battery/clock provenance and the conclusion from the controlled clock test. The dates, readings, sampling limits, source distinctions, and Betty's request to preserve her original copy are unchanged. This is a local prose pass only; the integrated Sections 3–8 braid and independent whole-book read remain open.
