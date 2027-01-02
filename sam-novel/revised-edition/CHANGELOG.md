@@ -1,3 +1,7 @@
+## 2027-01-02 — Section Twenty interpretive-coda compression
+
+Removed a repeated summary after the inspector's decision and the parents' relationship beat were already shown in action. No plot, clinical, institutional, or chronology change.
+
 ## 2027-01-02 — Section Seventeen compression
 
 Trimmed repeated summaries of the municipal responses and Authority containment boundary while preserving each system's distinct behavior, the authorization clock, local-care responsibility, and the parents' transfer decision. The broader Sections 15–20 repetition and chronology review remains open.
