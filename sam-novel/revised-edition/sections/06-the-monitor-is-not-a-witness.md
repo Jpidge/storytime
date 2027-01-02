@@ -6,7 +6,7 @@ A separate reply, dated Monday the twenty-third, included a photograph of Jo’s
 
 “Six fourteen on Wednesday,” she said. “Zero point four watts.”
 
-Betty remembered setting the oven timer for quarter past six and stopping it before it rang. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; the file could not show what happened between readings.
+Betty remembered the oven timer. She could not remember looking at the socket. The next sample was zero. The monitor sampled once a minute; the file could not show what happened between readings.
 
 The figure came from the front socket on the block, not the block’s own supply. Sarah sent the depot a question and printed the row with its column heading visible. Betty asked her to keep the original receipt with it.
 
