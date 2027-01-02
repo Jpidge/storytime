@@ -1,3 +1,7 @@
+## 2027-01-02 — Section Seventeen authority-boundary compression
+
+Removed a repeated recap of the first two municipal responses after their distinct operating states had already been stated, and removed the final paragraph that re-certified the same containment boundary and transfer readiness. The three system responses, unresolved operator request, 7:10/12:10 authorization checkpoints, separate local-care and Authority responsibilities, revised parental transfer choice, and final departure beat remain. This is a targeted cut within the whole-book repetition pass; it does not settle the repeated measurement/consent pattern across Sections 15–20 or Rowan's larger critique. No technical scope, clinical threshold, chronology, or character decision changed. PR #168 remains in revision and is not ready for handoff or merge.
+
 ## 2027-01-02 — Section Twenty closing-coda compression
 
 Removed a repeated two-sentence status recap immediately before the final relationship beat. The child's continuing support and the Authority restriction are already established in the preceding care and delivery sequence; the inspector's independent choice and Sarah/David's unresolved but changed relationship remain. No clinical status, institutional restriction, character decision, or chronology changed. This is a bounded prose cut, not completion of the whole-book repetition pass or independent 21-section read. Rowan's critique remains active; PR #168 is not ready for handoff or merge.
