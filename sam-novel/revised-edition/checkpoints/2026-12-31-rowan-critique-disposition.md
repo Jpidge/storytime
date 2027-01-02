@@ -1,3 +1,8 @@
+## 2027-01-02 — Section Twenty interpretive-coda compression
+
+Removed the interpretive recap following the inspector's explicit choice and Sarah/David's immediate next-action exchange. The decision and relationship change remain dramatized in the preceding scene; no underlying event or chronology changed. This is a bounded repetition correction, not completion of the whole-book pass. Rowan's critique remains active; no handoff or merge is claimed.
+
+
 # Rowan's book-level critique — disposition checkpoint
 
 Date: 2027-01-01 (America/Chicago)
