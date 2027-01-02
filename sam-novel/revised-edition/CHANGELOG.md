@@ -69,3 +69,8 @@ Updated the architecture and remaining-gates wording to reflect the source-ledge
 ## 2027-01-01 — Section Seven record-boundary compression
 
 Removed repeated explanations of the distinct visits/depot records and bench-sheet/saved-log evidence. Record identifiers, dates, readings, and provenance remain unchanged. The whole-book revision remains in progress.
+
+
+## 2027-01-01 — Section Seven handoff compression
+
+Tightened the final file-transfer sequence and combined the message/visit number distinction with the record-ownership explanation. Dates, readings, record identifiers, provenance, and Betty's confirmation remain intact. The integrated Sections 3–8 and independent whole-book passes remain open.
