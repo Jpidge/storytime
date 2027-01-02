@@ -1,7 +1,7 @@
 # Rowan's book-level critique — disposition checkpoint
 
 Date: 2027-01-01 (America/Chicago)
-Branch head rechecked before this update: 829b73482a17786b8641719431261647e16e3047
+Branch head rechecked before this update: ef03edd7db2f2d9d3ee362ed51543ec1f7429ffd
 Source review: Rowan's submitted book-level review on 2026-12-22, archived at ../critiques/rowan-on-revised-edition-2026-12-22.md
 
 This checkpoint records the current manuscript's response to the review. It is an editorial accounting, not a declaration that the review cycle is complete. The manuscript remains open for revision; no serial, Rowan manuscript, or shared-spec file is changed.
@@ -68,3 +68,8 @@ In Section Seven, combined the repeated-use fact and the timestamp's limits into
 ## 2027-01-01 — Section Seven record-boundary compression
 
 Removed two repeated explanatory sentences after the distinct visits/depot record boundary and bench-sheet/saved-log boundary were already clear. Betty's message number and the collection visit number remain distinct; the timed observations, readings, dates, and source provenance are retained. This is a local compression only. The larger Sections 6–7 sequence still needs an uninterrupted first-time-reader pass; the integrated Sections 3–8 braid, whole-book prose pass, and independent 21-section read remain open. Rowan's critique remains active; no handoff or merge is claimed.
+
+
+## 2027-01-01 — Section Seven handoff compression
+
+Tightened the final file-transfer sequence and combined the message-number/visit-number distinction with the explanation of which office holds which record. The request, noon deadline, 11:43 following-morning call, 10:41 Startup entry, collection number 6824, both dates, accompanying bench sheet, and Betty's wait for confirmation remain explicit. This is a bounded prose cut, not completion of the larger Sections 6–7 compression or the integrated Sections 3–8 braid. Rowan's critique remains active; no handoff or merge is claimed.
